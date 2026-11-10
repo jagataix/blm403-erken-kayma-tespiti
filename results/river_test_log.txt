@@ -1,0 +1,44 @@
+===========================================================================
+RIVER KÜTÜPHANESİ VE KAVRAM KAYMASI (CONCEPT DRIFT) DOĞRULAMA RAPORU
+===========================================================================
+River Sürümü        : 0.26.1
+Test Tarihi         : 03.11.2026
+Öğrenci             : Çağatay ALTINTOPAÇ (230201072)
+Danışman            : Doç. Dr. Alpaslan Burak İNNER
+---------------------------------------------------------------------------
+
+1. KULLANILABİLİR KAVRAM KAYMASI DEDEKTÖRLERİ:
+  [+] ADWIN (Adaptive Windowing)               -> Modül: river.drift.adwin
+  [+] KSWIN (Kolmogorov-Smirnov)               -> Modül: river.drift.kswin
+  [+] Page-Hinkley                             -> Modül: river.drift.page_hinkley
+  [+] DDM (Drift Detection Method)             -> Modül: river.drift.binary.ddm
+  [+] EDDM (Early Drift Detection Method)      -> Modül: river.drift.binary.eddm
+  [+] FHDDM (Fast Hoeffding Drift Detection)   -> Modül: river.drift.binary.fhddm
+
+---------------------------------------------------------------------------
+2. BENCHMARK DENEYİ: Sentetik Akışta ADWIN ve KSWIN Erken Uyarı Performansı
+---------------------------------------------------------------------------
+Senaryo:
+  - 0 - 1000. Adımlar   : Kararlı Dağılım ~ Normal(mu=0.0, sigma=1.0)
+  - 1000 - 2000. Adımlar: Ani Kavram Kayması (Abrupt Drift) ~ Normal(mu=2.0, sigma=1.0)
+
+Sonuçlar (Zemin Gerçeği Kayma Anı: 1000. adım):
+  * ADWIN Yanlış Alarm (kayma öncesi): 0 []
+  * ADWIN İlk Doğru Tespit Anı       : 1023. adım
+  * ADWIN Tespit Gecikmesi (Δt)      : 23 adım
+  * KSWIN Yanlış Alarm (kayma öncesi): 2 [458, 909]
+  * KSWIN İlk Doğru Tespit Anı       : 1015. adım
+  * KSWIN Tespit Gecikmesi (Δt)      : 15 adım
+
+---------------------------------------------------------------------------
+3. DENETİMLİ DDM TESTİ (Hata Akışı Simülasyonu)
+---------------------------------------------------------------------------
+  * Zemin Gerçeği Kayma Anı: 500. adım
+  * DDM   Yanlış Alarm (kayma öncesi): 4 [98, 146, 190, 238]
+  * DDM   İlk Doğru Tespit Anı       : 522. adım
+  * DDM   Tespit Gecikmesi (Δt)      : 22 adım
+
+===========================================================================
+GENEL DEĞERLENDİRME: River dedektörleri çalışmaktadır. Kayma öncesi alarmlar
+yanlış alarm (FAR) sayılır; Δt yalnızca kayma sonrası ilk alarmdan ölçülür.
+===========================================================================

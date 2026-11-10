@@ -1,0 +1,5 @@
+Dedektör                          kayma@20   kayma@40   kayma@60   kayma@80     toplam alarm
+BİZİM MMD-permütasyon (etiketsiz) +1.0 p     +1.0 p     +2.0 p     +1.0 p       4
+BİZİM bölge-ADWIN (etiketsiz)     +1.5 p     +1.8 p     +3.5 p     +0.8 p       4
+DDM (etiketli, L=5000)            +11.6 p    +11.1 p    +13.4 p    +4.4 p       7
+(+x p = kaymadan x parça sonra; 1 parça = 500 görsel; DDM etiket gecikmesi L = 5000)

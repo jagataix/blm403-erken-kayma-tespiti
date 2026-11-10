@@ -1,0 +1,349 @@
+[15:23:27] prior    t=0 DDM     L=1     tespit 3/4  MDT=1.66 parça  toplam alarm=4  (2.6 sn)
+[15:23:29] prior    t=0 DDM     L=500   tespit 3/4  MDT=2.66 parça  toplam alarm=4  (2.3 sn)
+[15:23:31] prior    t=0 DDM     L=1000  tespit 3/4  MDT=3.66 parça  toplam alarm=4  (2.3 sn)
+[15:23:34] prior    t=0 DDM     L=5000  tespit 3/4  MDT=11.66 parça  toplam alarm=4  (2.3 sn)
+[15:23:36] prior    t=0 EDDM    L=1     tespit 2/4  MDT=3.50 parça  toplam alarm=9  (2.3 sn)
+[15:23:38] prior    t=0 EDDM    L=500   tespit 2/4  MDT=4.50 parça  toplam alarm=9  (2.3 sn)
+[15:23:41] prior    t=0 EDDM    L=1000  tespit 2/4  MDT=5.50 parça  toplam alarm=9  (2.3 sn)
+[15:23:43] prior    t=0 EDDM    L=5000  tespit 2/4  MDT=13.50 parça  toplam alarm=9  (2.3 sn)
+[15:23:45] prior    t=0 ADWIN   L=1     tespit 3/4  MDT=1.00 parça  toplam alarm=9  (2.3 sn)
+[15:23:47] prior    t=0 ADWIN   L=500   tespit 3/4  MDT=2.00 parça  toplam alarm=9  (2.3 sn)
+[15:23:50] prior    t=0 ADWIN   L=1000  tespit 3/4  MDT=3.00 parça  toplam alarm=9  (2.3 sn)
+[15:23:51] prior    t=0 ADWIN   L=5000  tespit 3/4  MDT=11.00 parça  toplam alarm=9  (1.3 sn)
+[15:23:52] prior    t=0 HDDM_A  L=1     tespit 3/4  MDT=1.00 parça  toplam alarm=3  (1.3 sn)
+[15:23:55] prior    t=0 HDDM_A  L=500   tespit 3/4  MDT=2.00 parça  toplam alarm=3  (2.3 sn)
+[15:23:56] prior    t=0 HDDM_A  L=1000  tespit 3/4  MDT=3.00 parça  toplam alarm=3  (1.3 sn)
+[15:23:58] prior    t=0 HDDM_A  L=5000  tespit 3/4  MDT=11.00 parça  toplam alarm=3  (2.3 sn)
+[15:24:00] prior    t=0 HDDM_W  L=1     tespit 3/4  MDT=3.33 parça  toplam alarm=6  (2.3 sn)
+[15:24:03] prior    t=0 HDDM_W  L=500   tespit 3/4  MDT=4.33 parça  toplam alarm=5  (2.3 sn)
+[15:24:05] prior    t=0 HDDM_W  L=1000  tespit 3/4  MDT=5.33 parça  toplam alarm=5  (2.3 sn)
+[15:24:07] prior    t=0 HDDM_W  L=5000  tespit 3/4  MDT=13.33 parça  toplam alarm=4  (2.3 sn)
+[15:24:10] prior    t=0 STEPD   L=1     tespit 4/4  MDT=2.50 parça  toplam alarm=19  (2.3 sn)
+[15:24:12] prior    t=0 STEPD   L=500   tespit 4/4  MDT=1.75 parça  toplam alarm=17  (2.3 sn)
+[15:24:14] prior    t=0 STEPD   L=1000  tespit 4/4  MDT=2.75 parça  toplam alarm=17  (2.3 sn)
+[15:24:17] prior    t=0 STEPD   L=5000  tespit 4/4  MDT=4.50 parça  toplam alarm=16  (2.3 sn)
+[15:24:19] prior    t=0 RDDM    L=1     tespit 4/4  MDT=2.25 parça  toplam alarm=5  (2.3 sn)
+[15:24:21] prior    t=0 RDDM    L=500   tespit 4/4  MDT=3.25 parça  toplam alarm=5  (2.3 sn)
+[15:24:23] prior    t=0 RDDM    L=1000  tespit 4/4  MDT=4.25 parça  toplam alarm=5  (2.3 sn)
+[15:24:26] prior    t=0 RDDM    L=5000  tespit 4/4  MDT=12.25 parça  toplam alarm=5  (2.3 sn)
+[15:24:33] concept  t=0 DDM     L=1     tespit 3/4  MDT=2.33 parça  toplam alarm=5  (2.3 sn)
+[15:24:35] concept  t=0 DDM     L=500   tespit 3/4  MDT=3.33 parça  toplam alarm=5  (2.3 sn)
+[15:24:38] concept  t=0 DDM     L=1000  tespit 3/4  MDT=4.33 parça  toplam alarm=5  (2.3 sn)
+[15:24:40] concept  t=0 DDM     L=5000  tespit 3/4  MDT=10.66 parça  toplam alarm=5  (2.3 sn)
+[15:24:42] concept  t=0 EDDM    L=1     tespit 0/4  MDT=nan parça  toplam alarm=7  (2.3 sn)
+[15:24:44] concept  t=0 EDDM    L=500   tespit 0/4  MDT=nan parça  toplam alarm=7  (2.3 sn)
+[15:24:47] concept  t=0 EDDM    L=1000  tespit 0/4  MDT=nan parça  toplam alarm=7  (2.3 sn)
+[15:24:49] concept  t=0 EDDM    L=5000  tespit 0/4  MDT=nan parça  toplam alarm=7  (2.3 sn)
+[15:24:51] concept  t=0 ADWIN   L=1     tespit 4/4  MDT=1.50 parça  toplam alarm=17  (2.3 sn)
+[15:24:54] concept  t=0 ADWIN   L=500   tespit 4/4  MDT=2.50 parça  toplam alarm=17  (2.3 sn)
+[15:24:55] concept  t=0 ADWIN   L=1000  tespit 4/4  MDT=3.50 parça  toplam alarm=17  (1.3 sn)
+[15:24:57] concept  t=0 ADWIN   L=5000  tespit 4/4  MDT=11.50 parça  toplam alarm=17  (2.3 sn)
+[15:25:00] concept  t=0 HDDM_A  L=1     tespit 3/4  MDT=1.33 parça  toplam alarm=5  (2.3 sn)
+[15:25:01] concept  t=0 HDDM_A  L=500   tespit 3/4  MDT=2.33 parça  toplam alarm=5  (1.3 sn)
+[15:25:03] concept  t=0 HDDM_A  L=1000  tespit 3/4  MDT=3.33 parça  toplam alarm=5  (2.3 sn)
+[15:25:05] concept  t=0 HDDM_A  L=5000  tespit 3/4  MDT=11.33 parça  toplam alarm=5  (2.3 sn)
+[15:25:08] concept  t=0 HDDM_W  L=1     tespit 4/4  MDT=1.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:10] concept  t=0 HDDM_W  L=500   tespit 4/4  MDT=2.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:12] concept  t=0 HDDM_W  L=1000  tespit 4/4  MDT=3.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:15] concept  t=0 HDDM_W  L=5000  tespit 4/4  MDT=11.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:17] concept  t=0 STEPD   L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=15  (2.3 sn)
+[15:25:19] concept  t=0 STEPD   L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=15  (2.3 sn)
+[15:25:22] concept  t=0 STEPD   L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=15  (2.3 sn)
+[15:25:24] concept  t=0 STEPD   L=5000  tespit 4/4  MDT=4.50 parça  toplam alarm=14  (2.3 sn)
+[15:25:26] concept  t=0 RDDM    L=1     tespit 4/4  MDT=1.25 parça  toplam alarm=7  (2.3 sn)
+[15:25:28] concept  t=0 RDDM    L=500   tespit 4/4  MDT=2.25 parça  toplam alarm=7  (2.3 sn)
+[15:25:31] concept  t=0 RDDM    L=1000  tespit 4/4  MDT=3.25 parça  toplam alarm=7  (2.3 sn)
+[15:25:33] concept  t=0 RDDM    L=5000  tespit 4/4  MDT=10.00 parça  toplam alarm=7  (2.3 sn)
+[15:25:41] prior    t=1 DDM     L=1     tespit 4/4  MDT=1.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:43] prior    t=1 DDM     L=500   tespit 4/4  MDT=2.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:45] prior    t=1 DDM     L=1000  tespit 4/4  MDT=3.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:47] prior    t=1 DDM     L=5000  tespit 4/4  MDT=11.50 parça  toplam alarm=5  (2.3 sn)
+[15:25:50] prior    t=1 EDDM    L=1     tespit 1/4  MDT=2.00 parça  toplam alarm=3  (2.3 sn)
+[15:25:52] prior    t=1 EDDM    L=500   tespit 1/4  MDT=3.00 parça  toplam alarm=3  (2.3 sn)
+[15:25:54] prior    t=1 EDDM    L=1000  tespit 1/4  MDT=4.00 parça  toplam alarm=3  (2.3 sn)
+[15:25:57] prior    t=1 EDDM    L=5000  tespit 1/4  MDT=12.00 parça  toplam alarm=3  (2.3 sn)
+[15:25:59] prior    t=1 ADWIN   L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=10  (2.3 sn)
+[15:26:01] prior    t=1 ADWIN   L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=10  (2.3 sn)
+[15:26:03] prior    t=1 ADWIN   L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=10  (2.3 sn)
+[15:26:06] prior    t=1 ADWIN   L=5000  tespit 4/4  MDT=11.00 parça  toplam alarm=10  (2.3 sn)
+[15:26:08] prior    t=1 HDDM_A  L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=6  (2.3 sn)
+[15:26:10] prior    t=1 HDDM_A  L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=6  (2.3 sn)
+[15:26:13] prior    t=1 HDDM_A  L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=6  (2.3 sn)
+[15:26:15] prior    t=1 HDDM_A  L=5000  tespit 4/4  MDT=10.25 parça  toplam alarm=6  (2.3 sn)
+[15:26:17] prior    t=1 HDDM_W  L=1     tespit 4/4  MDT=1.25 parça  toplam alarm=8  (2.3 sn)
+[15:26:20] prior    t=1 HDDM_W  L=500   tespit 4/4  MDT=2.25 parça  toplam alarm=8  (2.3 sn)
+[15:26:22] prior    t=1 HDDM_W  L=1000  tespit 4/4  MDT=3.25 parça  toplam alarm=8  (2.3 sn)
+[15:26:24] prior    t=1 HDDM_W  L=5000  tespit 4/4  MDT=8.75 parça  toplam alarm=8  (2.3 sn)
+[15:26:26] prior    t=1 STEPD   L=1     tespit 4/4  MDT=2.75 parça  toplam alarm=20  (2.3 sn)
+[15:26:29] prior    t=1 STEPD   L=500   tespit 4/4  MDT=1.75 parça  toplam alarm=20  (2.3 sn)
+[15:26:31] prior    t=1 STEPD   L=1000  tespit 4/4  MDT=2.25 parça  toplam alarm=20  (2.3 sn)
+[15:26:33] prior    t=1 STEPD   L=5000  tespit 4/4  MDT=5.50 parça  toplam alarm=17  (2.3 sn)
+[15:26:36] prior    t=1 RDDM    L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=5  (2.3 sn)
+[15:26:38] prior    t=1 RDDM    L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=5  (2.3 sn)
+[15:26:40] prior    t=1 RDDM    L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=5  (2.3 sn)
+[15:26:42] prior    t=1 RDDM    L=5000  tespit 4/4  MDT=11.00 parça  toplam alarm=5  (2.3 sn)
+[15:26:50] concept  t=1 DDM     L=1     tespit 4/4  MDT=2.00 parça  toplam alarm=7  (2.3 sn)
+[15:26:52] concept  t=1 DDM     L=500   tespit 4/4  MDT=3.00 parça  toplam alarm=7  (2.3 sn)
+[15:26:54] concept  t=1 DDM     L=1000  tespit 4/4  MDT=4.00 parça  toplam alarm=7  (2.3 sn)
+[15:26:57] concept  t=1 DDM     L=5000  tespit 4/4  MDT=12.00 parça  toplam alarm=5  (2.3 sn)
+[15:26:59] concept  t=1 EDDM    L=1     tespit 1/4  MDT=1.00 parça  toplam alarm=7  (2.3 sn)
+[15:27:01] concept  t=1 EDDM    L=500   tespit 1/4  MDT=1.00 parça  toplam alarm=7  (2.3 sn)
+[15:27:04] concept  t=1 EDDM    L=1000  tespit 1/4  MDT=2.00 parça  toplam alarm=7  (2.3 sn)
+[15:27:06] concept  t=1 EDDM    L=5000  tespit 1/4  MDT=10.00 parça  toplam alarm=7  (2.3 sn)
+[15:27:08] concept  t=1 ADWIN   L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=10  (2.3 sn)
+[15:27:11] concept  t=1 ADWIN   L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=10  (2.3 sn)
+[15:27:13] concept  t=1 ADWIN   L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=10  (2.3 sn)
+[15:27:15] concept  t=1 ADWIN   L=5000  tespit 4/4  MDT=11.00 parça  toplam alarm=10  (2.3 sn)
+[15:27:17] concept  t=1 HDDM_A  L=1     tespit 4/4  MDT=1.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:20] concept  t=1 HDDM_A  L=500   tespit 4/4  MDT=2.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:22] concept  t=1 HDDM_A  L=1000  tespit 4/4  MDT=3.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:24] concept  t=1 HDDM_A  L=5000  tespit 4/4  MDT=11.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:27] concept  t=1 HDDM_W  L=1     tespit 4/4  MDT=3.00 parça  toplam alarm=9  (2.3 sn)
+[15:27:29] concept  t=1 HDDM_W  L=500   tespit 4/4  MDT=4.00 parça  toplam alarm=9  (2.3 sn)
+[15:27:31] concept  t=1 HDDM_W  L=1000  tespit 4/4  MDT=5.00 parça  toplam alarm=9  (2.3 sn)
+[15:27:34] concept  t=1 HDDM_W  L=5000  tespit 4/4  MDT=10.00 parça  toplam alarm=8  (2.3 sn)
+[15:27:36] concept  t=1 STEPD   L=1     tespit 4/4  MDT=3.50 parça  toplam alarm=13  (2.3 sn)
+[15:27:38] concept  t=1 STEPD   L=500   tespit 4/4  MDT=1.75 parça  toplam alarm=13  (2.3 sn)
+[15:27:40] concept  t=1 STEPD   L=1000  tespit 4/4  MDT=2.75 parça  toplam alarm=13  (2.3 sn)
+[15:27:43] concept  t=1 STEPD   L=5000  tespit 4/4  MDT=4.25 parça  toplam alarm=11  (2.3 sn)
+[15:27:45] concept  t=1 RDDM    L=1     tespit 4/4  MDT=1.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:47] concept  t=1 RDDM    L=500   tespit 4/4  MDT=2.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:50] concept  t=1 RDDM    L=1000  tespit 4/4  MDT=3.25 parça  toplam alarm=6  (2.3 sn)
+[15:27:52] concept  t=1 RDDM    L=5000  tespit 4/4  MDT=11.25 parça  toplam alarm=6  (2.3 sn)
+[15:28:00] prior    t=2 DDM     L=1     tespit 1/4  MDT=1.00 parça  toplam alarm=1  (2.3 sn)
+[15:28:02] prior    t=2 DDM     L=500   tespit 1/4  MDT=2.00 parça  toplam alarm=1  (2.3 sn)
+[15:28:04] prior    t=2 DDM     L=1000  tespit 1/4  MDT=3.00 parça  toplam alarm=1  (2.3 sn)
+[15:28:06] prior    t=2 DDM     L=5000  tespit 1/4  MDT=11.00 parça  toplam alarm=1  (2.3 sn)
+[15:28:09] prior    t=2 EDDM    L=1     tespit 0/4  MDT=nan parça  toplam alarm=0  (2.3 sn)
+[15:28:11] prior    t=2 EDDM    L=500   tespit 0/4  MDT=nan parça  toplam alarm=0  (2.3 sn)
+[15:28:13] prior    t=2 EDDM    L=1000  tespit 0/4  MDT=nan parça  toplam alarm=0  (2.3 sn)
+[15:28:16] prior    t=2 EDDM    L=5000  tespit 0/4  MDT=nan parça  toplam alarm=0  (2.3 sn)
+[15:28:18] prior    t=2 ADWIN   L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=11  (2.3 sn)
+[15:28:20] prior    t=2 ADWIN   L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=11  (2.3 sn)
+[15:28:22] prior    t=2 ADWIN   L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=11  (2.3 sn)
+[15:28:25] prior    t=2 ADWIN   L=5000  tespit 4/4  MDT=11.00 parça  toplam alarm=11  (2.3 sn)
+[15:28:27] prior    t=2 HDDM_A  L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=4  (2.3 sn)
+[15:28:29] prior    t=2 HDDM_A  L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=4  (2.3 sn)
+[15:28:32] prior    t=2 HDDM_A  L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=4  (2.3 sn)
+[15:28:34] prior    t=2 HDDM_A  L=5000  tespit 4/4  MDT=11.00 parça  toplam alarm=4  (2.3 sn)
+[15:28:36] prior    t=2 HDDM_W  L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=10  (2.3 sn)
+[15:28:39] prior    t=2 HDDM_W  L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=10  (2.3 sn)
+[15:28:41] prior    t=2 HDDM_W  L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=10  (2.3 sn)
+[15:28:43] prior    t=2 HDDM_W  L=5000  tespit 4/4  MDT=9.50 parça  toplam alarm=9  (2.3 sn)
+[15:28:45] prior    t=2 STEPD   L=1     tespit 4/4  MDT=3.50 parça  toplam alarm=24  (2.3 sn)
+[15:28:48] prior    t=2 STEPD   L=500   tespit 4/4  MDT=1.50 parça  toplam alarm=23  (2.3 sn)
+[15:28:50] prior    t=2 STEPD   L=1000  tespit 4/4  MDT=1.50 parça  toplam alarm=23  (2.3 sn)
+[15:28:52] prior    t=2 STEPD   L=5000  tespit 4/4  MDT=4.25 parça  toplam alarm=21  (2.3 sn)
+[15:28:55] prior    t=2 RDDM    L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=6  (2.3 sn)
+[15:28:57] prior    t=2 RDDM    L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=6  (2.3 sn)
+[15:28:59] prior    t=2 RDDM    L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=6  (2.3 sn)
+[15:29:01] prior    t=2 RDDM    L=5000  tespit 4/4  MDT=11.00 parça  toplam alarm=6  (2.3 sn)
+[15:29:09] concept  t=2 DDM     L=1     tespit 3/4  MDT=2.00 parça  toplam alarm=7  (2.3 sn)
+[15:29:11] concept  t=2 DDM     L=500   tespit 3/4  MDT=3.00 parça  toplam alarm=7  (2.3 sn)
+[15:29:13] concept  t=2 DDM     L=1000  tespit 3/4  MDT=4.00 parça  toplam alarm=7  (2.3 sn)
+[15:29:16] concept  t=2 DDM     L=5000  tespit 3/4  MDT=9.00 parça  toplam alarm=7  (2.3 sn)
+[15:29:18] concept  t=2 EDDM    L=1     tespit 2/4  MDT=2.50 parça  toplam alarm=15  (2.3 sn)
+[15:29:20] concept  t=2 EDDM    L=500   tespit 2/4  MDT=3.50 parça  toplam alarm=15  (2.3 sn)
+[15:29:23] concept  t=2 EDDM    L=1000  tespit 2/4  MDT=4.50 parça  toplam alarm=15  (2.3 sn)
+[15:29:25] concept  t=2 EDDM    L=5000  tespit 2/4  MDT=12.50 parça  toplam alarm=15  (2.3 sn)
+[15:29:26] concept  t=2 ADWIN   L=1     tespit 3/4  MDT=1.00 parça  toplam alarm=6  (1.3 sn)
+[15:29:28] concept  t=2 ADWIN   L=500   tespit 3/4  MDT=2.00 parça  toplam alarm=6  (2.3 sn)
+[15:29:31] concept  t=2 ADWIN   L=1000  tespit 3/4  MDT=3.00 parça  toplam alarm=6  (2.3 sn)
+[15:29:33] concept  t=2 ADWIN   L=5000  tespit 3/4  MDT=11.00 parça  toplam alarm=6  (2.3 sn)
+[15:29:35] concept  t=2 HDDM_A  L=1     tespit 3/4  MDT=2.00 parça  toplam alarm=4  (2.3 sn)
+[15:29:38] concept  t=2 HDDM_A  L=500   tespit 3/4  MDT=3.00 parça  toplam alarm=4  (2.3 sn)
+[15:29:40] concept  t=2 HDDM_A  L=1000  tespit 3/4  MDT=4.00 parça  toplam alarm=4  (2.3 sn)
+[15:29:42] concept  t=2 HDDM_A  L=5000  tespit 3/4  MDT=12.00 parça  toplam alarm=4  (2.3 sn)
+[15:29:44] concept  t=2 HDDM_W  L=1     tespit 3/4  MDT=1.33 parça  toplam alarm=5  (2.3 sn)
+[15:29:47] concept  t=2 HDDM_W  L=500   tespit 3/4  MDT=2.33 parça  toplam alarm=4  (2.3 sn)
+[15:29:49] concept  t=2 HDDM_W  L=1000  tespit 3/4  MDT=3.33 parça  toplam alarm=4  (2.3 sn)
+[15:29:51] concept  t=2 HDDM_W  L=5000  tespit 4/4  MDT=9.50 parça  toplam alarm=4  (2.3 sn)
+[15:29:54] concept  t=2 STEPD   L=1     tespit 3/4  MDT=2.66 parça  toplam alarm=15  (2.3 sn)
+[15:29:56] concept  t=2 STEPD   L=500   tespit 4/4  MDT=3.00 parça  toplam alarm=15  (2.3 sn)
+[15:29:58] concept  t=2 STEPD   L=1000  tespit 4/4  MDT=2.25 parça  toplam alarm=15  (2.3 sn)
+[15:30:01] concept  t=2 STEPD   L=5000  tespit 4/4  MDT=6.00 parça  toplam alarm=14  (2.3 sn)
+[15:30:03] concept  t=2 RDDM    L=1     tespit 4/4  MDT=1.00 parça  toplam alarm=7  (2.3 sn)
+[15:30:05] concept  t=2 RDDM    L=500   tespit 4/4  MDT=2.00 parça  toplam alarm=7  (2.3 sn)
+[15:30:07] concept  t=2 RDDM    L=1000  tespit 4/4  MDT=3.00 parça  toplam alarm=7  (2.3 sn)
+[15:30:10] concept  t=2 RDDM    L=5000  tespit 4/4  MDT=9.25 parça  toplam alarm=7  (2.3 sn)
+
+                                          episode_recall            f1        mdt_parca           far        toplam_alarm       
+                                                    mean    std   mean    std      mean    std   mean    std         mean    std
+senaryo etiket    dedektor        gecikme                                                                                       
+concept etiketsiz MMD-ADWIN-bolge 0                0.083  0.144  0.133  0.231     2.950    NaN  0.000  0.000        0.333  0.577
+                  MMD-permutasyon 0                0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000
+        gecikmeli ADWIN           1                0.917  0.144  0.974  0.044     1.165  0.289  0.000  0.000       11.000  5.568
+                                  500              0.917  0.144  0.974  0.044     2.165  0.289  0.000  0.000       11.000  5.568
+                                  1000             0.917  0.144  0.974  0.044     3.165  0.289  0.000  0.000       11.000  5.568
+                                  5000             0.917  0.144  0.942  0.051    11.165  0.289  0.020  0.035       11.000  5.568
+                  DDM             1                0.833  0.144  0.947  0.047     2.109  0.192  0.000  0.000        6.333  1.155
+                                  500              0.833  0.144  0.947  0.047     3.109  0.192  0.000  0.000        6.333  1.155
+                                  1000             0.833  0.144  0.947  0.047     4.109  0.192  0.000  0.000        6.333  1.155
+                                  5000             0.833  0.144  0.911  0.102    10.554  1.503  0.007  0.012        5.667  1.155
+                  EDDM            1                0.250  0.250  0.551  0.483     1.748  1.061  0.060  0.069        9.667  4.619
+                                  500              0.250  0.250  0.576  0.500     2.248  1.768  0.053  0.076        9.667  4.619
+                                  1000             0.250  0.250  0.576  0.500     3.248  1.768  0.053  0.076        9.667  4.619
+                                  5000             0.250  0.250  0.576  0.500    11.248  1.768  0.053  0.076        9.667  4.619
+                  HDDM_A          1                0.833  0.144  0.896  0.100     1.526  0.411  0.007  0.012        5.000  1.000
+                                  500              0.833  0.144  0.896  0.100     2.526  0.411  0.007  0.012        5.000  1.000
+                                  1000             0.833  0.144  0.896  0.100     3.526  0.411  0.007  0.012        5.000  1.000
+                                  5000             0.833  0.144  0.866  0.058    11.526  0.411  0.013  0.012        5.000  1.000
+                  HDDM_W          1                0.917  0.144  0.943  0.056     1.942  0.918  0.007  0.012        6.333  2.309
+                                  500              0.917  0.144  0.943  0.056     2.942  0.918  0.007  0.012        6.000  2.646
+                                  1000             0.917  0.144  0.943  0.056     3.942  0.918  0.007  0.012        6.000  2.646
+                                  5000             1.000  0.000  0.978  0.038    10.331  1.041  0.007  0.012        5.667  2.082
+                  RDDM            1                1.000  0.000  0.944  0.096     1.165  0.144  0.013  0.023        6.667  0.577
+                                  500              1.000  0.000  0.944  0.096     2.165  0.144  0.013  0.023        6.667  0.577
+                                  1000             1.000  0.000  0.944  0.096     3.165  0.144  0.013  0.023        6.667  0.577
+                                  5000             1.000  0.000  0.949  0.044    10.165  1.010  0.013  0.012        6.667  0.577
+                  STEPD           1                0.917  0.144  0.858  0.038     2.387  1.273  0.067  0.012       14.333  1.155
+                                  500              1.000  0.000  0.898  0.016     2.248  0.661  0.053  0.012       14.333  1.155
+                                  1000             1.000  0.000  0.911  0.020     2.665  0.382  0.047  0.012       14.333  1.155
+                                  5000             1.000  0.000  0.931  0.044     4.915  0.946  0.033  0.023       13.000  1.732
+prior   etiketsiz MMD-ADWIN-bolge 0                1.000  0.000  1.000  0.000     1.615  0.475  0.000  0.000        4.000  0.000
+                  MMD-permutasyon 0                1.000  0.000  1.000  0.000     1.498  0.661  0.000  0.000        4.000  0.000
+        gecikmeli ADWIN           1                0.917  0.144  0.982  0.030     0.998  0.000  0.000  0.000       10.000  1.000
+                                  500              0.917  0.144  0.982  0.030     1.998  0.000  0.000  0.000       10.000  1.000
+                                  1000             0.917  0.144  0.982  0.030     2.998  0.000  0.000  0.000       10.000  1.000
+                                  5000             0.917  0.144  0.982  0.030    10.998  0.000  0.000  0.000       10.000  1.000
+                  DDM             1                0.667  0.382  0.763  0.319     1.387  0.347  0.000  0.000        3.333  2.082
+                                  500              0.667  0.382  0.763  0.319     2.387  0.347  0.000  0.000        3.333  2.082
+                                  1000             0.667  0.382  0.763  0.319     3.387  0.347  0.000  0.000        3.333  2.082
+                                  5000             0.667  0.382  0.763  0.319    11.387  0.347  0.000  0.000        3.333  2.082
+                  EDDM            1                0.250  0.250  0.522  0.467     2.748  1.061  0.000  0.000        4.000  4.583
+                                  500              0.250  0.250  0.522  0.467     3.748  1.061  0.000  0.000        4.000  4.583
+                                  1000             0.250  0.250  0.522  0.467     4.748  1.061  0.000  0.000        4.000  4.583
+                                  5000             0.250  0.250  0.519  0.463    12.748  1.061  0.000  0.000        4.000  4.583
+                  HDDM_A          1                0.917  0.144  0.952  0.082     0.998  0.000  0.000  0.000        4.333  1.528
+                                  500              0.917  0.144  0.952  0.082     1.998  0.000  0.000  0.000        4.333  1.528
+                                  1000             0.917  0.144  0.922  0.072     2.998  0.000  0.007  0.012        4.333  1.528
+                                  5000             0.917  0.144  0.952  0.082    10.748  0.433  0.000  0.000        4.333  1.528
+                  HDDM_W          1                0.917  0.144  0.952  0.046     1.859  1.281  0.007  0.012        8.000  2.000
+                                  500              0.917  0.144  0.952  0.046     2.859  1.281  0.007  0.012        7.667  2.517
+                                  1000             0.917  0.144  0.952  0.046     3.859  1.281  0.007  0.012        7.667  2.517
+                                  5000             0.917  0.144  0.943  0.056    10.526  2.458  0.007  0.012        7.000  2.646
+                  RDDM            1                1.000  0.000  1.000  0.000     1.415  0.722  0.000  0.000        5.333  0.577
+                                  500              1.000  0.000  1.000  0.000     2.415  0.722  0.000  0.000        5.333  0.577
+                                  1000             1.000  0.000  1.000  0.000     3.415  0.722  0.000  0.000        5.333  0.577
+                                  5000             1.000  0.000  1.000  0.000    11.415  0.722  0.000  0.000        5.333  0.577
+                  STEPD           1                1.000  0.000  0.927  0.041     2.915  0.520  0.053  0.031       21.000  2.646
+                                  500              1.000  0.000  0.930  0.049     1.665  0.144  0.053  0.042       20.000  3.000
+                                  1000             1.000  0.000  0.910  0.035     2.165  0.629  0.067  0.031       20.000  3.000
+                                  5000             1.000  0.000  0.971  0.004     4.748  0.661  0.020  0.000       18.000  2.646
+
+LEAD TIME (pozitif = biz daha erken, parça)
+                                        lead_parca_ort  ikisi_de  yalniz_bizim  yalniz_moa  kayma_sayisi
+senaryo bizim           moa    gecikme                                                                  
+concept MMD-ADWIN-bolge ADWIN  1                 -1.95         1             0          10            12
+                               500               -0.95         1             0          10            12
+                               1000               0.05         1             0          10            12
+                               5000               8.05         1             0          10            12
+                        DDM    1                 -1.95         1             0           9            12
+                               500               -0.95         1             0           9            12
+                               1000               0.05         1             0           9            12
+                               5000               8.05         1             0           9            12
+                        EDDM   1                   NaN         0             1           3            12
+                               500                 NaN         0             1           3            12
+                               1000                NaN         0             1           3            12
+                               5000                NaN         0             1           3            12
+                        HDDM_A 1                 -1.95         1             0           9            12
+                               500               -0.95         1             0           9            12
+                               1000               0.05         1             0           9            12
+                               5000               8.05         1             0           9            12
+                        HDDM_W 1                  5.05         1             0          10            12
+                               500                6.05         1             0          10            12
+                               1000               7.05         1             0          10            12
+                               5000              15.05         1             0          11            12
+                        RDDM   1                 -1.95         1             0          11            12
+                               500               -0.95         1             0          11            12
+                               1000               0.05         1             0          11            12
+                               5000               8.05         1             0          11            12
+                        STEPD  1                 -1.95         1             0          10            12
+                               500               -0.95         1             0          11            12
+                               1000               0.05         1             0          11            12
+                               5000              -0.95         1             0          11            12
+        MMD-permutasyon ADWIN  1                   NaN         0             0          11            12
+                               500                 NaN         0             0          11            12
+                               1000                NaN         0             0          11            12
+                               5000                NaN         0             0          11            12
+                        DDM    1                   NaN         0             0          10            12
+                               500                 NaN         0             0          10            12
+                               1000                NaN         0             0          10            12
+                               5000                NaN         0             0          10            12
+                        EDDM   1                   NaN         0             0           3            12
+                               500                 NaN         0             0           3            12
+                               1000                NaN         0             0           3            12
+                               5000                NaN         0             0           3            12
+                        HDDM_A 1                   NaN         0             0          10            12
+                               500                 NaN         0             0          10            12
+                               1000                NaN         0             0          10            12
+                               5000                NaN         0             0          10            12
+                        HDDM_W 1                   NaN         0             0          11            12
+                               500                 NaN         0             0          11            12
+                               1000                NaN         0             0          11            12
+                               5000                NaN         0             0          12            12
+                        RDDM   1                   NaN         0             0          12            12
+                               500                 NaN         0             0          12            12
+                               1000                NaN         0             0          12            12
+                               5000                NaN         0             0          12            12
+                        STEPD  1                   NaN         0             0          11            12
+                               500                 NaN         0             0          12            12
+                               1000                NaN         0             0          12            12
+                               5000                NaN         0             0          12            12
+prior   MMD-ADWIN-bolge ADWIN  1                 -0.63        11             1           0            12
+                               500                0.37        11             1           0            12
+                               1000               1.37        11             1           0            12
+                               5000               9.37        11             1           0            12
+                        DDM    1                 -0.26         8             4           0            12
+                               500                0.74         8             4           0            12
+                               1000               1.74         8             4           0            12
+                               5000               9.74         8             4           0            12
+                        EDDM   1                  0.98         3             9           0            12
+                               500                1.98         3             9           0            12
+                               1000               2.98         3             9           0            12
+                               5000              10.98         3             9           0            12
+                        HDDM_A 1                 -0.63        11             1           0            12
+                               500                0.37        11             1           0            12
+                               1000               1.37        11             1           0            12
+                               5000               9.10        11             1           0            12
+                        HDDM_W 1                  0.10        11             1           0            12
+                               500                1.10        11             1           0            12
+                               1000               2.10        11             1           0            12
+                               5000               8.64        11             1           0            12
+                        RDDM   1                 -0.20        12             0           0            12
+                               500                0.80        12             0           0            12
+                               1000               1.80        12             0           0            12
+                               5000               9.80        12             0           0            12
+                        STEPD  1                  1.30        12             0           0            12
+                               500                0.05        12             0           0            12
+                               1000               0.55        12             0           0            12
+                               5000               3.13        12             0           0            12
+        MMD-permutasyon ADWIN  1                 -0.55        11             1           0            12
+                               500                0.45        11             1           0            12
+                               1000               1.45        11             1           0            12
+                               5000               9.45        11             1           0            12
+                        DDM    1                 -0.25         8             4           0            12
+                               500                0.75         8             4           0            12
+                               1000               1.75         8             4           0            12
+                               5000               9.75         8             4           0            12
+                        EDDM   1                  1.67         3             9           0            12
+                               500                2.67         3             9           0            12
+                               1000               3.67         3             9           0            12
+                               5000              11.67         3             9           0            12
+                        HDDM_A 1                 -0.55        11             1           0            12
+                               500                0.45        11             1           0            12
+                               1000               1.45        11             1           0            12
+                               5000               9.18        11             1           0            12
+                        HDDM_W 1                  0.18        11             1           0            12
+                               500                1.18        11             1           0            12
+                               1000               2.18        11             1           0            12
+                               5000               8.73        11             1           0            12
+                        RDDM   1                 -0.08        12             0           0            12
+                               500                0.92        12             0           0            12
+                               1000               1.92        12             0           0            12
+                               5000               9.92        12             0           0            12
+                        STEPD  1                  1.42        12             0           0            12
+                               500                0.17        12             0           0            12
+                               1000               0.67        12             0           0            12
+                               5000               3.25        12             0           0            12
+[15:30:10] Grafik: C:\Users\cagat\blm403\kod\results\dis_testler\C_moa_grafik.png

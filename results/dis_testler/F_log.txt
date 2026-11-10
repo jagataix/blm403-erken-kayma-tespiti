@@ -1,0 +1,165 @@
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:54:20] [F] prior tohum=0
+[15:54:22]    KSTest            recall=0.75 F1=0.89 MDT=1.00 parça, alarm=4
+[15:54:24]    CVMTest           recall=0.75 F1=0.67 MDT=1.00 parça, alarm=5
+[15:54:26]    KuiperTest        recall=0.25 F1=0.40 MDT=4.00 parça, alarm=1
+[15:54:29]    MannWhitneyUTest  recall=0.50 F1=0.57 MDT=1.50 parça, alarm=3
+[15:54:33]    WelchTTest        recall=1.00 F1=0.89 MDT=1.00 parça, alarm=5
+[15:54:33] [F] prior tohum=1
+[15:54:35]    KSTest            recall=1.00 F1=1.00 MDT=1.75 parça, alarm=4
+[15:54:38]    CVMTest           recall=1.00 F1=0.89 MDT=1.25 parça, alarm=5
+[15:54:40]    KuiperTest        recall=0.50 F1=0.57 MDT=3.00 parça, alarm=4
+[15:54:42]    MannWhitneyUTest  recall=1.00 F1=0.89 MDT=1.25 parça, alarm=5
+[15:54:46]    WelchTTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=4
+[15:54:46] [F] prior tohum=2
+[15:54:48]    KSTest            recall=0.75 F1=0.75 MDT=1.00 parça, alarm=4
+[15:54:51]    CVMTest           recall=1.00 F1=1.00 MDT=1.50 parça, alarm=4
+[15:54:53]    KuiperTest        recall=0.50 F1=0.67 MDT=1.00 parça, alarm=3
+[15:54:55]    MannWhitneyUTest  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=4
+[15:54:59]    WelchTTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=4
+[15:54:59] [F] concept tohum=0
+[15:55:01]    KSTest            recall=0.00 F1=0.00 MDT=nan parça, alarm=2
+[15:55:04]    CVMTest           recall=0.00 F1=0.00 MDT=nan parça, alarm=2
+[15:55:06]    KuiperTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[15:55:08]    MannWhitneyUTest  recall=0.00 F1=0.00 MDT=nan parça, alarm=2
+[15:55:13]    WelchTTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=3
+[15:55:13] [F] concept tohum=1
+[15:55:15]    KSTest            recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[15:55:17]    CVMTest           recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[15:55:20]    KuiperTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[15:55:22]    MannWhitneyUTest  recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[15:55:27]    WelchTTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[15:55:27] [F] concept tohum=2
+[15:55:29]    KSTest            recall=0.25 F1=0.40 MDT=1.00 parça, alarm=1
+[15:55:31]    CVMTest           recall=0.25 F1=0.40 MDT=1.00 parça, alarm=1
+[15:55:33]    KuiperTest        recall=0.25 F1=0.40 MDT=3.00 parça, alarm=1
+[15:55:36]    MannWhitneyUTest  recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:55:40]    WelchTTest        recall=0.25 F1=0.40 MDT=1.00 parça, alarm=1
+[15:55:40] [F] owdsg_ani tohum=0
+[15:55:43]    KSTest            recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:55:45]    CVMTest           recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:55:47]    KuiperTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:55:49]    MannWhitneyUTest  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:55:54]    WelchTTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:55:54] [F] owdsg_ani tohum=1
+[15:55:56]    KSTest            recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:55:58]    CVMTest           recall=1.00 F1=0.86 MDT=1.00 parça, alarm=4
+[15:56:00]    KuiperTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:03]    MannWhitneyUTest  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:07]    WelchTTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:07] [F] owdsg_ani tohum=2
+[15:56:10]    KSTest            recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:12]    CVMTest           recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:14]    KuiperTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:17]    MannWhitneyUTest  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:21]    WelchTTest        recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[15:56:21] [F] owdsg_yumusak tohum=0
+[15:56:23]    KSTest            recall=1.00 F1=1.00 MDT=15.00 parça, alarm=3
+[15:56:26]    CVMTest           recall=1.00 F1=1.00 MDT=13.66 parça, alarm=3
+[15:56:28]    KuiperTest        recall=0.33 F1=0.67 MDT=3.00 parça, alarm=2
+[15:56:30]    MannWhitneyUTest  recall=1.00 F1=1.00 MDT=10.66 parça, alarm=3
+[15:56:34]    WelchTTest        recall=1.00 F1=1.00 MDT=10.66 parça, alarm=3
+[15:56:34] [F] owdsg_yumusak tohum=1
+[15:56:37]    KSTest            recall=1.00 F1=0.86 MDT=12.33 parça, alarm=4
+[15:56:39]    CVMTest           recall=1.00 F1=0.86 MDT=10.00 parça, alarm=4
+[15:56:41]    KuiperTest        recall=0.33 F1=0.40 MDT=16.00 parça, alarm=2
+[15:56:44]    MannWhitneyUTest  recall=1.00 F1=0.86 MDT=10.00 parça, alarm=4
+[15:56:48]    WelchTTest        recall=1.00 F1=1.00 MDT=12.00 parça, alarm=3
+[15:56:48] [F] owdsg_yumusak tohum=2
+[15:56:50]    KSTest            recall=1.00 F1=1.00 MDT=11.00 parça, alarm=3
+[15:56:53]    CVMTest           recall=0.67 F1=0.67 MDT=11.50 parça, alarm=3
+[15:56:55]    KuiperTest        recall=0.67 F1=0.80 MDT=14.00 parça, alarm=2
+[15:56:58]    MannWhitneyUTest  recall=0.67 F1=0.67 MDT=11.50 parça, alarm=3
+[15:57:02]    WelchTTest        recall=0.67 F1=0.67 MDT=10.00 parça, alarm=3
+[15:57:02] [F] owdsg_yeni_sinif tohum=0
+[15:57:05]    KSTest            recall=0.33 F1=0.40 MDT=5.00 parça, alarm=2
+[15:57:07]    CVMTest           recall=0.33 F1=0.40 MDT=5.00 parça, alarm=2
+[15:57:09]    KuiperTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:12]    MannWhitneyUTest  recall=0.33 F1=0.40 MDT=5.00 parça, alarm=2
+[15:57:16]    WelchTTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=2
+[15:57:16] [F] owdsg_yeni_sinif tohum=1
+[15:57:19]    KSTest            recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:21]    CVMTest           recall=0.33 F1=0.40 MDT=2.00 parça, alarm=2
+[15:57:23]    KuiperTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:25]    MannWhitneyUTest  recall=0.33 F1=0.40 MDT=2.00 parça, alarm=2
+[15:57:30]    WelchTTest        recall=0.33 F1=0.40 MDT=2.00 parça, alarm=2
+[15:57:30] [F] owdsg_yeni_sinif tohum=2
+[15:57:33]    KSTest            recall=0.33 F1=0.50 MDT=5.00 parça, alarm=1
+[15:57:35]    CVMTest           recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:37]    KuiperTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:39]    MannWhitneyUTest  recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:44]    WelchTTest        recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[15:57:44] Özet:
+                                          episode_recall            f1        mdt_parca           far        toplam_alarm        sure_s       
+                                                    mean    std   mean    std      mean    std   mean    std         mean    std   mean    std
+akis             dedektor                                                                                                                     
+concept          BİZİM MMD-ADWIN-bolge             0.083  0.144  0.133  0.231     2.950    NaN  0.000  0.000        0.333  0.577  2.610  0.736
+                 BİZİM MMD-permutasyon             0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  2.693  0.336
+                 frouros CVMTest                   0.083  0.144  0.133  0.231     0.998    NaN  0.013  0.023        1.000  1.000  2.343  0.040
+                 frouros KSTest                    0.083  0.144  0.133  0.231     0.998    NaN  0.013  0.023        1.000  1.000  1.940  0.139
+                 frouros KuiperTest                0.083  0.144  0.133  0.231     2.998    NaN  0.000  0.000        0.333  0.577  2.107  0.055
+                 frouros MannWhitneyUTest          0.000  0.000  0.000  0.000       NaN    NaN  0.020  0.020        1.000  1.000  2.417  0.051
+                 frouros WelchTTest                0.083  0.144  0.133  0.231     0.998    NaN  0.020  0.035        1.333  1.528  4.433  0.121
+owdsg_ani        BİZİM MMD-ADWIN-bolge             1.000  0.000  1.000  0.000     0.125  0.012  0.000  0.000        3.000  0.000  3.333  1.790
+                 BİZİM MMD-permutasyon             1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000  3.497  1.505
+                 frouros CVMTest                   1.000  0.000  0.952  0.082     0.998  0.000  0.007  0.012        3.333  0.577  2.233  0.031
+                 frouros KSTest                    1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000  1.967  0.155
+                 frouros KuiperTest                1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000  2.127  0.031
+                 frouros MannWhitneyUTest          1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000  2.413  0.060
+                 frouros WelchTTest                1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000  4.310  0.010
+owdsg_yeni_sinif BİZİM MMD-ADWIN-bolge             0.333  0.333  0.400  0.400     2.630  0.136  0.020  0.020        2.333  0.577  4.333  2.336
+                 BİZİM MMD-permutasyon             0.333  0.000  0.400  0.000     0.998  0.000  0.020  0.000        2.000  0.000  5.200  1.257
+                 frouros CVMTest                   0.222  0.192  0.267  0.231     3.498  2.121  0.020  0.000        1.667  0.577  2.337  0.055
+                 frouros KSTest                    0.222  0.192  0.300  0.265     4.998  0.000  0.013  0.012        1.333  0.577  2.033  0.050
+                 frouros KuiperTest                0.000  0.000  0.000  0.000       NaN    NaN  0.007  0.012        1.000  0.000  2.167  0.038
+                 frouros MannWhitneyUTest          0.222  0.192  0.267  0.231     3.498  2.121  0.020  0.000        1.667  0.577  2.427  0.055
+                 frouros WelchTTest                0.111  0.192  0.133  0.231     1.998    NaN  0.027  0.012        1.667  0.577  4.560  0.070
+owdsg_yumusak    BİZİM MMD-ADWIN-bolge             0.111  0.192  0.167  0.289     0.790    NaN  0.000  0.000        0.333  0.577  5.613  0.458
+                 BİZİM MMD-permutasyon             1.000  0.000  1.000  0.000     6.887  0.192  0.000  0.000        6.000  0.000  5.643  0.331
+                 frouros CVMTest                   0.889  0.192  0.841  0.167    11.720  1.843  0.013  0.012        3.333  0.577  2.383  0.234
+                 frouros KSTest                    1.000  0.000  0.952  0.082    12.776  2.037  0.007  0.012        3.333  0.577  1.900  0.044
+                 frouros KuiperTest                0.444  0.192  0.622  0.204    10.998  7.000  0.007  0.012        2.000  0.000  2.133  0.038
+                 frouros MannWhitneyUTest          0.889  0.192  0.841  0.167    10.720  0.752  0.013  0.012        3.333  0.577  2.413  0.012
+                 frouros WelchTTest                0.889  0.192  0.889  0.192    10.887  1.018  0.007  0.012        3.000  0.000  4.413  0.006
+prior            BİZİM MMD-ADWIN-bolge             1.000  0.000  1.000  0.000     1.615  0.475  0.000  0.000        4.000  0.000  4.940  1.932
+                 BİZİM MMD-permutasyon             0.917  0.144  0.952  0.082     1.081  0.144  0.000  0.000        4.000  0.000  5.153  2.127
+                 frouros CVMTest                   0.917  0.144  0.852  0.170     1.248  0.250  0.020  0.020        4.667  0.577  2.207  0.121
+                 frouros KSTest                    0.833  0.144  0.880  0.125     1.248  0.433  0.007  0.012        4.000  0.000  1.927  0.015
+                 frouros KuiperTest                0.417  0.144  0.546  0.135     2.665  1.528  0.007  0.012        2.667  1.528  2.067  0.049
+                 frouros MannWhitneyUTest          0.833  0.289  0.820  0.222     1.248  0.250  0.013  0.012        4.000  1.000  2.350  0.017
+                 frouros WelchTTest                1.000  0.000  0.963  0.064     0.998  0.000  0.007  0.012        4.333  0.577  4.267  0.112

@@ -1,0 +1,37 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Models
+data/raw/*
+data/cifar10_cd/*
+!data/raw/.gitkeep
+!data/cifar10_cd/.gitkeep
+*.pt
+*.pth
+*.onnx
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Results / logs
+results/*.log
+results/plots/*.png
+results/plots/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Büyük üretilmiş veriler (yeniden üretilebilir)
+data/failing_loudly/
+results/demo/*.mp4
+results/demo/*.gif
+.pytest_cache/

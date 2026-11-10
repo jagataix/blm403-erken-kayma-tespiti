@@ -1,0 +1,64 @@
+[15:07:25] prior      t=0 MMD-permutasyon          ResNet-512 tespit 4/4  F1=1.00  MDT=1.25 parça  toplam alarm=4  (6.5 sn)
+[15:07:31] prior      t=0 MMD-ADWIN-bolge          ResNet-512 tespit 4/4  F1=1.00  MDT=1.88 parça  toplam alarm=4  (6.5 sn)
+[15:07:35] prior      t=0 MMD-permutasyon          PCA-32     tespit 4/4  F1=0.89  MDT=1.25 parça  toplam alarm=5  (3.7 sn)
+[15:08:57] prior      t=0 ABCD (Cerqueira ayarı)   PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (82.3 sn)
+[15:09:00] concept    t=0 MMD-permutasyon          ResNet-512 tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (2.5 sn)
+[15:09:02] concept    t=0 MMD-ADWIN-bolge          ResNet-512 tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (2.1 sn)
+[15:09:04] concept    t=0 MMD-permutasyon          PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=1  (1.9 sn)
+[15:10:56] concept    t=0 ABCD (Cerqueira ayarı)   PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (112.1 sn)
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+[15:11:02] owdsg_ani  t=0 MMD-permutasyon          ResNet-512 tespit 3/3  F1=1.00  MDT=1.00 parça  toplam alarm=3  (5.5 sn)
+[15:11:06] owdsg_ani  t=0 MMD-ADWIN-bolge          ResNet-512 tespit 3/3  F1=1.00  MDT=0.14 parça  toplam alarm=3  (4.7 sn)
+[15:11:10] owdsg_ani  t=0 MMD-permutasyon          PCA-32     tespit 3/3  F1=1.00  MDT=1.00 parça  toplam alarm=3  (3.5 sn)
+[15:12:47] owdsg_ani  t=0 ABCD (Cerqueira ayarı)   PCA-32     tespit 2/3  F1=0.80  MDT=2.65 parça  toplam alarm=2  (97.4 sn)
+[15:12:50] prior      t=1 MMD-permutasyon          ResNet-512 tespit 3/4  F1=0.86  MDT=1.00 parça  toplam alarm=4  (2.5 sn)
+[15:12:52] prior      t=1 MMD-ADWIN-bolge          ResNet-512 tespit 4/4  F1=1.00  MDT=1.90 parça  toplam alarm=4  (2.3 sn)
+[15:12:54] prior      t=1 MMD-permutasyon          PCA-32     tespit 3/4  F1=0.86  MDT=1.00 parça  toplam alarm=4  (1.9 sn)
+[15:14:29] prior      t=1 ABCD (Cerqueira ayarı)   PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=1  (94.4 sn)
+[15:14:31] concept    t=1 MMD-permutasyon          ResNet-512 tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (2.5 sn)
+[15:14:33] concept    t=1 MMD-ADWIN-bolge          ResNet-512 tespit 1/4  F1=0.40  MDT=2.95 parça  toplam alarm=1  (2.1 sn)
+[15:14:35] concept    t=1 MMD-permutasyon          PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (1.9 sn)
+[15:15:38] concept    t=1 ABCD (Cerqueira ayarı)   PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (62.2 sn)
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+[15:15:40] owdsg_ani  t=1 MMD-permutasyon          ResNet-512 tespit 3/3  F1=1.00  MDT=1.00 parça  toplam alarm=3  (2.5 sn)
+[15:15:43] owdsg_ani  t=1 MMD-ADWIN-bolge          ResNet-512 tespit 3/3  F1=1.00  MDT=0.12 parça  toplam alarm=3  (2.2 sn)
+[15:15:44] owdsg_ani  t=1 MMD-permutasyon          PCA-32     tespit 3/3  F1=1.00  MDT=1.00 parça  toplam alarm=3  (1.9 sn)
+[15:16:55] owdsg_ani  t=1 ABCD (Cerqueira ayarı)   PCA-32     tespit 2/3  F1=0.67  MDT=1.39 parça  toplam alarm=3  (70.9 sn)
+[15:16:58] prior      t=2 MMD-permutasyon          ResNet-512 tespit 4/4  F1=1.00  MDT=1.00 parça  toplam alarm=4  (2.5 sn)
+[15:17:00] prior      t=2 MMD-ADWIN-bolge          ResNet-512 tespit 4/4  F1=1.00  MDT=1.07 parça  toplam alarm=4  (2.3 sn)
+[15:17:02] prior      t=2 MMD-permutasyon          PCA-32     tespit 4/4  F1=1.00  MDT=1.00 parça  toplam alarm=4  (1.8 sn)
+[15:20:45] prior      t=2 ABCD (Cerqueira ayarı)   PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=1  (222.4 sn)
+[15:20:47] concept    t=2 MMD-permutasyon          ResNet-512 tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (2.5 sn)
+[15:20:49] concept    t=2 MMD-ADWIN-bolge          ResNet-512 tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (2.1 sn)
+[15:20:51] concept    t=2 MMD-permutasyon          PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (1.9 sn)
+[15:21:55] concept    t=2 ABCD (Cerqueira ayarı)   PCA-32     tespit 0/4  F1=0.00  MDT=nan parça  toplam alarm=0  (63.7 sn)
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+[15:21:58] owdsg_ani  t=2 MMD-permutasyon          ResNet-512 tespit 3/3  F1=1.00  MDT=1.00 parça  toplam alarm=3  (2.5 sn)
+[15:22:00] owdsg_ani  t=2 MMD-ADWIN-bolge          ResNet-512 tespit 3/3  F1=1.00  MDT=0.12 parça  toplam alarm=3  (2.2 sn)
+[15:22:02] owdsg_ani  t=2 MMD-permutasyon          PCA-32     tespit 3/3  F1=1.00  MDT=1.00 parça  toplam alarm=3  (1.9 sn)
+[15:23:11] owdsg_ani  t=2 ABCD (Cerqueira ayarı)   PCA-32     tespit 3/3  F1=1.00  MDT=1.71 parça  toplam alarm=3  (68.9 sn)
+
+                                            episode_recall            f1        precision        mdt_parca           far        toplam_alarm         sure_sn        
+                                                      mean    std   mean    std      mean    std      mean    std   mean    std         mean    std     mean     std
+akis      dedektor               oznitelik                                                                                                                          
+concept   ABCD (Cerqueira ayarı) PCA-32              0.000  0.000  0.000  0.000     0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000   79.333  28.387
+          MMD-ADWIN-bolge        ResNet-512          0.083  0.144  0.133  0.231     0.333  0.577     2.950    NaN  0.000  0.000        0.333  0.577    2.100   0.000
+          MMD-permutasyon        PCA-32              0.000  0.000  0.000  0.000     0.000  0.000       NaN    NaN  0.007  0.012        0.333  0.577    1.900   0.000
+                                 ResNet-512          0.000  0.000  0.000  0.000     0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000    2.500   0.000
+owdsg_ani ABCD (Cerqueira ayarı) PCA-32              0.778  0.192  0.822  0.168     0.889  0.192     1.917  0.654  0.007  0.012        2.667  0.577   79.067  15.909
+          MMD-ADWIN-bolge        ResNet-512          1.000  0.000  1.000  0.000     1.000  0.000     0.125  0.012  0.000  0.000        3.000  0.000    3.033   1.443
+          MMD-permutasyon        PCA-32              1.000  0.000  1.000  0.000     1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000    2.433   0.924
+                                 ResNet-512          1.000  0.000  1.000  0.000     1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000    3.500   1.732
+prior     ABCD (Cerqueira ayarı) PCA-32              0.000  0.000  0.000  0.000     0.000  0.000       NaN    NaN  0.013  0.012        0.667  0.577  133.033  77.630
+          MMD-ADWIN-bolge        ResNet-512          1.000  0.000  1.000  0.000     1.000  0.000     1.615  0.475  0.000  0.000        4.000  0.000    3.700   2.425
+          MMD-permutasyon        PCA-32              0.917  0.144  0.915  0.075     0.933  0.115     1.081  0.144  0.007  0.012        4.333  0.577    2.467   1.069
+                                 ResNet-512          0.917  0.144  0.952  0.082     1.000  0.000     1.081  0.144  0.000  0.000        4.000  0.000    3.833   2.309

@@ -1,0 +1,57 @@
+[önbellek] ResNet-18 gömmeleri yüklendi: (50000, 512)
+prior   resnet permutation      seed=0  | tespit 4/4  gecikme=0.25  FP=0  (2.5 sn)
+prior   resnet adwin_cluster    seed=0  | tespit 4/4  gecikme=1.25  FP=0  (2.5 sn)
+prior   resnet adwin_similarity seed=0  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+prior   pixel  permutation      seed=0  | tespit 3/4  gecikme=6.67  FP=3  (7.0 sn)
+prior   pixel  adwin_cluster    seed=0  | tespit 1/4  gecikme=16.00  FP=0  (6.7 sn)
+prior   pixel  adwin_similarity seed=0  | tespit 2/4  gecikme=11.50  FP=0  (8.2 sn)
+prior   resnet permutation      seed=1  | tespit 4/4  gecikme=1.25  FP=0  (2.5 sn)
+prior   resnet adwin_cluster    seed=1  | tespit 4/4  gecikme=1.25  FP=0  (2.3 sn)
+prior   resnet adwin_similarity seed=1  | tespit 1/4  gecikme=7.00  FP=0  (2.5 sn)
+prior   pixel  permutation      seed=1  | tespit 1/4  gecikme=0.00  FP=1  (6.7 sn)
+prior   pixel  adwin_cluster    seed=1  | tespit 2/4  gecikme=4.00  FP=0  (7.1 sn)
+prior   pixel  adwin_similarity seed=1  | tespit 1/4  gecikme=5.00  FP=0  (8.0 sn)
+prior   resnet permutation      seed=2  | tespit 4/4  gecikme=0.00  FP=0  (2.5 sn)
+prior   resnet adwin_cluster    seed=2  | tespit 4/4  gecikme=0.50  FP=0  (2.3 sn)
+prior   resnet adwin_similarity seed=2  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+prior   pixel  permutation      seed=2  | tespit 4/4  gecikme=7.75  FP=0  (6.7 sn)
+prior   pixel  adwin_cluster    seed=2  | tespit 2/4  gecikme=9.00  FP=0  (7.1 sn)
+prior   pixel  adwin_similarity seed=2  | tespit 2/4  gecikme=9.00  FP=0  (8.0 sn)
+concept resnet permutation      seed=0  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+concept resnet adwin_cluster    seed=0  | tespit 0/4  gecikme=nan  FP=0  (2.0 sn)
+concept resnet adwin_similarity seed=0  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+concept pixel  permutation      seed=0  | tespit 0/4  gecikme=nan  FP=0  (7.4 sn)
+concept pixel  adwin_cluster    seed=0  | tespit 0/4  gecikme=nan  FP=0  (6.6 sn)
+concept pixel  adwin_similarity seed=0  | tespit 0/4  gecikme=nan  FP=0  (9.7 sn)
+concept resnet permutation      seed=1  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+concept resnet adwin_cluster    seed=1  | tespit 1/4  gecikme=2.00  FP=0  (2.1 sn)
+concept resnet adwin_similarity seed=1  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+concept pixel  permutation      seed=1  | tespit 0/4  gecikme=nan  FP=0  (6.6 sn)
+concept pixel  adwin_cluster    seed=1  | tespit 0/4  gecikme=nan  FP=0  (6.5 sn)
+concept pixel  adwin_similarity seed=1  | tespit 0/4  gecikme=nan  FP=0  (7.9 sn)
+concept resnet permutation      seed=2  | tespit 0/4  gecikme=nan  FP=0  (2.6 sn)
+concept resnet adwin_cluster    seed=2  | tespit 0/4  gecikme=nan  FP=0  (2.1 sn)
+concept resnet adwin_similarity seed=2  | tespit 0/4  gecikme=nan  FP=0  (2.5 sn)
+concept pixel  permutation      seed=2  | tespit 0/4  gecikme=nan  FP=0  (6.5 sn)
+concept pixel  adwin_cluster    seed=2  | tespit 0/4  gecikme=nan  FP=0  (6.6 sn)
+concept pixel  adwin_similarity seed=2  | tespit 0/4  gecikme=nan  FP=0  (8.0 sn)
+
+================================================================================
+ÖZET (tohumlar üzerinden ortalama)
+================================================================================
+                                  total_alarms  detected  mean_delay_chunks  false_alarms    far
+scenario space  decision                                                                        
+concept  pixel  adwin_cluster            0.000     0.000                NaN         0.000  0.000
+                adwin_similarity         0.000     0.000                NaN         0.000  0.000
+                permutation              0.000     0.000                NaN         0.000  0.000
+         resnet adwin_cluster            0.333     0.333              2.000         0.000  0.000
+                adwin_similarity         0.000     0.000                NaN         0.000  0.000
+                permutation              0.000     0.000                NaN         0.000  0.000
+prior    pixel  adwin_cluster            1.667     1.667              9.667         0.000  0.000
+                adwin_similarity         1.667     1.667              8.500         0.000  0.000
+                permutation              4.000     2.667              4.806         1.333  0.014
+         resnet adwin_cluster            4.000     4.000              1.000         0.000  0.000
+                adwin_similarity         0.333     0.333              7.000         0.000  0.000
+                permutation              4.000     4.000              0.500         0.000  0.000
+
+[OK] Grafik: C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\results\plots\week07_mmd_scores.png

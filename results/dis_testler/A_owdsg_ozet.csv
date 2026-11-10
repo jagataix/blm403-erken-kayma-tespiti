@@ -1,0 +1,9 @@
+,,episode_recall,episode_recall,f1,f1,precision,precision,mdt_parca,mdt_parca,ndt,ndt,far,far,toplam_alarm,toplam_alarm
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+akis,dedektor,,,,,,,,,,,,,,
+owdsg_ani,MMD-ADWIN-bolge,1.0,0.0,1.0,0.0,1.0,0.0,0.125,0.012,0.025,0.002,0.0,0.0,3.0,0.0
+owdsg_ani,MMD-permutasyon,1.0,0.0,1.0,0.0,1.0,0.0,0.998,0.0,0.2,0.0,0.0,0.0,3.0,0.0
+owdsg_yeni_sinif,MMD-ADWIN-bolge,0.333,0.333,0.4,0.4,0.5,0.5,2.63,0.136,0.526,0.027,0.02,0.02,2.333,0.577
+owdsg_yeni_sinif,MMD-permutasyon,0.333,0.0,0.4,0.0,0.5,0.0,0.998,0.0,0.2,0.0,0.02,0.0,2.0,0.0
+owdsg_yumusak,MMD-ADWIN-bolge,0.111,0.192,0.167,0.289,0.333,0.577,0.79,,0.158,,0.0,0.0,0.333,0.577
+owdsg_yumusak,MMD-permutasyon,1.0,0.0,1.0,0.0,1.0,0.0,6.887,0.192,1.377,0.038,0.0,0.0,6.0,0.0

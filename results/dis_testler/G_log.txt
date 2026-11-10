@@ -1,0 +1,125 @@
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:57:54] [G] prior tohum=0
+[15:58:14]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (20 s)
+[15:59:23]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[15:59:24]    menelaus HDDDM             recall=1.00 F1=0.53 MDT=2.50 parça, alarm=12 (1 s)
+[15:59:24] [G] prior tohum=1
+[15:59:43]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=1 (19 s)
+[16:00:51]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[16:00:52]    menelaus HDDDM             recall=0.25 F1=0.20 MDT=3.00 parça, alarm=8 (1 s)
+[16:00:52] [G] prior tohum=2
+[16:01:10]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:02:18]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[16:02:19]    menelaus HDDDM             recall=0.25 F1=0.20 MDT=1.00 parça, alarm=7 (1 s)
+[16:02:19] [G] concept tohum=0
+[16:02:38]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (19 s)
+[16:03:46]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[16:03:48]    menelaus HDDDM             recall=0.50 F1=0.40 MDT=1.50 parça, alarm=7 (1 s)
+[16:03:48] [G] concept tohum=1
+[16:04:06]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:05:14]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[16:05:15]    menelaus HDDDM             recall=0.75 F1=0.55 MDT=4.00 parça, alarm=7 (1 s)
+[16:05:15] [G] concept tohum=2
+[16:05:34]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:06:43]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (69 s)
+[16:06:44]    menelaus HDDDM             recall=0.00 F1=0.00 MDT=nan parça, alarm=6 (1 s)
+[16:06:44] [G] owdsg_ani tohum=0
+[16:07:04]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=3 (20 s)
+[16:08:13]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (69 s)
+[16:08:15]    menelaus HDDDM             recall=0.67 F1=0.50 MDT=1.00 parça, alarm=5 (1 s)
+[16:08:15] [G] owdsg_ani tohum=1
+[16:08:35]    menelaus KdqTreeStreaming  recall=0.33 F1=0.40 MDT=3.16 parça, alarm=3 (20 s)
+[16:09:44]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (69 s)
+[16:09:45]    menelaus HDDDM             recall=1.00 F1=0.62 MDT=1.00 parça, alarm=9 (1 s)
+[16:09:45] [G] owdsg_ani tohum=2
+[16:10:05]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=2 (19 s)
+[16:11:14]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (69 s)
+[16:11:15]    menelaus HDDDM             recall=0.67 F1=0.44 MDT=1.00 parça, alarm=6 (1 s)
+[16:11:15] [G] owdsg_yumusak tohum=0
+[16:11:34]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:12:43]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (69 s)
+[16:12:44]    menelaus HDDDM             recall=0.67 F1=0.50 MDT=10.00 parça, alarm=5 (1 s)
+[16:12:44] [G] owdsg_yumusak tohum=1
+[16:13:03]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (19 s)
+[16:14:13]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (70 s)
+[16:14:14]    menelaus HDDDM             recall=1.00 F1=0.71 MDT=6.66 parça, alarm=9 (1 s)
+[16:14:14] [G] owdsg_yumusak tohum=2
+[16:14:33]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:15:41]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[16:15:42]    menelaus HDDDM             recall=1.00 F1=0.77 MDT=8.00 parça, alarm=8 (1 s)
+[16:15:42] [G] owdsg_yeni_sinif tohum=0
+[16:16:01]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:17:09]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (68 s)
+[16:17:10]    menelaus HDDDM             recall=0.00 F1=0.00 MDT=nan parça, alarm=8 (1 s)
+[16:17:10] [G] owdsg_yeni_sinif tohum=1
+[16:17:29]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (18 s)
+[16:18:41]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (72 s)
+[16:18:44]    menelaus HDDDM             recall=0.67 F1=0.50 MDT=4.00 parça, alarm=5 (3 s)
+[16:18:44] [G] owdsg_yeni_sinif tohum=2
+[16:19:27]    menelaus KdqTreeStreaming  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (43 s)
+[16:21:22]    menelaus PCACD             recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (115 s)
+[16:21:24]    menelaus HDDDM             recall=0.33 F1=0.17 MDT=1.00 parça, alarm=10 (2 s)
+[16:21:24] Özet:
+                                           episode_recall            f1        mdt_parca           far        toplam_alarm         sure_s        
+                                                     mean    std   mean    std      mean    std   mean    std         mean    std    mean     std
+akis             dedektor                                                                                                                        
+concept          BİZİM MMD-ADWIN-bolge              0.083  0.144  0.133  0.231     2.950    NaN  0.000  0.000        0.333  0.577   2.610   0.736
+                 BİZİM MMD-permutasyon              0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000   2.693   0.336
+                 menelaus HDDDM                     0.417  0.382  0.315  0.282     2.748  1.768  0.087  0.012        6.667  0.577   1.340   0.030
+                 menelaus KdqTreeStreaming          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  18.210   0.508
+                 menelaus PCACD                     0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  68.540   0.373
+owdsg_ani        BİZİM MMD-ADWIN-bolge              1.000  0.000  1.000  0.000     0.125  0.012  0.000  0.000        3.000  0.000   3.333   1.790
+                 BİZİM MMD-permutasyon              1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000   3.497   1.505
+                 menelaus HDDDM                     0.778  0.192  0.520  0.087     0.998  0.000  0.080  0.020        6.667  2.082   1.377   0.047
+                 menelaus KdqTreeStreaming          0.111  0.192  0.133  0.231     3.164    NaN  0.033  0.012        2.667  0.577  19.637   0.311
+                 menelaus PCACD                     0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  69.270   0.272
+owdsg_yeni_sinif BİZİM MMD-ADWIN-bolge              0.333  0.333  0.400  0.400     2.630  0.136  0.020  0.020        2.333  0.577   4.333   2.336
+                 BİZİM MMD-permutasyon              0.333  0.000  0.400  0.000     0.998  0.000  0.020  0.000        2.000  0.000   5.200   1.257
+                 menelaus HDDDM                     0.333  0.333  0.222  0.255     2.498  2.121  0.127  0.058        7.667  2.517   2.063   0.881
+                 menelaus KdqTreeStreaming          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  26.333  14.243
+                 menelaus PCACD                     0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  85.043  25.709
+owdsg_yumusak    BİZİM MMD-ADWIN-bolge              0.111  0.192  0.167  0.289     0.790    NaN  0.000  0.000        0.333  0.577   5.613   0.458
+                 BİZİM MMD-permutasyon              1.000  0.000  1.000  0.000     6.887  0.192  0.000  0.000        6.000  0.000   5.643   0.331
+                 menelaus HDDDM                     0.889  0.192  0.661  0.142     8.220  1.678  0.067  0.012        7.333  2.082   1.337   0.108
+                 menelaus KdqTreeStreaming          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  18.320   0.240
+                 menelaus PCACD                     0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  69.153   0.770
+prior            BİZİM MMD-ADWIN-bolge              1.000  0.000  1.000  0.000     1.615  0.475  0.000  0.000        4.000  0.000   4.940   1.932
+                 BİZİM MMD-permutasyon              0.917  0.144  0.952  0.082     1.081  0.144  0.000  0.000        4.000  0.000   5.153   2.127
+                 menelaus HDDDM                     0.500  0.433  0.311  0.192     2.165  1.041  0.113  0.023        9.000  2.646   1.333   0.025
+                 menelaus KdqTreeStreaming          0.000  0.000  0.000  0.000       NaN    NaN  0.007  0.012        0.333  0.577  18.780   1.087
+                 menelaus PCACD                     0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000  68.027   0.439

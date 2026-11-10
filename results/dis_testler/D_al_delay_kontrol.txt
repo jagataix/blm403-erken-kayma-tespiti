@@ -1,0 +1,51 @@
+AL_delay çalıştırılabilirlik kontrolü — Python 3.12.4
+Repo: C:\Users\cagat\blm403\repolar\AL_delay
+
+1) Repo içi modüller (src.*):
+   [YOK ] src.KDE_uncert.drifting_dataset               <- main_active_delay.py, main_al_new.py, single_active_delay.py, single_exp_AL.py, single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.KDE_uncert.load_datasets                  <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.KDE_uncert.memory_buffers                 <- density_based_detector.py, density_detector_new.py
+   [YOK ] src.KDE_uncert.propagate_wrapper              <- single_exp_AL.py, single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.KDE_uncert.propagate_wrapper_new          <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.KDE_uncert.single_exp_AL                  <- main_active_delay.py, single_active_delay.py
+   [YOK ] src.KDE_uncert.single_exp_AL_drift_new        <- main_AL_drift.py
+   [YOK ] src.KDE_uncert.train_utils                    <- feature_collapse.py
+   [YOK ] src.concept_drift.skflow_detectors            <- active_learning_drift.py, main_active_delay.py, main_al_new.py, single_active_delay.py, single_exp_AL.py, single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.concept_drift.syth_data_creation          <- drifting_dataset.py
+   [YOK ] src.denstream.DenStream                       <- density_based_detector.py, density_detector_new.py
+   [YOK ] src.models.AEs                                <- density_based_detector.py, density_detector_new.py, feautre_collaps_old.py, toy_confidence.py
+   [YOK ] src.models.MultiTaskClassification            <- density_based_detector.py, density_detector_new.py, feautre_collaps_old.py, toy_confidence.py
+   [YOK ] src.models.fc_resnet                          <- feature_collapse.py
+   [VAR ] src.single_exp_AL_new                         <- main_al_new.py
+   [YOK ] src.stream_al.budget_manager.biqf             <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.budget_manager.fixed_budget     <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.budget_manager.uncertainty_budget <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.classifier.pwc_wrapper          <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.selection_strategies.base       <- propagate_wrapper_new.py
+   [YOK ] src.stream_al.selection_strategies.baseline   <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.selection_strategies.delay_wrapper <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.selection_strategies.pal        <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.selection_strategies.uncertainty <- single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.stream_al.util.split_training_data        <- propagate_wrapper_new.py, single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.utils.concept_drift_datasets              <- drifting_dataset.py, induced_drift_datasets.py
+   [YOK ] src.utils.induce_concept_drift                <- active_learning.py, density_based_detector.py, density_detector_new.py, drifting_dataset.py, induced_drift_datasets.py, toy_confidence.py
+   [YOK ] src.utils.log_utils                           <- active_learning.py, density_based_detector.py, density_detector_new.py, feautre_collaps_old.py, toy_confidence.py
+   [YOK ] src.utils.montecarlo_dropout                  <- toy_confidence.py
+   [YOK ] src.utils.new_dataload                        <- active_learning.py, density_based_detector.py, density_detector_new.py, feautre_collaps_old.py, main_AL_drift.py, main_active_delay.py, main_al_new.py, single_active_delay.py, single_exp_AL.py, single_exp_AL_drift_new.py, single_exp_AL_new.py, toy_confidence.py
+   [YOK ] src.utils.saver                               <- main_AL_drift.py, main_active_delay.py, main_al_new.py, single_active_delay.py, single_exp_AL.py, single_exp_AL_drift_new.py, single_exp_AL_new.py
+   [YOK ] src.utils.torch_utils                         <- density_based_detector.py, density_detector_new.py, toy_confidence.py
+   [YOK ] src.utils.training_helper_v3                  <- active_learning.py, density_based_detector.py, density_detector_new.py, feautre_collaps_old.py, memory_buffers.py, toy_confidence.py
+   [YOK ] src.utils.utils                               <- density_based_detector.py, density_detector_new.py, feature_collapse.py, feautre_collaps_old.py, toy_confidence.py
+
+2) Dış bağımlılıklar (bu ortamda kurulu mu):
+   [YOK   ] skmultiflow
+   [YOK   ] skactiveml
+   [KURULU] torch
+   [KURULU] sklearn
+   [KURULU] numpy
+
+SONUÇ:
+   Repo içi 34 modülden 33 tanesi repoda YOK (yazarlar kodun tamamını yayımlamamış; README: 'TODO: add polished code').
+   scikit-multiflow 2021'den beri bakımsız ve Python 3.12 için paket sunmuyor.
+   => Depo bu haliyle çalıştırılamaz. PRopagate yöntemi makaleden yeniden
+      gerçeklenmeden karşılaştırmaya alınamaz (kapsam dışı, raporda belirtilecek).

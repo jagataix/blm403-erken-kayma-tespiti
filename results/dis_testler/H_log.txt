@@ -1,0 +1,201 @@
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:38:23] [H] prior tohum=0
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+[15:38:40]    önbellek: prior t=0 MMD-permutasyon -> 4 alarm
+[15:38:47]    önbellek: prior t=0 MMD-ADWIN-bolge -> 4 alarm
+[15:39:27]    D3 (repo örneği w=100)    recall=1.00 F1=0.42 MDT=0.48 parça, alarm=187 (39 s)
+[15:39:43]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (16 s)
+[15:39:43] [H] prior tohum=1
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+[15:39:58]    önbellek: prior t=1 MMD-permutasyon -> 4 alarm
+[15:40:03]    önbellek: prior t=1 MMD-ADWIN-bolge -> 4 alarm
+[15:40:28]    D3 (repo örneği w=100)    recall=1.00 F1=0.42 MDT=0.34 parça, alarm=188 (24 s)
+[15:40:40]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (12 s)
+[15:40:40] [H] prior tohum=2
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+[15:40:48]    önbellek: prior t=2 MMD-permutasyon -> 4 alarm
+[15:40:51]    önbellek: prior t=2 MMD-ADWIN-bolge -> 4 alarm
+[15:41:21]    D3 (repo örneği w=100)    recall=1.00 F1=0.40 MDT=0.21 parça, alarm=181 (29 s)
+[15:41:32]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (12 s)
+[15:41:32] [H] concept tohum=0
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+[15:41:40]    önbellek: concept t=0 MMD-permutasyon -> 0 alarm
+[15:41:42]    önbellek: concept t=0 MMD-ADWIN-bolge -> 0 alarm
+[15:42:03]    D3 (repo örneği w=100)    recall=1.00 F1=0.38 MDT=0.14 parça, alarm=178 (21 s)
+[15:42:15]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (12 s)
+[15:42:15] [H] concept tohum=1
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+[15:42:23]    önbellek: concept t=1 MMD-permutasyon -> 0 alarm
+[15:42:27]    önbellek: concept t=1 MMD-ADWIN-bolge -> 1 alarm
+[15:42:46]    D3 (repo örneği w=100)    recall=1.00 F1=0.41 MDT=0.26 parça, alarm=207 (19 s)
+[15:42:58]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (12 s)
+[15:42:58] [H] concept tohum=2
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+[15:43:06]    önbellek: concept t=2 MMD-permutasyon -> 0 alarm
+[15:43:08]    önbellek: concept t=2 MMD-ADWIN-bolge -> 0 alarm
+[15:43:28]    D3 (repo örneği w=100)    recall=1.00 F1=0.36 MDT=0.51 parça, alarm=171 (20 s)
+[15:43:40]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (12 s)
+[15:43:40] [H] owdsg_ani tohum=0
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+[15:43:47]    önbellek: owdsg_ani t=0 MMD-permutasyon -> 3 alarm
+[15:43:50]    önbellek: owdsg_ani t=0 MMD-ADWIN-bolge -> 3 alarm
+[15:44:09]    D3 (repo örneği w=100)    recall=1.00 F1=0.30 MDT=0.20 parça, alarm=186 (19 s)
+[15:44:23]    D3 (parça ölçekli w=500)  recall=1.00 F1=1.00 MDT=0.20 parça, alarm=3 (14 s)
+[15:44:23] [H] owdsg_ani tohum=1
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+[15:44:32]    önbellek: owdsg_ani t=1 MMD-permutasyon -> 3 alarm
+[15:44:34]    önbellek: owdsg_ani t=1 MMD-ADWIN-bolge -> 3 alarm
+[15:45:01]    D3 (repo örneği w=100)    recall=1.00 F1=0.31 MDT=0.02 parça, alarm=188 (27 s)
+[15:45:23]    D3 (parça ölçekli w=500)  recall=1.00 F1=1.00 MDT=0.20 parça, alarm=3 (21 s)
+[15:45:23] [H] owdsg_ani tohum=2
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+[15:45:35]    önbellek: owdsg_ani t=2 MMD-permutasyon -> 3 alarm
+[15:45:41]    önbellek: owdsg_ani t=2 MMD-ADWIN-bolge -> 3 alarm
+[15:46:18]    D3 (repo örneği w=100)    recall=1.00 F1=0.31 MDT=0.08 parça, alarm=191 (37 s)
+[15:46:39]    D3 (parça ölçekli w=500)  recall=1.00 F1=1.00 MDT=0.20 parça, alarm=3 (21 s)
+[15:46:39] [H] owdsg_yumusak tohum=0
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:46:52]    önbellek: owdsg_yumusak t=0 MMD-permutasyon -> 6 alarm
+[15:46:57]    önbellek: owdsg_yumusak t=0 MMD-ADWIN-bolge -> 0 alarm
+[15:47:38]    D3 (repo örneği w=100)    recall=1.00 F1=0.77 MDT=0.37 parça, alarm=175 (39 s)
+[15:47:59]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (22 s)
+[15:47:59] [H] owdsg_yumusak tohum=1
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:48:15]    önbellek: owdsg_yumusak t=1 MMD-permutasyon -> 6 alarm
+[15:48:21]    önbellek: owdsg_yumusak t=1 MMD-ADWIN-bolge -> 1 alarm
+[15:49:00]    D3 (repo örneği w=100)    recall=1.00 F1=0.73 MDT=0.39 parça, alarm=197 (37 s)
+[15:49:21]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (21 s)
+[15:49:21] [H] owdsg_yumusak tohum=2
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:49:33]    önbellek: owdsg_yumusak t=2 MMD-permutasyon -> 6 alarm
+[15:49:38]    önbellek: owdsg_yumusak t=2 MMD-ADWIN-bolge -> 0 alarm
+[15:50:17]    D3 (repo örneği w=100)    recall=1.00 F1=0.73 MDT=0.71 parça, alarm=185 (38 s)
+[15:50:38]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (21 s)
+[15:50:38] [H] owdsg_yeni_sinif tohum=0
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:50:50]    önbellek: owdsg_yeni_sinif t=0 MMD-permutasyon -> 2 alarm
+[15:50:53]    önbellek: owdsg_yeni_sinif t=0 MMD-ADWIN-bolge -> 2 alarm
+[15:51:15]    D3 (repo örneği w=100)    recall=1.00 F1=0.37 MDT=0.11 parça, alarm=185 (21 s)
+[15:51:36]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (21 s)
+[15:51:36] [H] owdsg_yeni_sinif tohum=1
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:51:50]    önbellek: owdsg_yeni_sinif t=1 MMD-permutasyon -> 2 alarm
+[15:51:57]    önbellek: owdsg_yeni_sinif t=1 MMD-ADWIN-bolge -> 2 alarm
+[15:52:37]    D3 (repo örneği w=100)    recall=1.00 F1=0.27 MDT=0.41 parça, alarm=187 (38 s)
+[15:52:58]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (21 s)
+[15:52:58] [H] owdsg_yeni_sinif tohum=2
+C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\kod\dis_testler\bizim_onbellek.py:1: SyntaxWarning: invalid escape sequence '\S'
+  """
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[15:53:10]    önbellek: owdsg_yeni_sinif t=2 MMD-permutasyon -> 2 alarm
+[15:53:13]    önbellek: owdsg_yeni_sinif t=2 MMD-ADWIN-bolge -> 3 alarm
+[15:53:45]    D3 (repo örneği w=100)    recall=1.00 F1=0.30 MDT=0.24 parça, alarm=170 (31 s)
+[15:54:06]    D3 (parça ölçekli w=500)  recall=0.00 F1=0.00 MDT=nan parça, alarm=0 (22 s)
+[15:54:06] Özet:
+                                          episode_recall            f1        mdt_parca           far        toplam_alarm          sure_s       
+                                                    mean    std   mean    std      mean    std   mean    std         mean     std    mean    std
+akis             dedektor                                                                                                                       
+concept          BİZİM MMD-ADWIN-bolge             0.083  0.144  0.133  0.231     2.950    NaN  0.000  0.000        0.333   0.577   2.610  0.736
+                 BİZİM MMD-permutasyon             0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000   0.000   2.693  0.336
+                 D3 (parça ölçekli w=500)          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000   0.000  11.753  0.253
+                 D3 (repo örneği w=100)            1.000  0.000  0.382  0.026     0.303  0.187  2.380  0.139      185.333  19.088  19.810  0.975
+owdsg_ani        BİZİM MMD-ADWIN-bolge             1.000  0.000  1.000  0.000     0.125  0.012  0.000  0.000        3.000   0.000   3.333  1.790
+                 BİZİM MMD-permutasyon             1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000   0.000   3.497  1.505
+                 D3 (parça ölçekli w=500)          1.000  0.000  1.000  0.000     0.200  0.000  0.000  0.000        3.000   0.000  18.627  4.058
+                 D3 (repo örneği w=100)            1.000  0.000  0.306  0.002     0.100  0.092  2.687  0.083      188.333   2.517  27.583  8.676
+owdsg_yeni_sinif BİZİM MMD-ADWIN-bolge             0.333  0.333  0.400  0.400     2.630  0.136  0.020  0.020        2.333   0.577   4.333  2.336
+                 BİZİM MMD-permutasyon             0.333  0.000  0.400  0.000     0.998  0.000  0.020  0.000        2.000   0.000   5.200  1.257
+                 D3 (parça ölçekli w=500)          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000   0.000  21.197  0.514
+                 D3 (repo örneği w=100)            1.000  0.000  0.314  0.049     0.253  0.154  2.587  0.185      180.667   9.292  30.273  8.628
+owdsg_yumusak    BİZİM MMD-ADWIN-bolge             0.111  0.192  0.167  0.289     0.790    NaN  0.000  0.000        0.333   0.577   5.613  0.458
+                 BİZİM MMD-permutasyon             1.000  0.000  1.000  0.000     6.887  0.192  0.000  0.000        6.000   0.000   5.643  0.331
+                 D3 (parça ölçekli w=500)          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000   0.000  21.133  0.533
+                 D3 (repo örneği w=100)            1.000  0.000  0.744  0.019     0.491  0.187  1.467  0.167      185.667  11.015  37.717  0.790
+prior            BİZİM MMD-ADWIN-bolge             1.000  0.000  1.000  0.000     1.615  0.475  0.000  0.000        4.000   0.000   4.940  1.932
+                 BİZİM MMD-permutasyon             0.917  0.144  0.952  0.082     1.081  0.144  0.000  0.000        4.000   0.000   5.153  2.127
+                 D3 (parça ölçekli w=500)          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000   0.000  13.133  2.285
+                 D3 (repo örneği w=100)            1.000  0.000  0.413  0.009     0.347  0.138  2.353  0.058      185.333   3.786  30.820  7.560

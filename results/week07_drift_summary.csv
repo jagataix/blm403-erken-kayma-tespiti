@@ -1,0 +1,15 @@
+,,,total_alarms,total_alarms,detected,detected,missed,missed,mean_delay_chunks,mean_delay_chunks,false_alarms,false_alarms,far,far
+,,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+scenario,space,decision,,,,,,,,,,,,
+concept,pixel,adwin_cluster,0.0,0.0,0.0,0.0,4.0,0.0,,,0.0,0.0,0.0,0.0
+concept,pixel,adwin_similarity,0.0,0.0,0.0,0.0,4.0,0.0,,,0.0,0.0,0.0,0.0
+concept,pixel,permutation,0.0,0.0,0.0,0.0,4.0,0.0,,,0.0,0.0,0.0,0.0
+concept,resnet,adwin_cluster,0.333,0.577,0.333,0.577,3.667,0.577,2.0,,0.0,0.0,0.0,0.0
+concept,resnet,adwin_similarity,0.0,0.0,0.0,0.0,4.0,0.0,,,0.0,0.0,0.0,0.0
+concept,resnet,permutation,0.0,0.0,0.0,0.0,4.0,0.0,,,0.0,0.0,0.0,0.0
+prior,pixel,adwin_cluster,1.667,0.577,1.667,0.577,2.333,0.577,9.667,6.028,0.0,0.0,0.0,0.0
+prior,pixel,adwin_similarity,1.667,0.577,1.667,0.577,2.333,0.577,8.5,3.279,0.0,0.0,0.0,0.0
+prior,pixel,permutation,4.0,2.0,2.667,1.528,1.333,1.528,4.806,4.197,1.333,1.528,0.014,0.016
+prior,resnet,adwin_cluster,4.0,0.0,4.0,0.0,0.0,0.0,1.0,0.433,0.0,0.0,0.0,0.0
+prior,resnet,adwin_similarity,0.333,0.577,0.333,0.577,3.667,0.577,7.0,,0.0,0.0,0.0,0.0
+prior,resnet,permutation,4.0,0.0,4.0,0.0,0.0,0.0,0.5,0.661,0.0,0.0,0.0,0.0
