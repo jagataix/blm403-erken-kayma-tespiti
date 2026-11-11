@@ -1,0 +1,93 @@
+kayma,dedektor,10,20,50,100,200,500,1000
+rand,BİZİM MMD-permütasyon (ResNet-18),0.0,0.0,0.0,0.15,0.1,0.05,0.1
+rand,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+rand,alibi KSDrift (ResNet-18),0.05,0.0,0.05,0.05,0.0,0.0,0.0
+rand,alibi LSDDDrift (ResNet-18),0.1,0.0,0.0,0.15,0.05,0.05,0.15
+gn_small_0.1,BİZİM MMD-permütasyon (ResNet-18),0.0,0.0,0.0,0.1,0.1,0.05,0.1
+gn_small_0.1,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+gn_small_0.1,alibi KSDrift (ResNet-18),0.05,0.0,0.05,0.05,0.05,0.0,0.0
+gn_small_0.1,alibi LSDDDrift (ResNet-18),0.1,0.0,0.0,0.15,0.05,0.05,0.15
+gn_small_0.5,BİZİM MMD-permütasyon (ResNet-18),0.0,0.0,0.0,0.2,0.1,0.15,0.25
+gn_small_0.5,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+gn_small_0.5,alibi KSDrift (ResNet-18),0.05,0.0,0.1,0.05,0.0,0.05,0.0
+gn_small_0.5,alibi LSDDDrift (ResNet-18),0.1,0.0,0.0,0.15,0.05,0.1,0.1
+gn_small_1.0,BİZİM MMD-permütasyon (ResNet-18),0.0,0.1,0.1,0.3,0.5,0.9,0.9
+gn_small_1.0,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+gn_small_1.0,alibi KSDrift (ResNet-18),0.05,0.0,0.1,0.15,0.2,0.5,0.75
+gn_small_1.0,alibi LSDDDrift (ResNet-18),0.1,0.05,0.0,0.15,0.05,0.1,0.35
+gn_medium_0.1,BİZİM MMD-permütasyon (ResNet-18),0.05,0.2,0.3,0.5,0.8,1.0,1.0
+gn_medium_0.1,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+gn_medium_0.1,alibi KSDrift (ResNet-18),0.1,0.15,0.1,0.2,0.2,0.65,0.9
+gn_medium_0.1,alibi LSDDDrift (ResNet-18),0.05,0.1,0.1,0.25,0.25,0.5,0.85
+gn_medium_0.5,BİZİM MMD-permütasyon (ResNet-18),0.75,0.95,1.0,1.0,1.0,1.0,1.0
+gn_medium_0.5,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+gn_medium_0.5,alibi KSDrift (ResNet-18),0.6,0.8,1.0,1.0,1.0,1.0,1.0
+gn_medium_0.5,alibi LSDDDrift (ResNet-18),0.4,0.65,0.95,1.0,1.0,1.0,1.0
+gn_medium_1.0,BİZİM MMD-permütasyon (ResNet-18),1.0,1.0,1.0,1.0,1.0,1.0,1.0
+gn_medium_1.0,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.05,0.05
+gn_medium_1.0,alibi KSDrift (ResNet-18),1.0,1.0,1.0,1.0,1.0,1.0,1.0
+gn_medium_1.0,alibi LSDDDrift (ResNet-18),0.95,1.0,1.0,1.0,1.0,1.0,1.0
+gn_large_0.1,BİZİM MMD-permütasyon (ResNet-18),0.25,0.35,0.6,0.9,1.0,1.0,1.0
+gn_large_0.1,BİZİM MMD-permütasyon (ham piksel),0.0,0.0,0.0,0.1,0.0,0.05,0.05
+gn_large_0.1,alibi KSDrift (ResNet-18),0.25,0.1,0.25,0.7,0.75,1.0,1.0
+gn_large_0.1,alibi LSDDDrift (ResNet-18),0.05,0.05,0.15,0.45,0.65,1.0,1.0
+gn_large_0.5,BİZİM MMD-permütasyon (ResNet-18),0.95,1.0,1.0,1.0,1.0,1.0,1.0
+gn_large_0.5,BİZİM MMD-permütasyon (ham piksel),0.0,0.0,0.0,0.1,0.1,0.35,0.75
+gn_large_0.5,alibi KSDrift (ResNet-18),0.9,1.0,1.0,1.0,1.0,1.0,1.0
+gn_large_0.5,alibi LSDDDrift (ResNet-18),0.7,0.95,1.0,1.0,1.0,1.0,1.0
+gn_large_1.0,BİZİM MMD-permütasyon (ResNet-18),1.0,1.0,1.0,1.0,1.0,1.0,1.0
+gn_large_1.0,BİZİM MMD-permütasyon (ham piksel),0.0,0.0,0.1,0.4,0.85,1.0,1.0
+gn_large_1.0,alibi KSDrift (ResNet-18),1.0,1.0,1.0,1.0,1.0,1.0,1.0
+gn_large_1.0,alibi LSDDDrift (ResNet-18),1.0,1.0,1.0,1.0,1.0,1.0,1.0
+img_small_0.1,BİZİM MMD-permütasyon (ResNet-18),0.0,0.0,0.0,0.15,0.1,0.1,0.15
+img_small_0.1,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.05,0.05
+img_small_0.1,alibi KSDrift (ResNet-18),0.0,0.05,0.05,0.1,0.0,0.0,0.1
+img_small_0.1,alibi LSDDDrift (ResNet-18),0.05,0.0,0.0,0.15,0.0,0.1,0.15
+img_small_0.5,BİZİM MMD-permütasyon (ResNet-18),0.0,0.0,0.3,0.65,1.0,1.0,1.0
+img_small_0.5,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.05
+img_small_0.5,alibi KSDrift (ResNet-18),0.1,0.2,0.3,0.6,0.95,1.0,1.0
+img_small_0.5,alibi LSDDDrift (ResNet-18),0.15,0.15,0.3,0.7,0.95,1.0,1.0
+img_small_1.0,BİZİM MMD-permütasyon (ResNet-18),0.1,0.5,1.0,1.0,1.0,1.0,1.0
+img_small_1.0,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.05,0.05
+img_small_1.0,alibi KSDrift (ResNet-18),0.0,0.65,0.95,1.0,1.0,1.0,1.0
+img_small_1.0,alibi LSDDDrift (ResNet-18),0.3,0.75,0.9,1.0,1.0,1.0,1.0
+img_medium_0.1,BİZİM MMD-permütasyon (ResNet-18),0.0,0.0,0.0,0.2,0.1,0.05,0.45
+img_medium_0.1,BİZİM MMD-permütasyon (ham piksel),0.0,0.0,0.05,0.1,0.0,0.0,0.05
+img_medium_0.1,alibi KSDrift (ResNet-18),0.05,0.0,0.05,0.15,0.0,0.0,0.1
+img_medium_0.1,alibi LSDDDrift (ResNet-18),0.1,0.0,0.0,0.1,0.0,0.05,0.3
+img_medium_0.5,BİZİM MMD-permütasyon (ResNet-18),0.1,0.6,0.7,1.0,1.0,1.0,1.0
+img_medium_0.5,BİZİM MMD-permütasyon (ham piksel),0.0,0.0,0.1,0.15,0.0,0.0,0.1
+img_medium_0.5,alibi KSDrift (ResNet-18),0.25,0.25,0.6,0.9,1.0,1.0,1.0
+img_medium_0.5,alibi LSDDDrift (ResNet-18),0.05,0.45,0.5,1.0,1.0,1.0,1.0
+img_medium_1.0,BİZİM MMD-permütasyon (ResNet-18),0.6,1.0,1.0,1.0,1.0,1.0,1.0
+img_medium_1.0,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.1,0.1,0.15,0.45,0.65
+img_medium_1.0,alibi KSDrift (ResNet-18),0.5,0.95,1.0,1.0,1.0,1.0,1.0
+img_medium_1.0,alibi LSDDDrift (ResNet-18),0.4,0.9,1.0,1.0,1.0,1.0,1.0
+img_large_0.1,BİZİM MMD-permütasyon (ResNet-18),0.0,0.05,0.0,0.2,0.25,0.45,0.85
+img_large_0.1,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.0,0.1,0.0,0.0,0.1
+img_large_0.1,alibi KSDrift (ResNet-18),0.0,0.0,0.0,0.2,0.2,0.05,0.4
+img_large_0.1,alibi LSDDDrift (ResNet-18),0.05,0.05,0.0,0.15,0.05,0.1,0.6
+img_large_0.5,BİZİM MMD-permütasyon (ResNet-18),0.35,0.8,1.0,1.0,1.0,1.0,1.0
+img_large_0.5,BİZİM MMD-permütasyon (ham piksel),0.1,0.0,0.3,0.4,0.55,1.0,1.0
+img_large_0.5,alibi KSDrift (ResNet-18),0.3,0.65,0.9,1.0,1.0,1.0,1.0
+img_large_0.5,alibi LSDDDrift (ResNet-18),0.05,0.65,1.0,1.0,1.0,1.0,1.0
+img_large_1.0,BİZİM MMD-permütasyon (ResNet-18),1.0,1.0,1.0,1.0,1.0,1.0,1.0
+img_large_1.0,BİZİM MMD-permütasyon (ham piksel),0.0,0.25,0.65,0.9,1.0,1.0,1.0
+img_large_1.0,alibi KSDrift (ResNet-18),0.9,1.0,1.0,1.0,1.0,1.0,1.0
+img_large_1.0,alibi LSDDDrift (ResNet-18),0.95,1.0,1.0,1.0,1.0,1.0,1.0
+ko_0.1,BİZİM MMD-permütasyon (ResNet-18),0.15,0.0,0.0,0.05,0.1,0.05,0.05
+ko_0.1,BİZİM MMD-permütasyon (ham piksel),0.0,0.05,0.0,0.0,0.15,0.05,0.0
+ko_0.1,alibi KSDrift (ResNet-18),0.1,0.0,0.0,0.05,0.0,0.05,0.0
+ko_0.1,alibi LSDDDrift (ResNet-18),0.15,0.05,0.0,0.05,0.1,0.1,0.15
+ko_0.5,BİZİM MMD-permütasyon (ResNet-18),0.05,0.05,0.0,0.15,0.25,0.35,0.3
+ko_0.5,BİZİM MMD-permütasyon (ham piksel),0.05,0.1,0.05,0.0,0.15,0.25,0.1
+ko_0.5,alibi KSDrift (ResNet-18),0.05,0.0,0.0,0.1,0.05,0.05,0.1
+ko_0.5,alibi LSDDDrift (ResNet-18),0.0,0.1,0.0,0.15,0.3,0.35,0.25
+ko_1.0,BİZİM MMD-permütasyon (ResNet-18),0.0,0.25,0.2,0.15,0.45,0.95,0.9
+ko_1.0,BİZİM MMD-permütasyon (ham piksel),0.05,0.1,0.05,0.1,0.2,0.5,0.55
+ko_1.0,alibi KSDrift (ResNet-18),0.05,0.05,0.1,0.0,0.15,0.3,0.7
+ko_1.0,alibi LSDDDrift (ResNet-18),0.05,0.15,0.2,0.1,0.45,0.8,0.8
+cifar10.1,BİZİM MMD-permütasyon (ResNet-18),0.05,0.05,0.25,0.35,0.65,1.0,1.0
+cifar10.1,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.1,0.0,0.15,0.1,0.15
+cifar10.1,alibi KSDrift (ResNet-18),0.0,0.2,0.05,0.1,0.35,0.8,0.85
+cifar10.1,alibi LSDDDrift (ResNet-18),0.0,0.1,0.2,0.3,0.45,0.85,1.0

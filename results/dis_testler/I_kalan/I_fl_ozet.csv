@@ -1,0 +1,13 @@
+kayma,dedektor,10,20,50,100,200,500,1000
+cifar10.1,BİZİM MMD-permütasyon (ResNet-18),0.05,0.05,0.25,0.35,0.65,1.0,1.0
+cifar10.1,BİZİM MMD-permütasyon (ham piksel),0.05,0.0,0.1,0.0,0.15,0.1,0.15
+cifar10.1,alibi KSDrift (ResNet-18),0.0,0.2,0.05,0.1,0.35,0.8,0.85
+cifar10.1,alibi LSDDDrift (ResNet-18),0.0,0.1,0.2,0.3,0.45,0.85,1.0
+ko_0.5,BİZİM MMD-permütasyon (ResNet-18),0.05,0.05,0.0,0.15,0.25,0.35,0.3
+ko_0.5,BİZİM MMD-permütasyon (ham piksel),0.05,0.1,0.05,0.0,0.15,0.25,0.1
+ko_0.5,alibi KSDrift (ResNet-18),0.05,0.0,0.0,0.1,0.05,0.05,0.1
+ko_0.5,alibi LSDDDrift (ResNet-18),0.0,0.1,0.0,0.15,0.3,0.35,0.25
+ko_1.0,BİZİM MMD-permütasyon (ResNet-18),0.0,0.25,0.2,0.15,0.45,0.95,0.9
+ko_1.0,BİZİM MMD-permütasyon (ham piksel),0.05,0.1,0.05,0.1,0.2,0.5,0.55
+ko_1.0,alibi KSDrift (ResNet-18),0.05,0.05,0.1,0.0,0.15,0.3,0.7
+ko_1.0,alibi LSDDDrift (ResNet-18),0.05,0.15,0.2,0.1,0.45,0.8,0.8

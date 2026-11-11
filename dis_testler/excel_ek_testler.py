@@ -17,7 +17,8 @@ from openpyxl.utils import get_column_letter
 
 KOD = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SONUC = os.path.join(KOD, "results", "dis_testler")
-CIKTI = os.path.join(KOD, "..", "haftalik-gorusmeler", "Hafta-08", "dokumanlar", "Hafta08_Ek_Testler_Sonuclar.xlsx")
+CIKTI = os.path.join(KOD, "..", "haftalik-gorusmeler", "Hafta-08", "dokumanlar", "Hafta08_Ek_Testler_Sonuclar_v2.xlsx")
+SURUM = "v2 (11 Kasım 2026: E ve I eklendi; I = 10 Kasım koşusunun 20 kayması + 11 Kasım kalan 3 kayma, bkz. I_fl_KAYNAK.txt)"
 
 AKISLAR = ["prior", "concept", "owdsg_ani", "owdsg_yumusak", "owdsg_yeni_sinif"]
 AKIS_BASLIK = ["prior", "concept", "OWDSG ani", "OWDSG yumuşak", "OWDSG yeni sınıf"]
@@ -127,6 +128,67 @@ def pivot_sayfa(wb, ad, df, metrik, baslik, aciklama, fmt, ortalama=True):
     return ws, son
 
 
+I_AILE = "I_fl_aile_ozet.csv"
+AILE_AD = {"rand": "Kayma yok (I. tip hata)", "gn": "Gauss gürültüsü", "img": "Görüntü dönüşümü",
+           "ko": "Sınıf çıkarma", "cifar10.1": "CIFAR-10.1 (doğal kayma)"}
+
+
+def i_aile():
+    yol = os.path.join(SONUC, I_AILE)
+    return pd.read_csv(yol) if os.path.exists(yol) else None
+
+
+def i_kisa_ozet():
+    a = i_aile()
+    if a is None:
+        return ""
+    s = "1000"
+    parcalar = []
+    for aile in ["gn", "img", "ko", "cifar10.1"]:
+        alt = a[a.aile == aile].set_index("dedektor")[s]
+        parcalar.append(f"{AILE_AD[aile]} n=1000: " + ", ".join(
+            f"{d.replace('BİZİM MMD-permütasyon', 'BİZİM').replace('alibi ', '')} {v:.2f}" for d, v in alt.items()))
+    return " | ".join(parcalar)
+
+
+def i_degerlendirme():
+    a = i_aile()
+    if a is None:
+        return []
+    sat = []
+    for aile in ["rand", "gn", "img", "ko", "cifar10.1"]:
+        alt = a[a.aile == aile].set_index("dedektor")
+        metin = "; ".join(f"{d}: n=100 → {r['100']:.2f}, n=1000 → {r['1000']:.2f}" for d, r in alt.iterrows())
+        sat.append(("v2 · Test I", f"{AILE_AD[aile]} — tespit oranı: {metin}", "I_Aile"))
+    return sat
+
+
+def i_sayfalari(wb):
+    a = i_aile()
+    if a is None:
+        return
+    from openpyxl.drawing.image import Image as XLImage
+    for ad, dosya, anahtar in [("I_Aile", I_AILE, ["aile", "dedektor"]), ("I_Kayma", "I_fl_ozet.csv", ["kayma", "dedektor"])]:
+        d = pd.read_csv(os.path.join(SONUC, dosya))
+        ws = wb.create_sheet(ad)
+        ust_bilgi(ws, "v2 · Test I — Failing Loudly protokolü (Rabanser ve ark., NeurIPS 2019), CIFAR-10 / CIFAR-10.1",
+                  "Hücre = tespit oranı (α = 0.05, her hücre 20 rastgele koşu; aile sayfasında kaymalar üzerinden ortalama). "
+                  "'Kayma yok' satırında ideal değer ≈ 0.05")
+        baslik_yaz(ws, 4, anahtar + [f"n = {c}" for c in d.columns[2:]])
+        for i, r in enumerate(d.itertuples(index=False), 5):
+            dolgu = BIZIM_FILL if str(r[1]).startswith("BİZİM") else None
+            for j, v in enumerate(r, 1):
+                if j == 1 and anahtar[0] == "aile":
+                    v = AILE_AD.get(v, v)
+                hucre(ws, i, j, v, "0.00" if j > 2 else None, fill=dolgu)
+        ws.freeze_panes = "C5"
+        genislikler(ws, [24, 36] + [10] * (len(d.columns) - 2))
+        if ad == "I_Aile" and os.path.exists(os.path.join(SONUC, "I_fl_grafik.png")):
+            img = XLImage(os.path.join(SONUC, "I_fl_grafik.png"))
+            img.width, img.height = img.width * 0.45, img.height * 0.45
+            ws.add_image(img, f"A{len(d) + 7}")
+
+
 def main():
     df = tum_etiketsiz()
     wb = Workbook()
@@ -153,7 +215,8 @@ def main():
         ("Protokol", "Akış 100 parça × 500 örnek, ResNet-18 512-d gömme; değerlendirme Cerqueira EvaluateDriftDetector, max_delay 2500"),
         ("", "Bizim dedektörler: MMD² permütasyon (B=200, α=0.01) ve bölge-ADWIN (K-Means K=10). 3 tohum (0,1,2)"),
         ("Not", "Mavi satırlar bizim yöntemimiz. 'eksik akış' = o test o akışta koşulmadı (B yalnızca 3 akış)"),
-        ("Not", "E (alibi-detect) ve I (Failing Loudly) koşusu bellek yetersizliğinden kesildi; sonuçları geldiğinde bu dosya yeniden üretilir"),
+        ("Sürüm", SURUM + ". v1 (8 Kasım) A–H içeriyordu; E ve I o koşuda bellek yetersizliğinden kesilmişti"),
+        ("I_Aile / I_Kayma", "Test I (Failing Loudly): kayma ailesi ve kayma türü başına tespit oranı, örneklem boyutu n'e göre (grafikli)"),
     ]
     for i, (a, b) in enumerate(satirlar, 4):
         if i == 4:
@@ -240,7 +303,7 @@ def main():
 
     # ---------------- 5. testler
     ws = wb.create_sheet("Testler")
-    ust_bilgi(ws, "Dış testler A–I — özet", "Durum 8 Kasım 2026")
+    ust_bilgi(ws, "Dış testler A–I — özet", "Durum: " + SURUM)
     bas = ["Test", "Repo / kaynak", "Soru", "Durum", "Kısa sonuç"]
     baslik_yaz(ws, 4, bas)
     e_var = os.path.exists(os.path.join(SONUC, "E_alibi_ozet.csv"))
@@ -256,7 +319,8 @@ def main():
          "Repodaki 34 modülün 33'ü yok; scikit-multiflow Python 3.12'de kurulamıyor"),
         ("E", "SeldonIO/alibi-detect 0.13", "Endüstri standardı MMD/LSDD/KS ile tutarlı mıyız?",
          "✅ Tamamlandı" if e_var else "⏳ Yeniden koşulacak (bellek)",
-         "Deneme koşusu: prior'da üçü de 4/4, F1 1.00" if not e_var else "E_alibi_ozet.csv"),
+         "Deneme koşusu: prior'da üçü de 4/4, F1 1.00" if not e_var else
+         "v2: 5 akış ort. F1 — alibi MMD 0.72, BİZİM MMD-perm 0.67, LSDD 0.61, KS 0.59. Uygulamamız referans MMD ile tutarlı"),
         ("F", "IFCA/frouros 0.9", "Boyut başına istatistiksel testlere göre?", "✅ Tamamlandı",
          "KS ort. F1 0.65 (bizim 0.67); yumuşak kaymada bizim MDT 6.9, KS 12.8"),
         ("G", "mitre/menelaus 0.2", "Yoğunluk/histogram tabanlı dedektörlere göre?", "✅ Tamamlandı",
@@ -265,7 +329,7 @@ def main():
          "w=100: recall 1 ama ~185 alarm (FAR 1.5–2.7); w=500: yalnız ani kayma"),
         ("I", "steverab/failing-loudly + CIFAR-10.1", "Görüntünün kendisi değişince (gürültü, dönüşüm, sınıf kaybı, doğal kayma)?",
          "✅ Tamamlandı" if i_var else "⏳ Yeniden koşulacak (gömmeler hazır)",
-         "Deneme: ko_1.0, n=1000 bizim 0.93, LSDD 0.80, KS 0.53" if not i_var else "I_fl_aile_ozet.csv"),
+         "Deneme: ko_1.0, n=1000 bizim 0.93, LSDD 0.80, KS 0.53" if not i_var else "v2: " + i_kisa_ozet()),
     ]
     for i, t in enumerate(testler, 5):
         for j, v in enumerate(t, 1):
@@ -277,8 +341,9 @@ def main():
     ust_bilgi(ws, "Değerlendirme — sunumda söylenebilecekler ve sınırlar", "Sayılar F1_Akis / MDT_Akis / C_LeadTime sayfalarından")
     baslik_yaz(ws, 4, ["Tür", "Bulgu", "Kanıt"])
     deg = [
-        ("Güçlü", "5 akış ortalama F1'de en yüksek (0.67); en yakın rakip frouros KS 0.65 — fark küçük",
-         "F1_Akis"),
+        ("v2 · Düzeltme", "5 akış ortalama F1'de birinci alibi MMDDrift (0.72); bizim MMD-perm 0.67 ile ikinci, frouros KS 0.65. "
+                          "v1'deki 'en yüksek F1 bizim' ifadesi geçersiz. MMD ailesi en iyi aile; uygulamamız alibi'nin referans MMD'siyle "
+                          "tutarlı (fark yeni sınıf akışından: 0.62 vs 0.40, olası neden çekirdek bant genişliği seçimi)", "F1_Akis"),
         ("Güçlü", "Yumuşak kaymada ~2 kat erken: MDT 6.9 parça, KS 12.8, Welch 10.9, HDDDM 8.2; F1 1.00", "MDT_Akis"),
         ("Güçlü", "Yanlış alarm oranı 0–0.02; HDDDM 0.07–0.13, D3 w=100 1.5–2.7", "FAR_Akis"),
         ("Güçlü", "Etiket gecikmesi 5000'de etiketli dedektörlerden 8.6–11.7 parça (~4.300–5.800 örnek) önce alarm",
@@ -291,8 +356,8 @@ def main():
         ("Zayıf", "Bölge-ADWIN yumuşak kaymada 0.17; iki dedektör birbirini tamamlıyor", "F1_Akis"),
         ("Rakip notu", "kdq-ağacı ve PCACD 512-d gömmede çalışmıyor -> derin temsilde çekirdek tabanlı test gerekli", "F1_Akis"),
         ("Rakip notu", "D3 pencere boyutuna aşırı duyarlı (w=100 alarm seli, w=500 yalnız ani)", "Alarm_Akis"),
-        ("Bekliyor", "E (alibi-detect) ve I (Failing Loudly) 3 tohumla yeniden koşulacak", "Testler"),
-    ]
+        ("v2 · Not", "alibi KSDrift yumuşak kaymada F1 1.00 ama ~41 alarm: Cerqueira protokolü kayma penceresindeki fazla alarmı cezalandırmıyor", "Alarm_Akis"),
+    ] + i_degerlendirme()
     for i, t in enumerate(deg, 5):
         for j, v in enumerate(t, 1):
             hucre(ws, i, j, v, wrap=True, bold=(j == 1),
@@ -312,6 +377,7 @@ def main():
         ws.auto_filter.ref = f"A4:{get_column_letter(len(ham.columns))}{4 + len(ham)}"
         genislikler(ws, [18, 7, 34] + [12] * (len(ham.columns) - 3))
 
+    i_sayfalari(wb)
     wb.calculation.fullCalcOnLoad = True
     os.makedirs(os.path.dirname(CIKTI), exist_ok=True)
     wb.save(CIKTI)

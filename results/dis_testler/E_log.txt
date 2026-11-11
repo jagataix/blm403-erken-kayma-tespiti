@@ -1,0 +1,125 @@
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 4 exhausted and will be sampled with replacement
+Class 5 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+Class 0 exhausted and will be sampled with replacement
+Class 1 exhausted and will be sampled with replacement
+Class 2 exhausted and will be sampled with replacement
+Class 3 exhausted and will be sampled with replacement
+[13:43:35] [E] prior tohum=0
+[13:43:50]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=1.25 parça, alarm=4
+[13:43:52]    alibi LSDDDrift  recall=1.00 F1=1.00 MDT=1.25 parça, alarm=4
+[13:44:12]    alibi KSDrift    recall=1.00 F1=1.00 MDT=2.75 parça, alarm=4
+[13:44:12] [E] prior tohum=1
+[13:44:22]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=2.00 parça, alarm=4
+[13:44:24]    alibi LSDDDrift  recall=0.75 F1=0.86 MDT=1.00 parça, alarm=4
+[13:44:44]    alibi KSDrift    recall=0.75 F1=0.67 MDT=2.66 parça, alarm=6
+[13:44:44] [E] prior tohum=2
+[13:44:56]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=1.00 parça, alarm=4
+[13:44:57]    alibi LSDDDrift  recall=0.75 F1=0.75 MDT=1.00 parça, alarm=4
+[13:45:17]    alibi KSDrift    recall=1.00 F1=1.00 MDT=1.00 parça, alarm=4
+[13:45:17] [E] concept tohum=0
+[13:45:26]    alibi MMDDrift   recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:45:28]    alibi LSDDDrift  recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:45:47]    alibi KSDrift    recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:45:47] [E] concept tohum=1
+[13:45:56]    alibi MMDDrift   recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:45:58]    alibi LSDDDrift  recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:46:17]    alibi KSDrift    recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:46:17] [E] concept tohum=2
+[13:46:27]    alibi MMDDrift   recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:46:29]    alibi LSDDDrift  recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:46:48]    alibi KSDrift    recall=0.00 F1=0.00 MDT=nan parça, alarm=1
+[13:46:48] [E] owdsg_ani tohum=0
+[13:46:58]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:46:59]    alibi LSDDDrift  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:47:19]    alibi KSDrift    recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:47:19] [E] owdsg_ani tohum=1
+[13:47:28]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:47:30]    alibi LSDDDrift  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:47:49]    alibi KSDrift    recall=1.00 F1=0.86 MDT=1.00 parça, alarm=4
+[13:47:49] [E] owdsg_ani tohum=2
+[13:47:59]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:48:01]    alibi LSDDDrift  recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:48:21]    alibi KSDrift    recall=1.00 F1=1.00 MDT=1.00 parça, alarm=3
+[13:48:21] [E] owdsg_yumusak tohum=0
+[13:48:31]    alibi MMDDrift   recall=1.00 F1=0.92 MDT=6.66 parça, alarm=7
+[13:48:33]    alibi LSDDDrift  recall=1.00 F1=1.00 MDT=9.33 parça, alarm=3
+[13:48:52]    alibi KSDrift    recall=1.00 F1=1.00 MDT=2.00 parça, alarm=41
+[13:48:52] [E] owdsg_yumusak tohum=1
+[13:49:02]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=6.33 parça, alarm=6
+[13:49:04]    alibi LSDDDrift  recall=1.00 F1=1.00 MDT=11.33 parça, alarm=3
+[13:49:24]    alibi KSDrift    recall=1.00 F1=1.00 MDT=2.00 parça, alarm=41
+[13:49:24] [E] owdsg_yumusak tohum=2
+[13:49:34]    alibi MMDDrift   recall=1.00 F1=1.00 MDT=5.33 parça, alarm=7
+[13:49:35]    alibi LSDDDrift  recall=0.67 F1=0.67 MDT=7.50 parça, alarm=4
+[13:49:56]    alibi KSDrift    recall=1.00 F1=1.00 MDT=2.00 parça, alarm=41
+[13:49:56] [E] owdsg_yeni_sinif tohum=0
+[13:50:05]    alibi MMDDrift   recall=0.33 F1=0.40 MDT=1.00 parça, alarm=2
+[13:50:06]    alibi LSDDDrift  recall=0.33 F1=0.40 MDT=5.00 parça, alarm=2
+[13:50:26]    alibi KSDrift    recall=0.33 F1=0.40 MDT=2.00 parça, alarm=2
+[13:50:26] [E] owdsg_yeni_sinif tohum=1
+[13:50:35]    alibi MMDDrift   recall=0.67 F1=0.80 MDT=4.00 parça, alarm=2
+[13:50:37]    alibi LSDDDrift  recall=0.33 F1=0.50 MDT=3.00 parça, alarm=1
+[13:50:56]    alibi KSDrift    recall=0.00 F1=0.00 MDT=nan parça, alarm=2
+[13:50:56] [E] owdsg_yeni_sinif tohum=2
+[13:51:06]    alibi MMDDrift   recall=0.67 F1=0.67 MDT=1.50 parça, alarm=3
+[13:51:07]    alibi LSDDDrift  recall=0.00 F1=0.00 MDT=nan parça, alarm=0
+[13:51:27]    alibi KSDrift    recall=0.00 F1=0.00 MDT=nan parça, alarm=2
+[13:51:27] Özet:
+                                       episode_recall            f1        mdt_parca           far        toplam_alarm         sure_s       
+                                                 mean    std   mean    std      mean    std   mean    std         mean    std    mean    std
+akis             dedektor                                                                                                                   
+concept          BİZİM MMD-ADWIN-bolge          0.083  0.144  0.133  0.231     2.950    NaN  0.000  0.000        0.333  0.577   2.610  0.736
+                 BİZİM MMD-permutasyon          0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000   2.693  0.336
+                 alibi KSDrift                  0.000  0.000  0.000  0.000       NaN    NaN  0.007  0.012        0.333  0.577  19.547  0.025
+                 alibi LSDDDrift                0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000   1.447  0.006
+                 alibi MMDDrift                 0.000  0.000  0.000  0.000       NaN    NaN  0.000  0.000        0.000  0.000   9.357  0.280
+owdsg_ani        BİZİM MMD-ADWIN-bolge          1.000  0.000  1.000  0.000     0.125  0.012  0.000  0.000        3.000  0.000   3.333  1.790
+                 BİZİM MMD-permutasyon          1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000   3.497  1.505
+                 alibi KSDrift                  1.000  0.000  0.952  0.082     0.998  0.000  0.007  0.012        3.333  0.577  19.470  0.026
+                 alibi LSDDDrift                1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000   1.637  0.206
+                 alibi MMDDrift                 1.000  0.000  1.000  0.000     0.998  0.000  0.000  0.000        3.000  0.000   9.753  0.483
+owdsg_yeni_sinif BİZİM MMD-ADWIN-bolge          0.333  0.333  0.400  0.400     2.630  0.136  0.020  0.020        2.333  0.577   4.333  2.336
+                 BİZİM MMD-permutasyon          0.333  0.000  0.400  0.000     0.998  0.000  0.020  0.000        2.000  0.000   5.200  1.257
+                 alibi KSDrift                  0.111  0.192  0.133  0.231     1.998    NaN  0.027  0.012        2.000  0.000  19.587  0.120
+                 alibi LSDDDrift                0.222  0.192  0.300  0.265     3.998  1.414  0.007  0.012        1.000  1.000   1.460  0.061
+                 alibi MMDDrift                 0.556  0.192  0.622  0.204     2.165  1.607  0.013  0.012        2.333  0.577   9.410  0.010
+owdsg_yumusak    BİZİM MMD-ADWIN-bolge          0.111  0.192  0.167  0.289     0.790    NaN  0.000  0.000        0.333  0.577   5.613  0.458
+                 BİZİM MMD-permutasyon          1.000  0.000  1.000  0.000     6.887  0.192  0.000  0.000        6.000  0.000   5.643  0.331
+                 alibi KSDrift                  1.000  0.000  1.000  0.000     1.998  0.000  0.000  0.000       41.000  0.000  19.923  0.300
+                 alibi LSDDDrift                0.889  0.192  0.889  0.192     9.387  1.917  0.007  0.012        3.333  0.577   1.637  0.050
+                 alibi MMDDrift                 1.000  0.000  0.974  0.044     6.109  0.694  0.007  0.012        6.667  0.577  10.060  0.488
+prior            BİZİM MMD-ADWIN-bolge          1.000  0.000  1.000  0.000     1.615  0.475  0.000  0.000        4.000  0.000   4.940  1.932
+                 BİZİM MMD-permutasyon          0.917  0.144  0.952  0.082     1.081  0.144  0.000  0.000        4.000  0.000   5.153  2.127
+                 alibi KSDrift                  0.917  0.144  0.889  0.192     2.137  0.987  0.013  0.023        4.667  1.155  20.030  0.251
+                 alibi LSDDDrift                0.833  0.144  0.869  0.125     1.081  0.144  0.007  0.012        4.000  0.000   1.920  0.225
+                 alibi MMDDrift                 1.000  0.000  1.000  0.000     1.415  0.520  0.000  0.000        4.000  0.000  11.907  2.186

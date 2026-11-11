@@ -1,0 +1,32 @@
+[10:05:04] [I] ko_0.5             (104 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.05  0.05  0.00  0.15  0.25  0.35  0.30
+BİZİM MMD-permütasyon (ham piksel)  0.05  0.10  0.05  0.00  0.15  0.25  0.10
+alibi KSDrift (ResNet-18)           0.05  0.00  0.00  0.10  0.05  0.05  0.10
+alibi LSDDDrift (ResNet-18)         0.00  0.10  0.00  0.15  0.30  0.35  0.25
+[10:06:44] [I] ko_1.0             (204 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.00  0.25  0.20  0.15  0.45  0.95  0.90
+BİZİM MMD-permütasyon (ham piksel)  0.05  0.10  0.05  0.10  0.20  0.50  0.55
+alibi KSDrift (ResNet-18)           0.05  0.05  0.10  0.00  0.15  0.30  0.70
+alibi LSDDDrift (ResNet-18)         0.05  0.15  0.20  0.10  0.45  0.80  0.80
+[10:08:25] [I] cifar10.1          (305 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.05  0.05  0.25  0.35  0.65  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.05  0.00  0.10  0.00  0.15  0.10  0.15
+alibi KSDrift (ResNet-18)           0.00  0.20  0.05  0.10  0.35  0.80  0.85
+alibi LSDDDrift (ResNet-18)         0.00  0.10  0.20  0.30  0.45  0.85  1.00
+[10:08:26] Aile bazında tespit oranı (kaymalar üzerinden ortalama):
+n                                              10     20    50     100    200    500    1000
+aile      dedektor                                                                          
+cifar10.1 BİZİM MMD-permütasyon (ResNet-18)   0.050  0.050  0.25  0.350  0.650  1.000  1.000
+          BİZİM MMD-permütasyon (ham piksel)  0.050  0.000  0.10  0.000  0.150  0.100  0.150
+          alibi KSDrift (ResNet-18)           0.000  0.200  0.05  0.100  0.350  0.800  0.850
+          alibi LSDDDrift (ResNet-18)         0.000  0.100  0.20  0.300  0.450  0.850  1.000
+ko        BİZİM MMD-permütasyon (ResNet-18)   0.025  0.150  0.10  0.150  0.350  0.650  0.600
+          BİZİM MMD-permütasyon (ham piksel)  0.050  0.100  0.05  0.050  0.175  0.375  0.325
+          alibi KSDrift (ResNet-18)           0.050  0.025  0.05  0.050  0.100  0.175  0.400
+          alibi LSDDDrift (ResNet-18)         0.025  0.125  0.10  0.125  0.375  0.575  0.525

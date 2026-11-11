@@ -1,0 +1,4 @@
+Test I sonuç kaynağı (v2)
+- 20 kayma: 10 Kasım tam koşusunun logundan (I_kismi_kosu_20261110.log), 2 ondalık
+- 3 kayma (cifar10.1, ko_0.5, ko_1.0): 11 Kasım ayrı tam koşu (I_kalan/, ham koşular I_fl_kosular_kalan3.csv)
+- Protokol ve tohumlar iki parçada aynı: her (kayma, n) için 20 koşu, α = 0.05, B = 200

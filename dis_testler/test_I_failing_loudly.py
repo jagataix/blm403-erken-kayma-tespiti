@@ -155,7 +155,7 @@ def grafik(df, yol):
         ax.axhline(0.05, color="grey", ls=":", lw=1)
         ax.grid(alpha=0.3)
     eks[0].set_ylabel("tespit oranı")
-    eks[-1].legend(fontsize=8, loc="lower right")
+    eks[0].legend(fontsize=8, loc="upper left")
     fig.suptitle("Test I — Failing Loudly protokolü, CIFAR-10 (α = 0.05; kesikli çizgi = α)")
     fig.tight_layout()
     fig.savefig(yol, dpi=130)

@@ -1,0 +1,28 @@
+,,episode_recall,episode_recall,f1,f1,mdt_parca,mdt_parca,far,far,toplam_alarm,toplam_alarm,sure_s,sure_s
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+akis,dedektor,,,,,,,,,,,,
+concept,BİZİM MMD-ADWIN-bolge,0.083,0.144,0.133,0.231,2.95,,0.0,0.0,0.333,0.577,2.61,0.736
+concept,BİZİM MMD-permutasyon,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,2.693,0.336
+concept,alibi KSDrift,0.0,0.0,0.0,0.0,,,0.007,0.012,0.333,0.577,19.547,0.025
+concept,alibi LSDDDrift,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,1.447,0.006
+concept,alibi MMDDrift,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,9.357,0.28
+owdsg_ani,BİZİM MMD-ADWIN-bolge,1.0,0.0,1.0,0.0,0.125,0.012,0.0,0.0,3.0,0.0,3.333,1.79
+owdsg_ani,BİZİM MMD-permutasyon,1.0,0.0,1.0,0.0,0.998,0.0,0.0,0.0,3.0,0.0,3.497,1.505
+owdsg_ani,alibi KSDrift,1.0,0.0,0.952,0.082,0.998,0.0,0.007,0.012,3.333,0.577,19.47,0.026
+owdsg_ani,alibi LSDDDrift,1.0,0.0,1.0,0.0,0.998,0.0,0.0,0.0,3.0,0.0,1.637,0.206
+owdsg_ani,alibi MMDDrift,1.0,0.0,1.0,0.0,0.998,0.0,0.0,0.0,3.0,0.0,9.753,0.483
+owdsg_yeni_sinif,BİZİM MMD-ADWIN-bolge,0.333,0.333,0.4,0.4,2.63,0.136,0.02,0.02,2.333,0.577,4.333,2.336
+owdsg_yeni_sinif,BİZİM MMD-permutasyon,0.333,0.0,0.4,0.0,0.998,0.0,0.02,0.0,2.0,0.0,5.2,1.257
+owdsg_yeni_sinif,alibi KSDrift,0.111,0.192,0.133,0.231,1.998,,0.027,0.012,2.0,0.0,19.587,0.12
+owdsg_yeni_sinif,alibi LSDDDrift,0.222,0.192,0.3,0.265,3.998,1.414,0.007,0.012,1.0,1.0,1.46,0.061
+owdsg_yeni_sinif,alibi MMDDrift,0.556,0.192,0.622,0.204,2.165,1.607,0.013,0.012,2.333,0.577,9.41,0.01
+owdsg_yumusak,BİZİM MMD-ADWIN-bolge,0.111,0.192,0.167,0.289,0.79,,0.0,0.0,0.333,0.577,5.613,0.458
+owdsg_yumusak,BİZİM MMD-permutasyon,1.0,0.0,1.0,0.0,6.887,0.192,0.0,0.0,6.0,0.0,5.643,0.331
+owdsg_yumusak,alibi KSDrift,1.0,0.0,1.0,0.0,1.998,0.0,0.0,0.0,41.0,0.0,19.923,0.3
+owdsg_yumusak,alibi LSDDDrift,0.889,0.192,0.889,0.192,9.387,1.917,0.007,0.012,3.333,0.577,1.637,0.05
+owdsg_yumusak,alibi MMDDrift,1.0,0.0,0.974,0.044,6.109,0.694,0.007,0.012,6.667,0.577,10.06,0.488
+prior,BİZİM MMD-ADWIN-bolge,1.0,0.0,1.0,0.0,1.615,0.475,0.0,0.0,4.0,0.0,4.94,1.932
+prior,BİZİM MMD-permutasyon,0.917,0.144,0.952,0.082,1.081,0.144,0.0,0.0,4.0,0.0,5.153,2.127
+prior,alibi KSDrift,0.917,0.144,0.889,0.192,2.137,0.987,0.013,0.023,4.667,1.155,20.03,0.251
+prior,alibi LSDDDrift,0.833,0.144,0.869,0.125,1.081,0.144,0.007,0.012,4.0,0.0,1.92,0.225
+prior,alibi MMDDrift,1.0,0.0,1.0,0.0,1.415,0.52,0.0,0.0,4.0,0.0,11.907,2.186
