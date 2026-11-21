@@ -1,0 +1,11 @@
+[12:20:16] zincir başladı; tekrar koşusunun bitmesi bekleniyor
+[12:40:39] tekrar koşusu bitti -> hibrit
+[12:43:41] hibrit çıkış 0 -> fpr/güç
+[12:46:02] fpr çıkış 0 -> envanter
+yazıldı: C:\Users\cagat\OneDrive\Desktop\230201072 - ÇAĞATAY ALTINTOPAÇ\haftalik-gorusmeler\Hafta-09\dokumanlar\Hafta09_Deney_Envanteri.xlsx
+mc → perm F1 (30 tohum): prior 0.98, concept 0.00, ani 0.99, yumuşak 1.00, yeni sınıf 0.54
+k → prior F1: K=5 0.89, K=10 0.97, K=20 0.95, K=32 1.00
+bant → yeni sınıf F1: γ×0.25 0.39, γ×0.5 0.43, γ×1 0.42, γ×2 0.42, γ×4 0.52
+hibrit → prior L=5000 kayma sonrası doğruluk: S0 0.620, S1 0.722, S2 0.717, S3 0.702, S4 0.700
+fpr → rand yanlış alarm ort. (tüm n): γ×1 0.047, γ×2 0.049
+[12:46:03] envanter çıkış 0 -- ZİNCİR BİTTİ

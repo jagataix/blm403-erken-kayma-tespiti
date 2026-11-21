@@ -193,6 +193,7 @@ class EarlyDriftDetector:
         n_clusters: int = 10,
         update_reference_on_drift: bool = True,
         random_state: RandomState = None,
+        gamma_scale: float = 1.0,
     ):
         """
         Parametreler:
@@ -208,6 +209,8 @@ class EarlyDriftDetector:
         n_clusters : "cluster" modunda K (CIFAR-10-CD'de K=5..32 arası sonuç değişmedi).
         update_reference_on_drift : alarm sonrası referansı güncel pencereyle yenile.
         random_state : tohum veya np.random.Generator.
+        gamma_scale : RBF bant genişliği çarpanı (Hafta 9, G2). gamma = gamma_scale / (2·medyan).
+                      1.0 = önceki davranış (varsayılan); 2.0 = alibi-detect'in sigma_median ayarına denk.
         """
         if metric not in ("mmd", "wasserstein"):
             raise ValueError(f"Bilinmeyen metrik: {metric}")
@@ -236,6 +239,9 @@ class EarlyDriftDetector:
         self.adwin_signal = adwin_signal
         self.n_clusters = n_clusters
         self.update_reference_on_drift = update_reference_on_drift
+        if gamma_scale <= 0:
+            raise ValueError("gamma_scale pozitif olmalı.")
+        self.gamma_scale = float(gamma_scale)
         self.rng = _rng(random_state)
 
         self.score_history: List[float] = []
@@ -248,7 +254,8 @@ class EarlyDriftDetector:
     def _set_reference(self, window: np.ndarray):
         self.ref_window = window
         # Bant genişliği yalnızca referanstan, bir kez hesaplanır
-        self.gamma = median_heuristic_gamma(window, random_state=self.rng) if self.metric == "mmd" else None
+        self.gamma = (self.gamma_scale * median_heuristic_gamma(window, random_state=self.rng)
+                      if self.metric == "mmd" else None)
         self.kmeans = None
         self.adwins = []
         if self.decision != "adwin":

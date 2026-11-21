@@ -1,0 +1,11 @@
+akis,dedektor,tohum_sayisi,episode_recall_mean,episode_recall_std,f1_mean,f1_std,mdt_parca_mean,mdt_parca_std,far_mean,far_std,toplam_alarm_mean,toplam_alarm_std,sure_s_mean,sure_s_std
+concept,MMD-ADWIN-bolge,30,0.008,0.046,0.013,0.073,2.95,,0.0,0.0,0.033,0.183,2.546,1.025
+concept,MMD-permutasyon,30,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,3.024,1.099
+owdsg_ani,MMD-ADWIN-bolge,30,1.0,0.0,1.0,0.0,0.212,0.099,0.0,0.0,3.0,0.0,2.758,1.271
+owdsg_ani,MMD-permutasyon,30,1.0,0.0,0.995,0.026,0.998,0.0,0.001,0.004,3.067,0.254,2.947,0.989
+owdsg_yeni_sinif,MMD-ADWIN-bolge,30,0.489,0.287,0.537,0.292,2.597,0.836,0.017,0.013,2.6,0.498,2.377,0.463
+owdsg_yeni_sinif,MMD-permutasyon,30,0.467,0.241,0.543,0.251,1.535,0.784,0.012,0.011,2.1,0.712,2.678,0.479
+owdsg_yumusak,MMD-ADWIN-bolge,30,0.078,0.143,0.117,0.215,5.287,5.84,0.001,0.005,0.333,0.479,2.451,0.833
+owdsg_yumusak,MMD-permutasyon,30,1.0,0.0,1.0,0.0,6.809,0.688,0.0,0.0,6.067,0.254,2.891,0.839
+prior,MMD-ADWIN-bolge,30,0.983,0.063,0.983,0.063,1.324,0.379,0.001,0.005,4.0,0.0,2.593,0.744
+prior,MMD-permutasyon,30,0.967,0.086,0.981,0.049,1.148,0.305,0.0,0.0,3.9,0.305,2.848,0.838
