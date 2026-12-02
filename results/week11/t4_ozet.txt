@@ -1,0 +1,15 @@
+          karsilastirma             akis  tohum  f1_eski  f1_yeni   fark  fark_ga95_alt  fark_ga95_ust  far_eski  far_yeni  mdt_eski  mdt_yeni
+bölge-ADWIN K=5 vs K=10          concept     30    0.013    0.000 -0.013         -0.041          0.014    0.0000    0.0000      2.95       NaN
+bölge-ADWIN K=5 vs K=10        owdsg_ani     30    1.000    1.000  0.000          0.000          0.000    0.0000    0.0000      0.21      0.24
+bölge-ADWIN K=5 vs K=10 owdsg_yeni_sinif     30    0.537    0.610  0.073         -0.053          0.199    0.0167    0.0153      2.60      2.85
+bölge-ADWIN K=5 vs K=10    owdsg_yumusak     30    0.117    0.017 -0.100         -0.190         -0.010    0.0013    0.0013      5.29     17.34
+bölge-ADWIN K=5 vs K=10            prior     30    0.983    0.921 -0.062         -0.107         -0.018    0.0013    0.0027      1.32      0.98
+ permütasyon γ×4 vs γ×1          concept     30    0.000    0.000  0.000          0.000          0.000    0.0000    0.0000       NaN       NaN
+ permütasyon γ×4 vs γ×1        owdsg_ani     30    0.995    0.990 -0.005         -0.022          0.012    0.0007    0.0013      1.00      1.00
+ permütasyon γ×4 vs γ×1 owdsg_yeni_sinif     30    0.543    0.591  0.048         -0.038          0.133    0.0120    0.0093      1.54      1.84
+ permütasyon γ×4 vs γ×1    owdsg_yumusak     30    1.000    0.982 -0.018         -0.030         -0.006    0.0000    0.0047      6.81      6.05
+ permütasyon γ×4 vs γ×1            prior     30    0.981    0.973 -0.008         -0.020          0.004    0.0000    0.0007      1.15      1.12
+
+bölge-ADWIN K=5 vs K=10: yeni sınıf F1 0.537 → 0.61 (fark 0.073, %95 GA [-0.053, 0.199]); en kötü diğer akış farkı -0.1  →  karar kuralını sağlamıyor
+
+permütasyon γ×4 vs γ×1: yeni sınıf F1 0.543 → 0.591 (fark 0.048, %95 GA [-0.038, 0.133]); en kötü diğer akış farkı -0.018  →  karar kuralını sağlamıyor

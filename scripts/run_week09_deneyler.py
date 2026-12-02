@@ -7,6 +7,7 @@ Hafta 9 — tekrar deneyleri (kaldığı yerden devam eder, her koşu anında di
          (Hafta 7–8'de 3 tohumdu; SİU Tablo 1 ve TÜBİTAK ön bulguları için)
   K    — Bölge-ADWIN K duyarlılığı: K ∈ {5, 10, 20, 32}, 5 akış × 10 tohum (0–9)
          (Hafta 7'de yalnızca 3 tohum, prior; sonuç dosyası yoktu)
+  (Hafta 11 T4: --K_liste 10 5 --bant_liste 1 4 --ek_tohum 30 ile yalnız K=5 ve γ×4 30 tohuma çıkarılır)
   BANT — MMD-permütasyon bant genişliği (Hafta 9 G2): gamma_scale ∈ {0.25, 0.5, 1, 2, 4}, 5 akış × 10 tohum.
          gamma = gamma_scale / (2·medyan); gamma_scale = 2, alibi-detect'in sigma_median ayarına denktir.
 
@@ -134,8 +135,16 @@ if __name__ == "__main__":
     p.add_argument("--mc_tohum", type=int, default=30)
     p.add_argument("--ek_tohum", type=int, default=10, help="K ve BANT deneyleri için tohum sayısı")
     p.add_argument("--max_delay", type=int, default=2500)
+    p.add_argument("--K_liste", type=int, nargs="+", default=None,
+                   help="K deneyinde koşulacak K değerleri (Hafta 11 T4: 10 5)")
+    p.add_argument("--bant_liste", type=float, nargs="+", default=None,
+                   help="BANT deneyinde koşulacak gamma_scale değerleri (Hafta 11 T4: 1 4)")
     p.add_argument("--ozet", action="store_true")
     a = p.parse_args()
+    if a.K_liste:
+        K_LISTE[:] = a.K_liste
+    if a.bant_liste:
+        BANT_LISTE[:] = a.bant_liste
     if not a.ozet:
         calistir(a)
     ozet()

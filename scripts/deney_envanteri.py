@@ -18,7 +18,8 @@ PROJE = os.path.dirname(KOD)
 R = os.path.join(KOD, "results")
 W9 = os.path.join(R, "week09")
 SUNUCU = os.path.join(PROJE, "haftalik-gorusmeler", "Hafta-09", "dokumanlar", "alibi_detect_kume_sonuclari")
-HEDEF = os.path.join(PROJE, "haftalik-gorusmeler", "Hafta-09", "dokumanlar")
+HAFTA = os.environ.get("ENVANTER_HAFTA", "11")   # çıktı haftası; ör. ENVANTER_HAFTA=12
+HEDEF = os.path.join(PROJE, "haftalik-gorusmeler", f"Hafta-{HAFTA}", "dokumanlar")
 
 
 def oku(yol, **kw):
@@ -240,6 +241,12 @@ def envanter(dyn):
          "Bilgisayarda LaTeX derleyicisi yok; lead time 3 tohumlu", "Overleaf'te derlenecek; Test C 30 tohum Hafta 11",
          "Tablo 1 (30 tohum), Tablo 2 (Failing Loudly), Şekil (hibrit), PUDD ve ELEC2 bulguları işlendi; kimlik izi yok",
          "raporlar/siu2027/anonim/"],
+        ["34", "H11", "T4 — yeni sınıf için K=5 ve γ×4, 30 tohum", "10 tohumdaki küçük iyileşme gerçek mi?",
+         "run_week09_deneyler.py --ek_tohum 30 --K_liste 10 5 --bant_liste 1 4; ozet_week11_t4.py", "Yerel .venv",
+         "30 tohum × 5 akış (eşleştirilmiş)", D, "—",
+         "Karar kuralı önceden yazıldı (yeni sınıf ≥ +0.05, diğer akışlar ≥ −0.02, FAR artmamalı)",
+         "İkisi de RET: K=5 yeni sınıf +0.07 [−0.05, +0.20] ama prior −0.06, yumuşak −0.10; γ×4 yeni sınıf +0.05 "
+         "[−0.04, +0.13], yumuşak −0.02. Varsayılan değişmedi", "results/week11/t4_ozet.*"],
     ]
     return pd.DataFrame(s, columns=["No", "Hafta", "Deney", "Amaç / soru", "Kod / komut", "Ortam", "Tohum / tekrar",
                                     "Durum", "Tıkanma noktası", "Çözüm / yapılan", "Ana sonuç", "Çıktı"])
@@ -279,6 +286,8 @@ def gecmis():
         ["2 Ara", "ELEC2 indirme (river)", "Çalıştı", "45.312 örnek; Victoria verisi örnek 17.424'te başlıyor"],
         ["2 Ara", "ELEC2 10 tohum", "Çalıştı, sınır bulundu", "Her parçada alarm; olay ayırt edilemiyor (12/89)"],
         ["2 Ara", "SİU şablonu indirildi, bildiri taşındı", "Kısmen", "Derleyici yok → Overleaf"],
+        ["2 Ara", "Hafta 7–9 sunumlarının gözden geçirilmesi", "Düzeltildi", "Veriye uymayan 9 ifade; üreteçte düzeltilip yeniden üretildi"],
+        ["2 Ara", "T4 (K=5, γ×4; 30 tohum, 200 koşu)", "Çalıştı, ret", "~8 dk; iki ayar da karar kuralını sağlamadı"],
     ]
     return pd.DataFrame(g, columns=["Tarih", "Adım", "Sonuç", "Ayrıntı"])
 
@@ -291,7 +300,7 @@ def main():
         dyn[ad] = (t, kisa, durum, "—" if t is not None else "Henüz koşulmadı")
     env = envanter(dyn)
     gec = gecmis()
-    xl = os.path.join(HEDEF, "Hafta09_Deney_Envanteri.xlsx")
+    xl = os.path.join(HEDEF, f"Hafta{HAFTA}_Deney_Envanteri.xlsx")
     with pd.ExcelWriter(xl, engine="openpyxl") as w:
         pd.DataFrame({"Bilgi": [
             "Hafta 6–9 arasındaki bütün deneylerin durumu (BLM403, Çağatay ALTINTOPAÇ).",
