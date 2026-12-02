@@ -215,14 +215,31 @@ def envanter(dyn):
         ["28", "H9", "Yanlış alarm / güç kalibrasyonu (Test I protokolü)", "rand FPR dalgalanması; γ×2 etkisi",
          "scripts/run_week09_fpr_guc.py", "Yerel .venv", "rand 100, güç 50 tekrar", dyn["fpr"][2], dyn["fpr"][3], "—",
          dyn["fpr"][1], "results/week09/fpr_guc_*"],
-        ["29", "H9", "PUDD — CIFAR-10 akışında", "Etiketli üst sınır taban çizgisi", "PUDD/cifar10_preprocess.ipynb + main.py",
-         "—", "—", P, "Ön işleme 50.000 artırılmış görseli tek x.pth dosyasında tutuyor (~600 MB+); yerelde boş RAM 0.8–2 GB",
-         "Sunucuda koşulmalı (Hafta 10–11)", "—", "—"],
+        ["29", "H9→H10", "PUDD — CIFAR-10 akışında (hafif koşu)", "Etiketli yöntem, kendi akışında",
+         "scripts/run_pudd_light.py --bolum 5", "Yerel .venv + GPU", "5 bölüm (tohum 0–4)", D,
+         "H9: ön işleme 50.000 görseli tek float32 x.pth'de tutuyor (~600 MB+), yerel RAM yetmedi. H10 ilk denemede "
+         "bölge-ADWIN her parçada alarm verdi: PUDD üreteci parça içini sınıfa göre SIRALI bırakıyor",
+         "Görseller uint8 tutulup parça istendiğinde normalize ediliyor; PUDD/main.py bellekte 3 satır değiştirilerek "
+         "çalıştırıldı (repo değişmedi); bölge-ADWIN ayrıca parça içi karıştırılmış sırada koşuldu",
+         "PUDD (anında etiket): recall 0.74, F1 0.68, FAR 0.14, doğruluk 0.78; BİZİM: 0 alarm (akışta P(X) sabit — "
+         "beklenen; No Free Lunch)", "results/week10/pudd_*"],
         ["30", "H9", "Ham piksel ablasyonu, 30 tohum", "Ablasyonun sağlamlığı", "run_week07_drift_experiment.py --seeds 30",
          "—", "—", P, "50.000 × 3072 piksel matrisi (~1.2 GB) yerel bellekte sığmıyor",
          "Sunucuda; ham piksel karşılaştırması Test I'da 23 kaymada zaten var", "—", "—"],
         ["31", "H9", "Test C (MOA) 30 tohum — Tablo 1 / Şekil 2", "Lead time'ın sağlamlığı", "test_C_moa_gecikmeli.py --tohum 30",
          "—", "—", P, "Hafta 11 planında", "—", "—", "—"],
+        ["32", "H10", "ELEC2 gerçek veri (G3)", "Görsel olmayan gerçek akışta genelleme (TÜBİTAK AS3)",
+         "scripts/run_elec2_experiment.py --tohum 10", "Yerel .venv", "10 tohum", K,
+         "Yer gerçeği yok; anlamlılık testi 89 parçanın 88–89'unda alarm veriyor (ELEC2 her 10 günde değişiyor). "
+         "Tek bilinen olay (örnek 17.424'te Victoria verisi başlıyor) ardışık MMD² sıralamasında 89 geçişte 12. sırada",
+         "Etki büyüklüğü analizi eklendi; sonuç bildiride 'sınır' olarak yazıldı. Çözüm önerisi: etki büyüklüğü eşiği "
+         "veya daha uzun pencere", "Olay 0.15 parçada 'yakalandı' ama ayırt edici değil; DDM 65–159 alarm",
+         "results/week10/elec2_*"],
+        ["33", "H10", "SİU bildirisi resmi şablona taşındı (G2)", "Çift kör gönderim sürümü",
+         "raporlar/siu2027/anonim/siu2027_bildiri_anonim.tex", "—", "—", K,
+         "Bilgisayarda LaTeX derleyicisi yok; lead time 3 tohumlu", "Overleaf'te derlenecek; Test C 30 tohum Hafta 11",
+         "Tablo 1 (30 tohum), Tablo 2 (Failing Loudly), Şekil (hibrit), PUDD ve ELEC2 bulguları işlendi; kimlik izi yok",
+         "raporlar/siu2027/anonim/"],
     ]
     return pd.DataFrame(s, columns=["No", "Hafta", "Deney", "Amaç / soru", "Kod / komut", "Ortam", "Tohum / tekrar",
                                     "Durum", "Tıkanma noktası", "Çözüm / yapılan", "Ana sonuç", "Çıktı"])
@@ -257,6 +274,11 @@ def gecmis():
         ["21 Kas", "H9 hibrit 2. tur (S5, S6)", "Çalıştı", "S5 ≈ S1 (+0.3–0.4 parça toparlanma), S6 = S2"],
         ["21 Kas", "H9 FPR/güç kalibrasyonu (rand 100, güç 50 tekrar)", "Çalıştı", "rand FPR ≈ 0.05 (α ile uyumlu); γ×2 farksız"],
         ["21 Kas", "PUDD-CIFAR, ham piksel 30 tohum", "Ertelendi", "Yerel bellek yetersiz → sunucu"],
+        ["2 Ara", "PUDD hafif koşu, 1 bölüm", "Çalıştı, sorun bulundu", "35 s; bölge-ADWIN her parçada alarm: PUDD parça içi sıralı"],
+        ["2 Ara", "PUDD hafif koşu, 5 bölüm (+ karıştırılmış sıra)", "Çalıştı", "159 s; PUDD F1 0.68; bizim 0 alarm"],
+        ["2 Ara", "ELEC2 indirme (river)", "Çalıştı", "45.312 örnek; Victoria verisi örnek 17.424'te başlıyor"],
+        ["2 Ara", "ELEC2 10 tohum", "Çalıştı, sınır bulundu", "Her parçada alarm; olay ayırt edilemiyor (12/89)"],
+        ["2 Ara", "SİU şablonu indirildi, bildiri taşındı", "Kısmen", "Derleyici yok → Overleaf"],
     ]
     return pd.DataFrame(g, columns=["Tarih", "Adım", "Sonuç", "Ayrıntı"])
 

@@ -1,0 +1,6 @@
+dedektor,tohum,olay_yakalandi,olay_gecikme_parca,toplam_alarm,ddm_ile_dogrulanan_oran,ddm_den_once_parca
+BİZİM MMD-permutasyon,10,1.0,0.15,88.5,0.889,-0.272
+BİZİM MMD-ADWIN-bolge,10,1.0,0.662,89.0,0.889,-0.274
+"DDM (etiketli, L=0)",10,0.9,1.926,108.8,,
+"DDM (etiketli, L=500)",10,0.9,1.638,103.4,,
+"DDM (etiketli, L=5000)",10,1.0,0.218,134.3,,

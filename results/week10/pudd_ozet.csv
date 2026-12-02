@@ -1,0 +1,5 @@
+dedektor,kayma_sayisi,episode_recall,f1,mdt_parca,far,toplam_alarm,ort_dogruluk
+BİZİM MMD-ADWIN-bolge (PUDD sırası),10.4,0.968,0.613,1.605,1.028,99.0,
+BİZİM MMD-ADWIN-bolge (parça içi karıştırılmış),10.4,0.0,0.0,,0.0,0.0,
+BİZİM MMD-permutasyon,10.4,0.0,0.0,,0.0,0.0,
+"PUDD (etiketli, anında etiket)",10.4,0.741,0.681,1.618,0.136,16.8,0.777
