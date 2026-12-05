@@ -178,7 +178,7 @@ genel = {
             "content": '<div class="grid-4">'
                        + stat("accent", "1. Ara Teslim", "88.3", "Problem tanımı ve literatür")
                        + stat("success", "prior, 30 tohum", "F1 0.98", "Etiketsiz, FAR ≈ 0")
-                       + stat("warning", "Lead time (L=5000)", "~9–10 parça", "Etiketlilerden önce (3 tohum)")
+                       + stat("warning", "Lead time (L=5000)", "4–10 parça", "7 etiketli dedektörden önce (30 tohum)")
                        + stat("danger", "Sınır", "P(Y|X)", "Yalnız etiket kuralı kayınca kör")
                        + "</div>"
                        + ozet_kart("Dondurulmuş ResNet-18 gömmeleri üzerinde MMD tabanlı iki etiketsiz karar mekanizması "
@@ -257,13 +257,13 @@ genel = {
         {
             "kicker": "ETİKET GECİKMESİ (TEST C)",
             "title": "Etiket Geciktikçe Etiketsiz Uyarı Öne Geçiyor",
-            "lead": "MOA'da 7 etiketli dedektör; permütasyon testinin öne geçme süresi (parça, + = biz önde). 3 tohum; H11'de 30 tohum.",
+            "lead": "MOA'da 7 etiketli dedektör; permütasyon testinin öne geçme süresi (parça, + = biz önde). 30 tohum (S1, hocanın sunucusu).",
             "content": tablo(["Etiket gecikmesi", "ADWIN", "DDM", "HDDM_A", "RDDM"], [
-                ["L = 1", "−0.55", "−0.25", "−0.55", "−0.08"], ["L = 500", "+0.45", "+0.75", "+0.45", "+0.92"],
-                ["L = 1000", "+1.45", "+1.75", "+1.45", "+1.92"],
-                ["<strong>L = 5000</strong>", "<strong>+9.45</strong>", "<strong>+9.75</strong>", "<strong>+9.18</strong>",
-                 "<strong>+9.92</strong>"]]),
-            "md_notes": "- L=5000'de ~9–10 parça (≈4600–5000 örnek) önce.",
+                ["L = 1", "−0.14", "+1.00", "+0.22", "−0.07"], ["L = 500", "+0.87", "+2.00", "+1.22", "+0.93"],
+                ["L = 1000", "+1.87", "+2.76", "+2.22", "+1.91"],
+                ["<strong>L = 5000</strong>", "<strong>+9.51</strong>", "<strong>+9.86</strong>", "<strong>+8.82</strong>",
+                 "<strong>+7.97</strong>"]]),
+            "md_notes": "- L=5000'de bu dört dedektörden 8.0–9.9 parça, 7 dedektörün tamamından 4.2–10.0 parça önce (30 tohum).",
         },
         {
             "kicker": "DIŞ GEÇERLİLİK (TEST A–I)",
@@ -272,9 +272,9 @@ genel = {
             "content": '<div class="grid-2">'
                        + '<img src="img/I_fl_grafik.png" alt="Failing Loudly tespit oranı eğrileri" ' + IMG + '>'
                        + kart("success", "Bulgular", liste([
-                           "5 akış ort. F1: bizim ≈0.70 (30 tohum) ≈ alibi MMD 0.70–0.72 (3 tohum).",
+                           "5 akış ort. F1 (30 tohum, 13 rakip): alibi MMD 0.717, bizim 0.704.",
                            "Yumuşak kaymada boyut başına testlerden ~2 kat erken (6.8'e karşı 12.8 parça).",
-                           "Görüntü kaymalarında ham piksele göre 1.9–6.7 kat güçlü; CIFAR-10.1'de n=500 ile %100.",
+                           "Görüntü kaymalarında ham piksele göre 2.1–6.3 kat güçlü (100 tekrar); CIFAR-10.1'de n=500 ile %100.",
                            "Kayma yokken yanlış alarm 0.047 (α = 0.05, 100 tekrar)."]))
                        + "</div>",
             "md_notes": "- MMD en iyi aile; bizim uygulama referansla eşdeğer.\n- Derin temsil kritik.",
@@ -285,8 +285,8 @@ genel = {
             "lead": "Hafta 9–10'un dürüst olumsuz sonuçları.",
             "content": '<div class="grid-3">'
                        + kart("danger", "Hibrit uyarlama (H9)", "<p style='font-size:13px'>7 strateji: doğruluk düşüşü ≈ L/500 parça; MMD tetiği toparlanmada en fazla 0.4 parça kazandırıyor.</p>")
-                       + kart("danger", "ELEC2 (H10)", "<p style='font-size:13px'>Anlamlılık testi her parçada alarm veriyor; bilinen olay 12/89. Etki büyüklüğü eşiği gerekli.</p>")
-                       + kart("warning", "PUDD (H10)", "<p style='font-size:13px'>Kendi akışında (P(X) sabit) etiketli PUDD F1 0.68, bizim 0 alarm — beklenen davranış.</p>")
+                       + kart("danger", "ELEC2 (H10)", "<p style='font-size:13px'>Anlamlılık testi her parçada alarm veriyor; bilinen olay 12/89. Kalibre eşik alarmları 88 → 2'ye indiriyor ama olay yine kaçıyor (T3).</p>")
+                       + kart("warning", "PUDD (H10)", "<p style='font-size:13px'>Kendi akışında (P(X) sabit) etiketli PUDD F1 0.63 (100 bölüm), bizim 0 alarm — beklenen davranış.</p>")
                        + "</div>",
             "md_notes": "- Katkı erken uyarı; uyarlama ve tablo verisi sınırlı.",
         },

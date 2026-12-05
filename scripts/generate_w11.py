@@ -96,7 +96,7 @@ hafta11 = {
             "lead": "Hafta11_Tum_Raporlar_Bilgi_Tablosu.xlsx → Belgeler ve Duzeltmeler sayfaları.",
             "content": '<div class="grid-2">'
                        + kart("success", "Düzeltildi (Hafta 7–9 sunumları)", liste([
-                           "Kaynaksız lead-time sayıları → Test C: 9.2–9.9 parça",
+                           "Kaynaksız lead-time sayıları → Test C: 9.2–9.9 parça (3 tohum; 30 tohumda 8.0–9.9)",
                            "L = 500, 2000, 5000 → 500, 1000, 5000",
                            "'Alibi kümeleme' → sunucu (küme) koşuları",
                            "'AL_delay entegre' → çalıştırılamadı",

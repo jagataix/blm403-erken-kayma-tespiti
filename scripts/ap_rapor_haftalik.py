@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Haftalık AP (Bitirme Projesi Öneri Formu) sürümleri — Hafta 1–11.
+Haftalık AP (Bitirme Projesi Öneri Formu) sürümleri — Hafta 1–12.
 Her hafta için formun o haftadaki hâli: başlık, problem, yöntem, veri setleri, taahhüt/teslim durumu, kaynakça
 + "Bu haftanın çalışmaları", "Bu haftaki öneri değişiklikleri ve gerekçeleri", birikimli değişim geçmişi.
 Kaynaklar: haftalık sunumlar (Hafta-XX/sunum), ap_öneri.pdf (v1, H2), ap_öneri_2.pdf (v2, H4), Hafta 6–11 dokümanları,
@@ -13,9 +13,10 @@ import sys
 
 TARIH = {1: "23–30 Eylül 2026", 2: "30 Eylül–7 Ekim 2026", 3: "7–14 Ekim 2026", 4: "14–21 Ekim 2026",
          5: "21–28 Ekim 2026", 6: "28 Ekim–4 Kasım 2026", 7: "4–11 Kasım 2026", 8: "11–18 Kasım 2026",
-         9: "18–25 Kasım 2026", 10: "25 Kasım–2 Aralık 2026", 11: "2–9 Aralık 2026 (2 Aralık durumu)"}
+         9: "18–25 Kasım 2026", 10: "25 Kasım–2 Aralık 2026", 11: "2–9 Aralık 2026 (2 Aralık durumu)",
+         12: "9–16 Aralık 2026 (5 Aralık durumu)"}
 SURUM = {1: "v0 (taslak)", 2: "v1", 3: "v1.1", 4: "v2", 5: "v2.1", 6: "v2.2", 7: "v2.3", 8: "v2.4", 9: "v3",
-         10: "v3.1", 11: "v3.2"}
+         10: "v3.1", 11: "v3.2", 12: "v3.3"}
 
 BASLIK = {
     0: ("Gecikmeli Veri Akışlarında Gözetimsiz Kavram Kayması Tespiti (çalışma başlığı)",
@@ -86,6 +87,10 @@ CALISMA = {
          "Belge denetimi: 101 belge tarandı; Hafta 7–9 sunumlarında veriye uymayan 9 ifade düzeltildi.",
          "T4 (30 tohum): yeni sınıf için K = 5 ve γ×4 önceden yazılmış karar kuralına göre reddedildi.",
          "Tüm raporlar bilgi tablosu (Excel); Hafta 11 test planı (T1–T8)."],
+    12: ["Danışmanın sunucusunda S1–S6 (30 tohum / 100 tekrar) koşuldu; sonuçlar bağımsız betikle doğrulandı ve envantere işlendi (44 deney).",
+         "Lead time 30 tohum + Şekil 2; T3 (ELEC2 eşiği), T7 (gecikmeli PUDD), T9 (platform farkı) koşuldu; SİU bildirisi güncellendi.",
+         "Streamlit izleme paneli (canlı izleme + kıyaslama + açıklama), Docker paketi ve adım adım kullanım kılavuzu.",
+         "Hafta 11 belgeleri 30 tohumluk sayılarla güncellendi; TÜBİTAK sonuç raporu için düzeltme notu."],
 }
 
 # --------------------------------------------------------------------------------------------- #
@@ -127,6 +132,11 @@ DEGISIM = {
     11: [["Küçük oranlı yeni sınıf yöntemin sınırı olarak kabul edildi; varsayılan ayar korundu",
           "T4: K = 5 ve γ×4 reddedildi (artışın güven aralığı 0'ı içeriyor, diğer akışlar bozuluyor)"],
          ["Belgelerdeki sayılar sonuç dosyalarına bağlandı", "Belge denetimi: 101 belge; 9 sunum ifadesi düzeltildi"]],
+    12: [["Öneride değişiklik yok; kanıt güçlendi (lead time, rakipler, ablasyon, görüntü kaymaları 30 tohum / 100 tekrar)",
+          "S1: L = 5000'de 7 etiketli dedektörden 4.2–10.0 parça önce; S2: alibi MMD 0.717 / bizim 0.704"],
+         ["Tablo verisi sınırı kesinleşti", "T3: kalibre eşik alarmları 88 → 2'ye indiriyor ama bilinen olay tolerans dışında"],
+         ["Tekrarlanabilirlik için sürümler sabitlendi (requirements-lock.txt)",
+          "T9: permütasyon testi platformdan bağımsız; bölge-ADWIN girdi farkına duyarlı (±1 parça)"]],
 }
 
 # --------------------------------------------------------------------------------------------- #
@@ -233,8 +243,9 @@ def taahhut(h):
         ["Denetimsiz drift motoru", d("Planlandı", (6, "⚠️ MMD motoru iskeleti"), (7, "✅ MMD + permütasyon / bölge-ADWIN"))],
         ["Adaptif topluluk (tampon, AddExp/DWM)", d("Planlandı", (6, "⚠️ İskelet"), (7, "⚠️ DWM düzeltildi; AddExp yok"),
                                                     (9, "⚠️ Çalışıyor; faydası sınırlı (deney)"))],
-        ["Web izleme paneli ve kıyaslama ekranı", d("Planlandı", (8, "⚠️ Canlı demo (matplotlib); panel H12"))],
-        ["Docker Compose paketi", d("Planlandı", (8, "⏳ H12"))],
+        ["Web izleme paneli ve kıyaslama ekranı", d("Planlandı", (8, "⚠️ Canlı demo (matplotlib); panel H12"),
+                                                    (12, "✅ Streamlit paneli: canlı izleme + kıyaslama sekmesi"))],
+        ["Docker Compose paketi", d("Planlandı", (8, "⏳ H12"), (12, "⚠️ Dockerfile + compose.yaml yazıldı; imaj derlemesi öğrencide"))],
     ]
 
 
@@ -244,8 +255,10 @@ def teslim(h):
         ["8. hafta dönem ara raporu", "✅" if h >= 8 else "Planlandı"],
         ["1. Ara Teslim (problem tanımı, literatür)", "✅ 88.3" if h >= 5 else "Planlandı"],
         ["15. hafta bitirme tezi", "Planlandı" if h < 9 else "⏳ Sonuçların çoğu hazır"],
-        ["Kullanım kılavuzu ve demo videosu", "⚠️ README + demo betiği; video öğrencide" if h >= 8 else "Planlandı"],
-        ["(Ek) IEEE SİU 2027 bildirisi", "—" if h < 6 else "Planlandı" if h < 10 else "⚠️ Çift kör taslak, resmi şablon"],
+        ["Kullanım kılavuzu ve demo videosu", "⚠️ Panel kullanım kılavuzu (MD + PDF); video öğrencide" if h >= 12 else
+         "⚠️ README + demo betiği; video öğrencide" if h >= 8 else "Planlandı"],
+        ["(Ek) IEEE SİU 2027 bildirisi", "—" if h < 6 else "Planlandı" if h < 10 else "⚠️ Çift kör taslak, resmi şablon"
+         if h < 12 else "⚠️ 30 tohumlu sonuçlar işlendi; Overleaf derlemesi ve 4 sayfa kontrolü kaldı"],
         ["(Ek) TÜBİTAK 2209-A", "Hedef" if h < 8 else "⚠️ Taslak" if h == 8 else "⏳ Başvuru öğrencide"],
     ]
 
@@ -267,6 +280,12 @@ BULGU = {
     10: [["PUDD kendi akışında", "PUDD F1 0.68; bizim 0 alarm (P(X) sabit)"],
          ["ELEC2", "Her parçada alarm; bilinen olay 12/89"]],
     11: [["T4 yeni sınıf (30 tohum)", "K = 5: +0.07 [−0.05, +0.20], prior −0.06 → ret; γ×4: +0.05 [−0.04, +0.13] → ret"]],
+    12: [["Lead time, L = 5000 (S1, 30 tohum)", "7 etiketli dedektörden 4.2–10.0 parça önce (ADWIN/DDM/HDDM_A/RDDM: 8.0–9.9)"],
+         ["13 etiketsiz rakip (S2, 30 tohum)", "5 akış ort. F1: alibi MMD 0.717, bizim 0.704 (2.)"],
+         ["Ham piksel ablasyonu (S3, 30 tohum)", "prior tespiti %97.5 → %59"],
+         ["Görüntü kaymaları (S4, 100 tekrar, n = 1000)", "Gürültü 0.81, dönüşüm 0.81, sınıf çıkarma 0.39, CIFAR-10.1 1.00; ham pikselden 2.1–6.3 kat"],
+         ["PUDD (S5 100 bölüm; T7 gecikmeli)", "F1 0.63; etiket D parça gecikince tepki tam D parça kayıyor"],
+         ["Çevrimiçi MMD (S6) ve ELEC2 eşiği (T3)", "Çevrimiçi F1 0.55; ELEC2 alarmları 88 → 2, olay yine kaçıyor"]],
 }
 
 DURUM = {
@@ -287,6 +306,9 @@ DURUM = {
         "resmi şablonda.",
     11: "On haftanın bilançosu çıkarıldı; belgeler sonuç dosyalarına bağlandı. Yeni sınıf zayıflığı ayarla çözülemedi ve sınır "
         "olarak kabul edildi. Kalan testler: lead time 30 tohum, ELEC2 eşik, PUDD gecikmeli.",
+    12: "Danışmanın sunucusunda 30 tohum / 100 tekrarla koşulan testler bütün ana sonuçları doğruladı; öneride değişiklik "
+        "gerekmedi. Çalışan prototip Streamlit izleme paneline ve Docker paketine dönüştü. Kalan işler: SİU bildirisinin "
+        "derlenmesi, demo videosu ve dönem raporu.",
 }
 
 SONRAKI = {
@@ -302,6 +324,8 @@ SONRAKI = {
     10: ["Test C 30 tohum (lead time)", "Yeni sınıf için ayar denemesi", "ELEC2 etki büyüklüğü eşiği"],
     11: ["Test C 30 tohum ve Şekil 2", "ELEC2 eşik", "PUDD gecikmeli", "Hafta 12: Streamlit paneli ve Docker",
          "Hafta 13: SİU v1.0, AP dönem raporu"],
+    12: ["SİU bildirisi: Overleaf derlemesi, 4 sayfa kontrolü, anonim depo bağlantısı", "Docker imajının derlenmesi ve demo videosu",
+         "Hafta 13: SİU v1.0, AP dönem raporu taslağı", "Danışmana: sunucu ortamının pip freeze çıktısı (T9)"],
 }
 
 REF_V2 = [
@@ -447,10 +471,10 @@ def md(icerik):
 
 
 if __name__ == "__main__":
-    veri = {str(h): form(h) for h in range(1, 12)}
+    veri = {str(h): form(h) for h in range(1, 13)}
     json.dump(veri, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if len(sys.argv) > 2:   # md klasörü
         import os
-        for h in range(1, 12):
+        for h in range(1, 13):
             open(os.path.join(sys.argv[2], f"AP_Oneri_Formu_Hafta{h:02d}.md"), "w", encoding="utf-8").write(md(veri[str(h)]))
     print("haftalık içerik yazıldı")
