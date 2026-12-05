@@ -90,7 +90,7 @@ CALISMA = {
     12: ["Danışmanın sunucusunda S1–S6 (30 tohum / 100 tekrar) koşuldu; sonuçlar bağımsız betikle doğrulandı ve envantere işlendi (44 deney).",
          "Lead time 30 tohum + Şekil 2; T3 (ELEC2 eşiği), T7 (gecikmeli PUDD), T9 (platform farkı) koşuldu; SİU bildirisi güncellendi.",
          "Streamlit izleme paneli (canlı izleme + kıyaslama + açıklama), Docker paketi ve adım adım kullanım kılavuzu.",
-         "Hafta 11 belgeleri 30 tohumluk sayılarla güncellendi; TÜBİTAK sonuç raporu için düzeltme notu."],
+         "Hafta 11 belgeleri 30 tohumluk sayılarla güncellendi."],
 }
 
 # --------------------------------------------------------------------------------------------- #
@@ -259,7 +259,7 @@ def teslim(h):
          "⚠️ README + demo betiği; video öğrencide" if h >= 8 else "Planlandı"],
         ["(Ek) IEEE SİU 2027 bildirisi", "—" if h < 6 else "Planlandı" if h < 10 else "⚠️ Çift kör taslak, resmi şablon"
          if h < 12 else "⚠️ 30 tohumlu sonuçlar işlendi; Overleaf derlemesi ve 4 sayfa kontrolü kaldı"],
-        ["(Ek) TÜBİTAK 2209-A", "Hedef" if h < 8 else "⚠️ Taslak" if h == 8 else "⏳ Başvuru öğrencide"],
+        ["(Ek) TÜBİTAK 2209-A", "Hedef" if h < 8 else "⚠️ Taslak" if h == 8 else "⏳ Başvuru öğrencide" if h < 12 else "— Başvuru yapılmadı; kapsam dışı"],
     ]
 
 

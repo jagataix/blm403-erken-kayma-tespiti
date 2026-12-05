@@ -109,10 +109,9 @@ hafta12 = {
                 ["SİU 2027 bildirisi (özet, kurulum, ablasyon, lead time + Şekil 2, Tablo 2, PUDD, sınırlar)", Y + " Overleaf derlemesi öğrencide"],
                 ["Hafta 1–10 genel rapor + genel sunum, Hafta 11 anlatım notu", Y + " 30 tohum / 100 tekrar değerleri"],
                 ["AP öneri formu v3.3 (MD, PDF, DOCX)", Y + " Öneri değişikliği yok; kanıt güçlendi"],
-                ["TÜBİTAK düzeltme notu (sonuç raporu için 7 madde)", Y + " Nihai metin değiştirilmedi"],
                 ["Deney envanteri (44 deney) + Neredeyiz sayfası (16 iddia)", Y],
-                ["Hafta 12 görev belgesi (A–F)", Y + " A–E tamam"]]),
-            "md_notes": "- TÜBİTAK: 12/12 (%100) → %96.7; 1800–4750 örnek → 4.2–10.0 parça.",
+                ["Hafta 12 görev belgesi (A–F)", Y + " A–E tamam (TÜBİTAK maddesi iptal)"]]),
+            "md_notes": "- Eski 3 tohumluk sayılar 30 tohumluk değerlerle değiştirildi.",
         },
         {
             "kicker": "SONRAKİ ADIMLAR",
