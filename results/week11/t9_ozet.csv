@@ -1,0 +1,10 @@
+mod,dedektor,kosu,yerel_ile_ayni,sunucu_ile_ayni,yerelden_farkli,medyan_kayma_ornek
+varsayilan,MMD-ADWIN-bolge,150,150,131,0,
+tek_is,MMD-ADWIN-bolge,150,150,131,0,
+gurultu,MMD-ADWIN-bolge,150,150,131,0,
+gurultu,MMD-permutasyon,150,150,150,0,
+gurultu_1e-04,MMD-ADWIN-bolge,150,144,129,6,282.0
+gurultu_1e-03,MMD-ADWIN-bolge,150,111,114,39,160.0
+gurultu_1e-03,MMD-permutasyon,150,150,150,0,
+(referans) yerel H9 ↔ sunucu,MMD-permutasyon,150,150,150,0,
+(referans) yerel H9 ↔ sunucu,MMD-ADWIN-bolge,150,150,131,0,

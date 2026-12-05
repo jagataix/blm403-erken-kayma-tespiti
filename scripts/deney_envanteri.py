@@ -430,6 +430,17 @@ def week11_satirlari(D, K):
                     "değerlendirme yapaylığı. Sonuç: etiketli yöntem L=5000'de kaymayı ~10 parça geç görüyor, çoğu zaman bir sonraki "
                     "kayma gelmiş oluyor; bizim yöntem bu akışta kör (P(X) sabit) — iki yöntem tamamlayıcı",
                     "results/week11/pudd_gecikmeli_*"])
+    if os.path.exists(os.path.join(R, "week11", "t9_ozet.csv")):
+        out.append(["44", "H11", "T9 — Bölge-ADWIN'in platformlar arası farkı", "Sunucu ↔ yerel 19/150 fark nereden?",
+                    "scripts/run_week11_t9_platform.py (varsayilan / tek_is / gurultu ε = 1e-5, 1e-4, 1e-3)", "Yerel .venv (CPU)",
+                    "30 tohum × 5 akış, 6 koşu türü", D, "Sunucunun kütüphane sürümleri kayıtlı değil; requirements.txt sürüm sabitlemiyor",
+                    "requirements-lock.txt eklendi (tam sürüm listesi); hocadan sunucu pip freeze istenecek",
+                    "Yerel sonuç tamamen tekrarlanabilir (150/150, tek iş parçacığında da). Gömmelere göreli gürültü: ε=1e-5 → 0, "
+                    "1e-4 → 6/150, 1e-3 → 39/150 bölge-ADWIN koşusu değişiyor (alarm kayması medyan 160–280 örnek, < 1 parça); "
+                    "permütasyon testi 1e-3'te bile 150/150 aynı. Sunucu farkı (19/150) 1e-4 ile 1e-3 arası girdi farkına denk → "
+                    "farklı GPU'da üretilen gömmeler ya da farklı sklearn/numpy sürümü. Sonuç: ana iddialar permütasyon testine "
+                    "dayandığı için etkilenmez; bölge-ADWIN alarm zamanları platformlar arası ±1 parça içinde",
+                    "results/week11/t9_*"])
     return out
 
 
@@ -457,7 +468,8 @@ def neredeyiz():
         ["Çevrimiçi MMD rakibi", "Yalnız prior, 3 tohum", "5 akış, 10 tohum: F1 0.55 (bizim 0.68)", "✅ Yeni",
          "Bildiride yer kalırsa bir cümle (B7)"],
         ["Tekrarlanabilirlik", "Yerel (Windows) önbellek kontrolü", "Sunucuda (Linux) perm. testi 150/150 aynı; bölge 131/150",
-         "⚠️ Kısmen", "T9: bölge-ADWIN farkının nedeni (C3)"],
+         "✅ Açıklandı (T9)", "Bölge-ADWIN küme sınırına duyarlı (girdi farkı 1e-4–1e-3'te %4–26 koşu değişiyor), permütasyon "
+         "testi sağlam; requirements-lock.txt eklendi, sunucu pip freeze istenecek"],
         ["Sınır 1: P(X) sabit kaymalar (concept)", "0 alarm", "30 tohumda da 0 (çevrimiçi MMD 0.12, HDDDM 0.27, D3 0.38 ama yüksek FAR)",
          "✅ Sınır olarak kesin", "Tartışma bölümü"],
         ["Sınır 2: küçük oranlı yeni sınıf", "F1 0.40 (3 tohum)", "0.54 (30 tohum); K=5 ve γ×4 reddedildi (T4); danışman: varsayılan kalsın",
