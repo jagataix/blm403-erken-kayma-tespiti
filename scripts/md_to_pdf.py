@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """
 Basit Markdown → PDF (reportlab, Arial; Türkçe karakter desteği).
-Desteklenen: # başlık, ## / ### alt başlık, paragraf, - madde, 1. numaralı madde, | tablo |, ---, **kalın**, *italik*, `kod`.
+Desteklenen: # başlık, ## / ### alt başlık, paragraf, - madde, 1. numaralı madde, | tablo |, ---, **kalın**, *italik*, `kod`,
+``` kod bloğu ```, ![açıklama](göreli/yol.png) resim (sayfa genişliğine ölçeklenir).
 Kullanım:  python md_to_pdf.py girdi.md cikti.pdf ["alt bilgi metni"]
 """
+import os
 import re
 import sys
 
@@ -13,7 +15,8 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.lib.utils import ImageReader
+from reportlab.platypus import Image, Paragraph, Preformatted, SimpleDocTemplate, Spacer, Table, TableStyle
 
 F = r"C:\Windows\Fonts"
 for ad, dosya in [("A", "arial.ttf"), ("AB", "arialbd.ttf"), ("AI", "ariali.ttf"), ("ABI", "arialbi.ttf")]:
@@ -30,6 +33,8 @@ S = {
     "td": ParagraphStyle("td", fontName="A", fontSize=8.4, leading=11),
     "th": ParagraphStyle("th", fontName="AB", fontSize=8.4, leading=11, textColor=colors.white),
     "kucuk": ParagraphStyle("kucuk", fontName="AI", fontSize=8, leading=10.5, textColor=GRI),
+    "kod": ParagraphStyle("kod", fontName="Courier", fontSize=7.8, leading=10, backColor=colors.HexColor("#F2F4F7"),
+                          borderPadding=4, leftIndent=4, spaceBefore=2, spaceAfter=4),
 }
 
 
@@ -70,7 +75,34 @@ def donustur(md, pdf, altbilgi):
             akis.append(Spacer(1, 5))
             tablo_tampon.clear()
 
+    kod_tampon, kod_ici = [], False
     for s in satirlar:
+        if s.strip().startswith("```"):
+            if kod_ici:
+                akis.append(Preformatted("\n".join(kod_tampon), S["kod"]))
+                akis.append(Spacer(1, 4))
+                kod_tampon.clear()
+            kod_ici = not kod_ici
+            continue
+        if kod_ici:
+            kod_tampon.append(s)
+            continue
+        m_resim = re.match(r"^!\[(.*?)\]\((.+?)\)\s*$", s.strip())
+        if m_resim:
+            tabloyu_bosalt()
+            yol = os.path.join(os.path.dirname(os.path.abspath(md)), m_resim.group(2))
+            if os.path.exists(yol):
+                g, y = ImageReader(yol).getSize()
+                en = genislik
+                boy = en * y / g
+                azami = A4[1] - 60 * mm
+                if boy > azami:
+                    en, boy = en * azami / boy, azami
+                akis.append(Image(yol, width=en, height=boy))
+                if m_resim.group(1):
+                    akis.append(Paragraph(satir_ici(m_resim.group(1)), S["kucuk"]))
+                akis.append(Spacer(1, 6))
+            continue
         if s.strip().startswith("|"):
             tablo_tampon.append(s)
             continue

@@ -108,5 +108,25 @@ python demo/demo_erken_uyari.py --kaydet demo.mp4        # video kaydı (results
 `concept` senaryosunda P(X) değişmediği için etiketsiz dedektörler alarm vermez; bu yöntemin bilinen
 sınırıdır ve demoda açıkça gösterilir.
 
+## 5b. İzleme Paneli — Streamlit (Hafta 12)
+Canlı demonun tarayıcıda çalışan, ayarlanabilir sürümü. Üç sekme: **Canlı izleme** (akan görseller, MMD² skoru,
+alarm zaman çizelgesi, K-Means bölge oranları, gecikmeli DDM doğruluğu, kayma başına özet), **Kıyaslama sonuçları**
+(S1 lead time grafiği, S2–S6 ve T7 tabloları; `results/` dosyalarından), **Nasıl çalışır**.
+
+```powershell
+.venv\Scripts\python.exe -m pip install streamlit==1.68.0   # bir kez
+.venv\Scripts\streamlit.exe run panel\app.py               # ya da: panel_baslat.bat  ->  http://localhost:8501
+```
+
+Docker (CPU; veri imaja konmaz, `data/` ve `results/` salt okunur bağlanır):
+
+```powershell
+docker compose up --build        # http://localhost:8501
+```
+
+Dosyalar: `panel/app.py` (arayüz), `panel/cekirdek.py` (akış + dedektör mantığı, `tests/test_panel.py`),
+`Dockerfile`, `compose.yaml`, `requirements-panel.txt`, `.streamlit/config.toml` (yalnızca localhost).
+Adım adım kullanım kılavuzu: `arastirma-problemleri/03_Fizibilite_ve_Prototip/izleme_paneli/`.
+
 ## 6. Dış Testler (Hafta 7–8)
 `dis_testler/` klasörü: 9 dış repo/kütüphane ile karşılaştırma (A–I). Ayrıntı: `dis_testler/README.md`.

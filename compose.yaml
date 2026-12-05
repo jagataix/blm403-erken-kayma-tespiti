@@ -1,0 +1,11 @@
+# İzleme paneli: kod/ klasöründe  `docker compose up --build`  ->  http://localhost:8501
+services:
+  panel:
+    build: .
+    image: blm403-izleme-paneli:latest
+    ports:
+      - "127.0.0.1:8501:8501"      # yalnızca bu bilgisayardan erişim
+    volumes:
+      - ./data:/app/data:ro         # ResNet-18 gömmeleri + CIFAR-10 (imaja konmaz)
+      - ./results:/app/results:ro   # Kıyaslama sekmesi için sonuç dosyaları
+    restart: unless-stopped

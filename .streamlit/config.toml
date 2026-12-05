@@ -1,0 +1,11 @@
+# İzleme paneli (panel/app.py) ayarları. Docker'da adres --server.address=0.0.0.0 ile geçersiz kılınır.
+[server]
+address = "localhost"     # yalnızca bu bilgisayardan erişim
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#257de0"
+font = "sans serif"

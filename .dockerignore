@@ -1,0 +1,10 @@
+.venv/
+data/
+results/
+notebooks/
+dis_testler/
+tests/
+**/__pycache__/
+*.pyc
+.git/
+.streamlit/
