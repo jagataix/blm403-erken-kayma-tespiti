@@ -1,0 +1,21 @@
+aile,dedektor,10,20,50,100,200,500,1000
+cifar10.1,BİZİM MMD-permütasyon (ResNet-18),0.04,0.05,0.1,0.29,0.53,0.97,1.0
+cifar10.1,BİZİM MMD-permütasyon (ham piksel),0.06,0.08,0.03,0.11,0.11,0.09,0.16
+cifar10.1,alibi KSDrift (ResNet-18),0.05,0.11,0.1,0.09,0.25,0.58,0.84
+cifar10.1,alibi LSDDDrift (ResNet-18),0.02,0.1,0.11,0.22,0.35,0.75,0.99
+gn,BİZİM MMD-permütasyon (ResNet-18),0.452,0.532,0.573,0.631,0.726,0.791,0.811
+gn,BİZİM MMD-permütasyon (ham piksel),0.021,0.046,0.096,0.081,0.137,0.161,0.237
+gn,alibi KSDrift (ResNet-18),0.406,0.471,0.513,0.563,0.598,0.702,0.756
+gn,alibi LSDDDrift (ResNet-18),0.377,0.438,0.499,0.522,0.576,0.63,0.671
+img,BİZİM MMD-permütasyon (ResNet-18),0.249,0.413,0.584,0.653,0.737,0.752,0.814
+img,BİZİM MMD-permütasyon (ham piksel),0.036,0.073,0.154,0.17,0.206,0.266,0.33
+img,alibi KSDrift (ResNet-18),0.231,0.39,0.536,0.652,0.701,0.711,0.739
+img,alibi LSDDDrift (ResNet-18),0.226,0.382,0.557,0.644,0.694,0.712,0.75
+ko,BİZİM MMD-permütasyon (ResNet-18),0.063,0.06,0.063,0.093,0.207,0.343,0.387
+ko,BİZİM MMD-permütasyon (ham piksel),0.027,0.063,0.067,0.047,0.12,0.197,0.183
+ko,alibi KSDrift (ResNet-18),0.067,0.047,0.06,0.08,0.083,0.167,0.24
+ko,alibi LSDDDrift (ResNet-18),0.073,0.067,0.073,0.09,0.167,0.277,0.35
+rand,BİZİM MMD-permütasyon (ResNet-18),0.03,0.07,0.04,0.04,0.07,0.03,0.05
+rand,BİZİM MMD-permütasyon (ham piksel),0.02,0.05,0.1,0.05,0.04,0.02,0.07
+rand,alibi KSDrift (ResNet-18),0.07,0.06,0.04,0.06,0.06,0.03,0.03
+rand,alibi LSDDDrift (ResNet-18),0.08,0.05,0.06,0.06,0.05,0.04,0.06

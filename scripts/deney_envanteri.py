@@ -225,10 +225,11 @@ def envanter(dyn):
          "PUDD (anında etiket): recall 0.74, F1 0.68, FAR 0.14, doğruluk 0.78; BİZİM: 0 alarm (akışta P(X) sabit — "
          "beklenen; No Free Lunch)", "results/week10/pudd_*"],
         ["30", "H9", "Ham piksel ablasyonu, 30 tohum", "Ablasyonun sağlamlığı", "run_week07_drift_experiment.py --seeds 30",
-         "—", "—", P, "50.000 × 3072 piksel matrisi (~1.2 GB) yerel bellekte sığmıyor",
-         "Sunucuda; ham piksel karşılaştırması Test I'da 23 kaymada zaten var", "—", "—"],
+         "Hocanın sunucusu (aidcare)", "30 tohum", D, "50.000 × 3072 piksel matrisi (~1.2 GB) yerel bellekte sığmıyor",
+         "Hafta 11'de hocanın sunucusunda S3 olarak koşuldu (satır 37)", "Bkz. satır 37", "results/hoca_sunucu/hoca_30tohum/week07/"],
         ["31", "H9", "Test C (MOA) 30 tohum — Tablo 1 / Şekil 2", "Lead time'ın sağlamlığı", "test_C_moa_gecikmeli.py --tohum 30",
-         "—", "—", P, "Hafta 11 planında", "—", "—", "—"],
+         "Hocanın sunucusu (aidcare)", "30 tohum", D, "Yerelde ~70 dk Java koşusu",
+         "Hafta 11'de hocanın sunucusunda S1 olarak koşuldu (satır 35)", "Bkz. satır 35", "results/hoca_sunucu/hoca_30tohum/C_*"],
         ["32", "H10", "ELEC2 gerçek veri (G3)", "Görsel olmayan gerçek akışta genelleme (TÜBİTAK AS3)",
          "scripts/run_elec2_experiment.py --tohum 10", "Yerel .venv", "10 tohum", K,
          "Yer gerçeği yok; anlamlılık testi 89 parçanın 88–89'unda alarm veriyor (ELEC2 her 10 günde değişiyor). "
@@ -248,8 +249,193 @@ def envanter(dyn):
          "İkisi de RET: K=5 yeni sınıf +0.07 [−0.05, +0.20] ama prior −0.06, yumuşak −0.10; γ×4 yeni sınıf +0.05 "
          "[−0.04, +0.13], yumuşak −0.02. Varsayılan değişmedi", "results/week11/t4_ozet.*"],
     ]
+    s += hoca_satirlari(D, K)
     return pd.DataFrame(s, columns=["No", "Hafta", "Deney", "Amaç / soru", "Kod / komut", "Ortam", "Tohum / tekrar",
                                     "Durum", "Tıkanma noktası", "Çözüm / yapılan", "Ana sonuç", "Çıktı"])
+
+
+# --------------------------------------------------------------------------------------------- #
+# Hafta 11 — hocanın sunucularında koşulan S1–S6 (results/hoca_sunucu)
+# --------------------------------------------------------------------------------------------- #
+HOCA = os.path.join(R, "hoca_sunucu")
+H30, HONL = os.path.join(HOCA, "hoca_30tohum"), os.path.join(HOCA, "hoca_online")
+
+
+def _ga(x):
+    import numpy as np
+    from scipy import stats
+    x = np.asarray(x, float)
+    x = x[~np.isnan(x)]
+    if len(x) < 2:
+        return float("nan"), float("nan"), float("nan"), len(x)
+    h = stats.t.ppf(0.975, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x))
+    return x.mean(), x.mean() - h, x.mean() + h, len(x)
+
+
+def hoca_sayfalari():
+    """S1–S6 sonuçlarının ayrıntı tabloları (ham koşulardan yeniden hesap). Dosya yoksa {}."""
+    if not os.path.isdir(H30):
+        return {}
+    import json
+    out = {}
+    # S1 — lead time (parça), prior, MMD-permütasyon; kayma olayı başına %95 GA
+    ham = oku(os.path.join(H30, "C_lead_time_ham.csv"))
+    rows = []
+    for (bz, moa, L), g in ham[ham.senaryo == "prior"].groupby(["bizim", "moa", "gecikme"]):
+        m, lo, hi, n = _ga(g.lead_ornek / 500)
+        rows.append([bz, moa, L, round(m, 2), round(lo, 2), round(hi, 2), n])
+    out["S1_LeadTime"] = pd.DataFrame(rows, columns=["Bizim dedektör", "Etiketli (MOA)", "Etiket gecikmesi L",
+                                                    "Öne geçme (parça)", "%95 GA alt", "%95 GA üst",
+                                                    "Eşleşen kayma sayısı"])
+    # S2 — 5 akış ortalaması F1
+    rows = []
+    for f, t in [("E_alibi_kosular.csv", "E alibi"), ("F_frouros_kosular.csv", "F frouros"),
+                 ("G_menelaus_kosular.csv", "G menelaus"), ("H_d3_kosular.csv", "H D3")]:
+        d = oku(os.path.join(H30, f))
+        for ded, g in d.groupby("dedektor"):
+            if ded.startswith("BİZİM") and not t.startswith("E"):
+                continue
+            ak = g.groupby("akis").f1.mean()
+            rows.append([ded, t, round(ak.mean(), 3), round(g.far.mean(), 3)] + [round(ak.get(a, float("nan")), 2) for a in
+                        ["prior", "concept", "owdsg_ani", "owdsg_yumusak", "owdsg_yeni_sinif"]])
+    out["S2_Rakipler_30tohum"] = pd.DataFrame(rows, columns=["Dedektör", "Test", "5 akış ort. F1", "Ort. FAR", "prior",
+                                                            "concept", "ani", "yumuşak", "yeni sınıf"]
+                                              ).sort_values("5 akış ort. F1", ascending=False)
+    # S3 — ham piksel ablasyonu
+    w = oku(os.path.join(H30, "week07", "week07_drift_runs.csv"))
+    out["S3_Ablasyon_30tohum"] = (w.groupby(["scenario", "space", "decision"])
+                                  [["detected", "mean_delay_chunks", "false_alarms"]].mean().round(3).reset_index()
+                                  .rename(columns={"scenario": "Senaryo", "space": "Temsil", "decision": "Karar",
+                                                   "detected": "Tespit (/4)", "mean_delay_chunks": "Gecikme (parça, week07 tanımı)",
+                                                   "false_alarms": "Yanlış alarm"}))
+    # S4 — Failing Loudly
+    i = oku(os.path.join(H30, "I_fl_kosular.csv"))
+    i["aile"] = i.kayma.str.extract(r"^(rand|gn|img|ko|cifar10\.1)")[0]
+    out["S4_FailingLoudly_100"] = (i[i.n == 1000].groupby(["aile", "dedektor"]).tespit.mean().unstack().round(3)
+                                   .reset_index().rename(columns={"aile": "Kayma ailesi (n=1000)"}))
+    # S5 — PUDD
+    pk = oku(os.path.join(H30, "pudd", "pudd_kosular.csv"))
+    out["S5_PUDD_100bolum"] = (pk.groupby("dedektor")[["episode_recall", "f1", "mdt_parca", "far", "toplam_alarm",
+                                                       "ort_dogruluk"]].mean().round(3).reset_index())
+    # S6 — çevrimiçi MMD
+    o = oku(os.path.join(HONL, "E_alibi_kosular.csv"))
+    t6 = o.groupby(["dedektor", "akis"]).f1.mean().unstack().round(3)
+    t6["5 akış ort."] = t6.mean(axis=1).round(3)
+    t6["Ort. FAR"] = o.groupby("dedektor").far.mean().round(3)
+    out["S6_Cevrimici_10tohum"] = t6.reset_index()
+    # Tekrarlanabilirlik: sunucu önbelleği vs yerel week09
+    onb = json.load(open(os.path.join(H30, "_bizim_onbellek.json"), encoding="utf-8"))
+    y = oku(os.path.join(R, "week09", "tekrar_kosular.csv"))
+    rows = []
+    if y is not None:
+        y = y[(y.K == 10) & (y.gamma_scale == 1.0)]
+        sayac = {}
+        for r in y.itertuples():
+            a = onb.get(f"{r.akis}|{r.tohum}|{r.dedektor}|k10")
+            if a is None:
+                continue
+            yy = [int(v) for v in str(r.alarmlar).split()] if isinstance(r.alarmlar, str) else []
+            c = sayac.setdefault(r.dedektor, [0, 0])
+            c[0 if a["alarmlar"] == yy else 1] += 1
+        rows = [[k, v[0] + v[1], v[0], v[1]] for k, v in sayac.items()]
+    out["Tekrarlanabilirlik"] = pd.DataFrame(rows, columns=["Dedektör", "Karşılaştırılan koşu",
+                                                           "Alarmlar birebir aynı", "Farklı"])
+    return out
+
+
+def hoca_satirlari(D, K):
+    """Envantere S1–S6 ve tekrarlanabilirlik satırları (sayılar hoca_sayfalari() ile doğrulandı)."""
+    if not os.path.isdir(H30):
+        return []
+    y = "results/hoca_sunucu/"
+    return [
+        ["35", "H11", "S1 — Test C (MOA) 30 tohum, lead time", "3 tohumdaki öne geçme 30 tohumda geçerli mi?",
+         "test_C_moa_gecikmeli.py --tohum 30 --gecikmeler 1 500 1000 5000", "Hocanın sunucusu aidcare (Java 21)",
+         "30 tohum × 2 senaryo × 4 L × 7 MOA", D, "Yerelde ~70 dk Java; bilgisayar kapalı kalamadı",
+         "Hocaya paket + talimat (S1)",
+         "prior, L=5000: ADWIN +9.51 [9.13, 9.89], DDM +9.86, EDDM +10.00, HDDM_A +8.82, RDDM +7.97, HDDM_W +7.13, "
+         "STEPD +4.23 parça (7 dedektörün hepsinden 4.2–10.0). L=500: hepsinden önde (0.86–4.77). L=1: ADWIN −0.14, "
+         "RDDM −0.06 (eşzamanlı). 3 tohumdaki '9.2–9.9' → 30 tohumda 4 dedektör için 8.0–9.9",
+         y + "hoca_30tohum/C_*"],
+        ["36", "H11", "S2 — Dış rakipler E–H, 30 tohum", "Rakipleri bizimle aynı tohum sayısına çıkarmak",
+         "test_E/F/G/H … --tohum 30", "aidcare (E, F) + BILG-MS-7B17 (G, H); blm403_ek", "30 tohum × 5 akış, 13 rakip", D,
+         "—", "Bizim dedektörler önbellekten (bizim_onbellek.py)",
+         "5 akış ort. F1: alibi MMD 0.717, BİZİM perm 0.704, LSDD 0.668, KS 0.660, frouros Welch 0.641, BİZİM bölge 0.533, "
+         "D3 w=100 0.421 (FAR 2.31), HDDDM 0.419, kdq 0.072, PCA-CD 0. Referans MMD ile eşdeğerlik artık iki taraf da 30 tohum",
+         y + "hoca_30tohum/{E,F,G,H}_*"],
+        ["37", "H11", "S3 — Ham piksel ablasyonu, 30 tohum", "Derin temsilin katkısı sağlam mı?",
+         "run_week07_drift_experiment.py --seeds 30", "aidcare (GPU, 62 GB RAM)", "30 tohum", D,
+         "Yerelde RAM yetmedi (satır 30)", "Sunucuda",
+         "prior: ResNet perm 3.90/4, gecikme 0.19 parça, 0 FP; bölge 4.00/4, 0.91. Ham piksel perm 2.37/4, 3.76 parça, "
+         "0.67 FP; bölge 2.13/4, 7.67. Tespit %97.5 → %59 (perm). concept: hepsi ≈ 0 (negatif kontrol)",
+         y + "hoca_30tohum/week07/"],
+        ["38", "H11", "S4 — Failing Loudly, 100 tekrar", "Görüntü kaymalarında güç, daha dar aralıkla",
+         "hazirla_I_gommeler.py + test_I_failing_loudly.py --tekrar 100", "aidcare", "100 tekrar × 23 kayma × 7 n (64.400)",
+         D, "—", "—",
+         "n=1000: gürültü 0.81, dönüşüm 0.81, sınıf çıkarma 0.39, CIFAR-10.1 1.00 (ham piksel 0.24/0.33/0.18/0.16; "
+         "KS 0.76/0.74/0.24/0.84; LSDD 0.67/0.75/0.35/0.99). Kayma yokken yanlış alarm 0.03–0.07 (n=1000: 0.050)",
+         y + "hoca_30tohum/I_fl_*"],
+        ["39", "H11", "S5 — PUDD orijinal protokol, 100 bölüm", "5 bölümlük ön sonucun sağlamlığı",
+         "run_pudd_light.py --bolum 100", "aidcare (GPU)", "100 bölüm", D, "—", "—",
+         "PUDD (anında etiket): recall 0.62, F1 0.63, MDT 1.92, FAR 0.14, doğruluk 0.78 (5 bölümde F1 0.68 idi). BİZİM perm "
+         "ve karıştırılmış bölge: 0 alarm (P(X) sabit, beklenen); PUDD sırasında bölge-ADWIN 99 alarm (parça içi sıralı)",
+         y + "hoca_30tohum/pudd/"],
+        ["40", "H11", "S6 — alibi MMDDriftOnline, 5 akış", "Çevrimiçi rakip, yalnız prior değil",
+         "test_E_alibi_detect.py --tohum 10 --online --ert 5000 --pencere 100 --n_boot 6000 --sinir_dk 30",
+         "BILG-MS-7B17 (2× RTX 2080 Ti)", "10 tohum × 5 akış", K,
+         "prior tohum 0 30 dk süre sınırına takıldı (örnek 1025/50000) → F1 0 sayıldı; toplam 11 sa 33 dk",
+         "Raporda 49/50 koşu; hariç tutulunca prior F1 0.61 → 0.67",
+         "MMDDriftOnline F1: prior 0.61, concept 0.12, ani 0.61, yumuşak 0.91, yeni sınıf 0.51 (ort. 0.55; FAR 0.03–0.10). "
+         "Aynı 10 tohumda BİZİM perm 0.68 (FAR ≈ 0); concept'i kısmen yakalayan tek yöntem (0.12)",
+         y + "hoca_online/"],
+        ["41", "H11", "Tekrarlanabilirlik — sunucu (Linux) vs yerel (Windows)", "Aynı tohumda aynı alarm mı?",
+         "scripts/dogrula_hoca_sonuclari.py", "—", "30 tohum × 5 akış × 2 dedektör", D,
+         "Bölge-ADWIN 19/150 koşuda birkaç alarm birkaç yüz örnek kaymış",
+         "Olası neden K-Means'in BLAS/iş parçacığı farkı; Hafta 12'de T9 ile doğrulanacak",
+         "Permütasyon testi 150/150 birebir aynı; bölge-ADWIN 131/150 (F1 0.537 → 0.533, önemsiz)",
+         "results/week09/tekrar_kosular.csv ↔ " + y + "hoca_30tohum/_bizim_onbellek.json"],
+    ]
+
+
+def neredeyiz():
+    """Hoca testlerinden sonra: her iddia / soru için önce–sonra ve durum."""
+    s = [
+        ["Ana iddia: etiketsiz uyarı etiketli dedektörlerden önce gelir", "Test C, 3 tohum: L=5000'de 4 dedektöre 9.2–9.9 parça",
+         "S1, 30 tohum: 4 dedektöre 8.0–9.9, 7 dedektörün hepsine 4.2–10.0 parça; %95 GA'lar sıfırdan uzak",
+         "✅ Kanıtlandı", "Bildiri lead time paragrafı + Şekil 2 güncellenecek (B1–B2)"],
+        ["Erken tespit, etiket gecikmesi küçükken de var mı?", "L=1'de etiketliler önde (3 tohum)",
+         "L=1: ADWIN ve RDDM ile eşzamanlı (GA sıfırı içeriyor), DDM/STEPD/EDDM'den önce", "✅ Netleşti",
+         "Bildiride 'avantaj gecikmeyle doğrusal büyüyor' cümlesi"],
+        ["Referans MMD uygulamasıyla eşdeğerlik", "alibi 3 tohum (0.72) vs bizim 30 tohum (0.70)",
+         "İki taraf da 30 tohum: alibi 0.717, bizim 0.704 (fark yeni sınıf akışından)", "✅ Kanıtlandı",
+         "Dış geçerlilik paragrafı (B3)"],
+        ["Rakiplere göre konum", "13 rakip 3 tohum", "30 tohumda 13 rakip içinde 2. (alibi MMD'den sonra); boyut başına testler, "
+         "yoğunluk ve ayırt edici yöntemlerden iyi", "✅ Kanıtlandı", "—"],
+        ["Derin temsilin katkısı (ablasyon)", "3 tohum: 12 → 8 tespit", "30 tohum: %97.5 → %59, gecikme 0.19 → 3.76 parça",
+         "✅ Kanıtlandı", "Ablasyon cümlesi (B6)"],
+        ["Görüntü kaymalarında güç (Failing Loudly)", "20 tekrar", "100 tekrar: 0.81 / 0.81 / 0.39 / 1.00; FPR 0.05 (α ile uyumlu)",
+         "✅ Kanıtlandı", "Tablo 2 (B4)"],
+        ["Kayma yokken yanlış alarm kontrolü", "100 tekrar, yalnız bizim dedektör", "S4: dört dedektör × 7 n, hepsi 0.02–0.10",
+         "✅ Kanıtlandı", "—"],
+        ["Etiketli rakip PUDD", "5 bölüm F1 0.68", "100 bölüm F1 0.63, FAR 0.14", "✅ Güncellendi", "PUDD paragrafı (B5)"],
+        ["Çevrimiçi MMD rakibi", "Yalnız prior, 3 tohum", "5 akış, 10 tohum: F1 0.55 (bizim 0.68)", "✅ Yeni",
+         "Bildiride yer kalırsa bir cümle (B7)"],
+        ["Tekrarlanabilirlik", "Yerel (Windows) önbellek kontrolü", "Sunucuda (Linux) perm. testi 150/150 aynı; bölge 131/150",
+         "⚠️ Kısmen", "T9: bölge-ADWIN farkının nedeni (C3)"],
+        ["Sınır 1: P(X) sabit kaymalar (concept)", "0 alarm", "30 tohumda da 0 (çevrimiçi MMD 0.12, HDDDM 0.27, D3 0.38 ama yüksek FAR)",
+         "✅ Sınır olarak kesin", "Tartışma bölümü"],
+        ["Sınır 2: küçük oranlı yeni sınıf", "F1 0.40 (3 tohum)", "0.54 (30 tohum); K=5 ve γ×4 reddedildi (T4); danışman: varsayılan kalsın",
+         "✅ Karar verildi", "Sınır / ablasyon notu"],
+        ["Sınır 3: ELEC2 (gerçek tablo verisi)", "Her parçada alarm", "Değişmedi; danışman: tartışmada sınır olarak kalsın",
+         "⏳ T3 bekliyor", "T3 etki büyüklüğü eşiği (C1)"],
+        ["PUDD etiket gecikmeli (adil karşılaştırma)", "—", "—", "⏳ T7 bekliyor", "C2"],
+        ["SİU bildirisi", "3 tohumlu sayılar, kırmızı notlar", "Sunucu sonuçları hazır; metin güncellenmedi", "⏳ Yazım",
+         "B1–B9; Overleaf derlemesi (öğrenci)"],
+        ["Hafta 12 mühendislik hedefi (öneri taahhüdü)", "Canlı demo betiği (H8)", "—", "⏳ Başlanmadı",
+         "Streamlit paneli + Docker (D1–D4)"],
+    ]
+    return pd.DataFrame(s, columns=["Soru / iddia", "Hoca testlerinden önce", "Hoca testlerinden sonra", "Durum",
+                                    "Sıradaki adım"])
 
 
 def gecmis():
@@ -288,6 +474,10 @@ def gecmis():
         ["2 Ara", "SİU şablonu indirildi, bildiri taşındı", "Kısmen", "Derleyici yok → Overleaf"],
         ["2 Ara", "Hafta 7–9 sunumlarının gözden geçirilmesi", "Düzeltildi", "Veriye uymayan 9 ifade; üreteçte düzeltilip yeniden üretildi"],
         ["2 Ara", "T4 (K=5, γ×4; 30 tohum, 200 koşu)", "Çalıştı, ret", "~8 dk; iki ayar da karar kuralını sağlamadı"],
+        ["2 Ara", "Hoca test paketi (S1–S6) hazırlandı", "Çalıştı", "64 MB zip, 266 dosya; talimat test_talimatları.md"],
+        ["3 Ara", "S2-G, S2-H, S6 (BILG-MS-7B17, 2× RTX 2080 Ti)", "Çalıştı", "G 5 sa 56 dk, H 2 sa 51 dk, S6 11 sa 33 dk; S6'da prior tohum 0 süre sınırına takıldı"],
+        ["3–5 Ara", "S1, S2-E/F, S3, S4, S5 (aidcare, RTX 5000 Ada)", "Çalıştı", "Hepsi hatasız; sonuçlar Hafta-11/dokumanlar/sonuclar/"],
+        ["5 Ara", "Sonuçların bağımsız doğrulaması", "Çalıştı", "Hocanın özet sayıları ham koşulardan birebir yeniden üretildi; perm. testi 150/150 platformlar arası aynı, bölge-ADWIN 131/150"],
     ]
     return pd.DataFrame(g, columns=["Tarih", "Adım", "Sonuç", "Ayrıntı"])
 
@@ -303,20 +493,25 @@ def main():
     xl = os.path.join(HEDEF, f"Hafta{HAFTA}_Deney_Envanteri.xlsx")
     with pd.ExcelWriter(xl, engine="openpyxl") as w:
         pd.DataFrame({"Bilgi": [
-            "Hafta 6–9 arasındaki bütün deneylerin durumu (BLM403, Çağatay ALTINTOPAÇ).",
+            "Hafta 6–11 arasındaki bütün deneylerin durumu (BLM403, Çağatay ALTINTOPAÇ); S1–S6 = hocanın sunucusunda koşulan testler.",
+            "Neredeyiz_Hoca_Sonrasi: her iddia için hoca testlerinden önce / sonra ve sıradaki adım.",
             "Envanter: her deney bir satır — durum, tıkanma noktası, çözüm, ana sonuç, çıktı dosyası.",
             "Deneme_Gecmisi: kronolojik adımlar (hangi adım nerede tıkandı).",
-            "Diğer sayfalar: Hafta 9 deneylerinin sayısal sonuçları (sonuç dosyalarından otomatik).",
+            "Diğer sayfalar: Hafta 9 deneyleri (H9_*) ve hoca testleri (S1–S6, Tekrarlanabilirlik) — ham sonuç dosyalarından otomatik.",
             "Durum: ✅ çalıştı · ⚠️ kısmen · ❌ çalışmadı · ⏳ planlandı/ertelendi",
             "Üreten betik: kod/scripts/deney_envanteri.py"]}).to_excel(w, sheet_name="Oku_Beni", index=False)
+        neredeyiz().to_excel(w, sheet_name="Neredeyiz_Hoca_Sonrasi", index=False)
         env.to_excel(w, sheet_name="Envanter", index=False)
         gec.to_excel(w, sheet_name="Deneme_Gecmisi", index=False)
         for ad, sayfa in [("mc", "H9_MC_30tohum"), ("k", "H9_K_duyarlilik"), ("bant", "H9_Bant_genisligi"),
                           ("hibrit", "H9_Hibrit"), ("fpr", "H9_FPR_guc")]:
             if dyn[ad][0] is not None:
                 dyn[ad][0].to_excel(w, sheet_name=sayfa, index=False)
+        for sayfa, df in hoca_sayfalari().items():
+            df.to_excel(w, sheet_name=sayfa[:31], index=False)
     _bicimle(xl)
-    md = [md_tablo(env), "\n\n## Adım adım deneme geçmişi\n\n", md_tablo(gec)]
+    md = ["## Hoca testlerinden sonra neredeyiz\n\n", md_tablo(neredeyiz()), "\n\n## Envanter\n\n", md_tablo(env),
+          "\n\n## Adım adım deneme geçmişi\n\n", md_tablo(gec)]
     with open(os.path.join(HEDEF, "_envanter_tablolari.md"), "w", encoding="utf-8") as fh:
         fh.write("".join(md))
     print("yazıldı:", xl)
@@ -351,9 +546,9 @@ def _bicimle(yol):
             uz = max(len(str(c.value or "")) for c in col)
             ws.column_dimensions[col[0].column_letter].width = min(max(10, uz * 0.9), 55)
         ws.freeze_panes = "A2"
-        if ws.title == "Envanter":
+        if ws.title in ("Envanter", "Neredeyiz_Hoca_Sonrasi"):
             for row in ws.iter_rows(min_row=2):
-                d = str(row[7].value or "")
+                d = str(row[7 if ws.title == "Envanter" else 3].value or "")
                 for k, v in renk.items():
                     if d.startswith(k):
                         for c in row:

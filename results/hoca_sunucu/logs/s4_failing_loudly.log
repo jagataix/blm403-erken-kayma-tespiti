@@ -1,0 +1,186 @@
+START S4: Thu Dec  3 12:30:38 AM +03 2026
+[03:14:07] [I] rand               (9796 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.03  0.07  0.04  0.04  0.07  0.03  0.05
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.05  0.10  0.05  0.04  0.02  0.07
+alibi KSDrift (ResNet-18)           0.07  0.06  0.04  0.06  0.06  0.03  0.03
+alibi LSDDDrift (ResNet-18)         0.08  0.05  0.06  0.06  0.05  0.04  0.06
+[05:21:45] [I] gn_small_0.1       (17454 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.03  0.07  0.04  0.03  0.08  0.04  0.05
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.05  0.10  0.05  0.04  0.02  0.07
+alibi KSDrift (ResNet-18)           0.07  0.06  0.05  0.05  0.05  0.03  0.04
+alibi LSDDDrift (ResNet-18)         0.08  0.05  0.05  0.06  0.06  0.04  0.07
+[07:30:23] [I] gn_small_0.5       (25172 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.05  0.08  0.04  0.07  0.14  0.17  0.28
+BİZİM MMD-permütasyon (ham piksel)  0.03  0.05  0.10  0.05  0.03  0.02  0.06
+alibi KSDrift (ResNet-18)           0.04  0.09  0.10  0.08  0.08  0.14  0.13
+alibi LSDDDrift (ResNet-18)         0.08  0.05  0.06  0.06  0.05  0.06  0.06
+[08:54:01] [I] gn_small_1.0       (30190 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.07  0.12  0.16  0.25  0.53  0.91  0.97
+BİZİM MMD-permütasyon (ham piksel)  0.03  0.05  0.10  0.05  0.03  0.02  0.06
+alibi KSDrift (ResNet-18)           0.05  0.06  0.07  0.16  0.27  0.66  0.83
+alibi LSDDDrift (ResNet-18)         0.08  0.07  0.07  0.06  0.11  0.10  0.19
+[10:00:04] [I] gn_medium_0.1      (34152 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.06  0.16  0.28  0.39  0.78  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.05  0.10  0.05  0.04  0.02  0.07
+alibi KSDrift (ResNet-18)           0.08  0.13  0.09  0.19  0.25  0.49  0.80
+alibi LSDDDrift (ResNet-18)         0.07  0.09  0.16  0.17  0.31  0.47  0.72
+[11:08:14] [I] gn_medium_0.5      (38243 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.71  0.98  1.00  1.00  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.03  0.05  0.10  0.05  0.03  0.02  0.06
+alibi KSDrift (ResNet-18)           0.42  0.77  0.99  1.00  1.00  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.32  0.66  0.96  1.00  1.00  1.00  1.00
+[12:19:30] [I] gn_medium_1.0      (42518 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   1.00  1.00  1.00  1.00  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.05  0.08  0.05  0.03  0.03  0.07
+alibi KSDrift (ResNet-18)           1.00  1.00  1.00  1.00  1.00  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.97  1.00  1.00  1.00  1.00  1.00  1.00
+[13:40:11] [I] gn_large_0.1       (47359 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.18  0.38  0.64  0.94  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.05  0.06  0.05  0.03  0.03  0.08
+alibi KSDrift (ResNet-18)           0.14  0.16  0.32  0.59  0.73  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.07  0.07  0.19  0.35  0.65  1.00  1.00
+[14:44:56] [I] gn_large_0.5       (51245 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.97  1.00  1.00  1.00  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.01  0.03  0.07  0.06  0.08  0.29  0.66
+alibi KSDrift (ResNet-18)           0.85  0.97  1.00  1.00  1.00  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.72  0.95  1.00  1.00  1.00  1.00  1.00
+[15:53:52] [I] gn_large_1.0       (55380 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   1.00  1.00  1.00  1.00  1.00   1.0   1.0
+BİZİM MMD-permütasyon (ham piksel)  0.01  0.03  0.15  0.32  0.92   1.0   1.0
+alibi KSDrift (ResNet-18)           1.00  1.00  1.00  1.00  1.00   1.0   1.0
+alibi LSDDDrift (ResNet-18)         1.00  1.00  1.00  1.00  1.00   1.0   1.0
+[17:13:22] [I] img_small_0.1      (60151 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.03  0.07  0.03  0.04  0.09  0.07  0.11
+BİZİM MMD-permütasyon (ham piksel)  0.03  0.05  0.09  0.05  0.04  0.03  0.07
+alibi KSDrift (ResNet-18)           0.06  0.05  0.06  0.07  0.05  0.05  0.10
+alibi LSDDDrift (ResNet-18)         0.05  0.05  0.06  0.06  0.06  0.07  0.09
+[18:23:07] [I] img_small_0.5      (64336 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.05  0.09  0.32  0.65  0.99  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.06  0.07  0.06  0.04  0.02  0.06
+alibi KSDrift (ResNet-18)           0.09  0.18  0.25  0.64  0.92  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.11  0.11  0.32  0.64  0.93  1.00  1.00
+[19:26:38] [I] img_small_1.0      (68146 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.11  0.36  1.00  1.00  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.03  0.04  0.09  0.04  0.03  0.03  0.07
+alibi KSDrift (ResNet-18)           0.12  0.50  0.95  1.00  1.00  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.27  0.49  0.94  1.00  1.00  1.00  1.00
+[20:35:22] [I] img_medium_0.1     (72270 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.03  0.07  0.05  0.08  0.16  0.18  0.33
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.05  0.10  0.05  0.03  0.03  0.07
+alibi KSDrift (ResNet-18)           0.04  0.02  0.06  0.10  0.13  0.13  0.12
+alibi LSDDDrift (ResNet-18)         0.07  0.05  0.06  0.06  0.10  0.10  0.17
+[21:43:23] [I] img_medium_0.5     (76351 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.10  0.33  0.78  0.99  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.02  0.07  0.09  0.07  0.04  0.06  0.13
+alibi KSDrift (ResNet-18)           0.13  0.19  0.58  0.93  1.00  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.10  0.25  0.56  0.95  1.00  1.00  1.00
+[22:45:37] [I] img_medium_1.0     (80085 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.60  0.99  1.00  1.00  1.00  1.00  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.06  0.04  0.12  0.07  0.12  0.26  0.48
+alibi KSDrift (ResNet-18)           0.49  0.94  1.00  1.00  1.00  1.00  1.00
+alibi LSDDDrift (ResNet-18)         0.42  0.92  1.00  1.00  1.00  1.00  1.00
+[23:51:45] [I] img_large_0.1      (84053 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.02  0.09  0.08  0.12  0.39  0.52  0.89
+BİZİM MMD-permütasyon (ham piksel)  0.03  0.06  0.06  0.05  0.05  0.03  0.09
+alibi KSDrift (ResNet-18)           0.09  0.05  0.06  0.13  0.21  0.22  0.43
+alibi LSDDDrift (ResNet-18)         0.06  0.06  0.09  0.09  0.16  0.24  0.49
+[00:53:16] [I] img_large_0.5      (87745 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.31  0.72  1.00  1.00   1.0  1.00   1.0
+BİZİM MMD-permütasyon (ham piksel)  0.07  0.06  0.23  0.24   0.5  0.93   1.0
+alibi KSDrift (ResNet-18)           0.19  0.58  0.86  1.00   1.0  1.00   1.0
+alibi LSDDDrift (ResNet-18)         0.10  0.51  0.98  1.00   1.0  1.00   1.0
+[01:54:47] [I] img_large_1.0      (91435 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.99  1.00  1.00   1.0   1.0   1.0   1.0
+BİZİM MMD-permütasyon (ham piksel)  0.04  0.23  0.54   0.9   1.0   1.0   1.0
+alibi KSDrift (ResNet-18)           0.87  1.00  1.00   1.0   1.0   1.0   1.0
+alibi LSDDDrift (ResNet-18)         0.85  1.00  1.00   1.0   1.0   1.0   1.0
+[03:00:36] [I] ko_0.1             (95384 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.08  0.02  0.04  0.06  0.08  0.03  0.01
+BİZİM MMD-permütasyon (ham piksel)  0.00  0.05  0.06  0.04  0.06  0.06  0.02
+alibi KSDrift (ResNet-18)           0.05  0.03  0.06  0.03  0.02  0.06  0.06
+alibi LSDDDrift (ResNet-18)         0.09  0.07  0.07  0.04  0.08  0.06  0.05
+[04:02:26] [I] ko_0.5             (99094 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.04  0.06  0.04  0.08  0.11  0.19  0.21
+BİZİM MMD-permütasyon (ham piksel)  0.04  0.08  0.08  0.01  0.08  0.11  0.08
+alibi KSDrift (ResNet-18)           0.05  0.05  0.04  0.09  0.07  0.11  0.12
+alibi LSDDDrift (ResNet-18)         0.06  0.07  0.04  0.09  0.09  0.16  0.17
+[05:03:28] [I] ko_1.0             (102756 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.07  0.10  0.11  0.14  0.43  0.81  0.94
+BİZİM MMD-permütasyon (ham piksel)  0.04  0.06  0.06  0.09  0.22  0.42  0.45
+alibi KSDrift (ResNet-18)           0.10  0.06  0.08  0.12  0.16  0.33  0.54
+alibi LSDDDrift (ResNet-18)         0.07  0.06  0.11  0.14  0.33  0.61  0.83
+[06:09:38] [I] cifar10.1          (106727 s)
+n                                   10    20    50    100   200   500   1000
+dedektor                                                                    
+BİZİM MMD-permütasyon (ResNet-18)   0.04  0.05  0.10  0.29  0.53  0.97  1.00
+BİZİM MMD-permütasyon (ham piksel)  0.06  0.08  0.03  0.11  0.11  0.09  0.16
+alibi KSDrift (ResNet-18)           0.05  0.11  0.10  0.09  0.25  0.58  0.84
+alibi LSDDDrift (ResNet-18)         0.02  0.10  0.11  0.22  0.35  0.75  0.99
+[06:09:38] Aile bazında tespit oranı (kaymalar üzerinden ortalama):
+n                                              10     20     50     100    200    500    1000
+aile      dedektor                                                                           
+cifar10.1 BİZİM MMD-permütasyon (ResNet-18)   0.040  0.050  0.100  0.290  0.530  0.970  1.000
+          BİZİM MMD-permütasyon (ham piksel)  0.060  0.080  0.030  0.110  0.110  0.090  0.160
+          alibi KSDrift (ResNet-18)           0.050  0.110  0.100  0.090  0.250  0.580  0.840
+          alibi LSDDDrift (ResNet-18)         0.020  0.100  0.110  0.220  0.350  0.750  0.990
+gn        BİZİM MMD-permütasyon (ResNet-18)   0.452  0.532  0.573  0.631  0.726  0.791  0.811
+          BİZİM MMD-permütasyon (ham piksel)  0.021  0.046  0.096  0.081  0.137  0.161  0.237
+          alibi KSDrift (ResNet-18)           0.406  0.471  0.513  0.563  0.598  0.702  0.756
+          alibi LSDDDrift (ResNet-18)         0.377  0.438  0.499  0.522  0.576  0.630  0.671
+img       BİZİM MMD-permütasyon (ResNet-18)   0.249  0.413  0.584  0.653  0.737  0.752  0.814
+          BİZİM MMD-permütasyon (ham piksel)  0.036  0.073  0.154  0.170  0.206  0.266  0.330
+          alibi KSDrift (ResNet-18)           0.231  0.390  0.536  0.652  0.701  0.711  0.739
+          alibi LSDDDrift (ResNet-18)         0.226  0.382  0.557  0.644  0.694  0.712  0.750
+ko        BİZİM MMD-permütasyon (ResNet-18)   0.063  0.060  0.063  0.093  0.207  0.343  0.387
+          BİZİM MMD-permütasyon (ham piksel)  0.027  0.063  0.067  0.047  0.120  0.197  0.183
+          alibi KSDrift (ResNet-18)           0.067  0.047  0.060  0.080  0.083  0.167  0.240
+          alibi LSDDDrift (ResNet-18)         0.073  0.067  0.073  0.090  0.167  0.277  0.350
+rand      BİZİM MMD-permütasyon (ResNet-18)   0.030  0.070  0.040  0.040  0.070  0.030  0.050
+          BİZİM MMD-permütasyon (ham piksel)  0.020  0.050  0.100  0.050  0.040  0.020  0.070
+          alibi KSDrift (ResNet-18)           0.070  0.060  0.040  0.060  0.060  0.030  0.030
+          alibi LSDDDrift (ResNet-18)         0.080  0.050  0.060  0.060  0.050  0.040  0.060
+END S4: Fri Dec  4 06:09:41 AM +03 2026

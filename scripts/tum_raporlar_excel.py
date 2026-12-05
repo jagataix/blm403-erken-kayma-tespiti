@@ -26,7 +26,7 @@ UZANTI = (".md", ".pdf", ".xlsx", ".docx", ".html", ".tex", ".zip", ".xls")
 
 # Bilinen hatalı / doğrulanamayan ifadeler (Hafta 10–11 gözden geçirmesi)
 HATALI = [
-    (r"1800\s*[–-]\s*4750|1800 ila 4200|1800-4200|\+1800 Örnek|\+4\.750", "Kaynaksız lead-time sayısı; doğrusu Test C: 9.2–9.9 parça (≈4600–5000 örnek), 7 dedektöre göre 3.3–11.7 parça"),
+    (r"1800\s*[–-]\s*4750|1800 ila 4200|1800-4200|\+1800 Örnek|\+4\.750", "Kaynaksız lead-time sayısı; doğrusu S1 (30 tohum): ADWIN/DDM/HDDM_A/RDDM 8.0–9.9 parça (≈4000–5000 örnek), 7 dedektöre göre 4.2–10.0 parça"),
     (r"12 kaymanın 12'sini de \(%100\)", "30 tohumda 120 kayma var; yakalanan %96.7 (perm.) / %98.3 (bölge)"),
     (r"500,\s*2000,\s*5000", "Etiket gecikmeleri 500, 1000, 5000"),
     (r"%84\.2", "PUDD baseline logla doğrulanamıyor; logdan ≈ %83.6"),
@@ -72,7 +72,11 @@ ACIKLAMA = {
     "Hafta-11/dokumanlar/Hafta01_10_Genel_Rapor.md": ("Hafta 1–10 genel rapor", "Rapor"),
     "Hafta-11/dokumanlar/Hafta01_10_Genel_Rapor.pdf": ("Hafta 1–10 genel rapor (PDF)", "Rapor"),
     "Hafta-11/dokumanlar/Hafta11_GitHub_Repo_Durum_Analizi.xlsx": ("15 deponun durum analizi", "Sonuç tablosu"),
-    "Hafta-11/dokumanlar/Hafta11_Deney_Envanteri.xlsx": ("Deney envanteri (34 deney)", "Sonuç tablosu"),
+    "Hafta-11/dokumanlar/Hafta11_Deney_Envanteri.xlsx": ("Deney envanteri (41 deney; S1–S6 hoca sunucusu + Neredeyiz sayfası)", "Sonuç tablosu"),
+    "Hafta-11/dokumanlar/sonuclar/SONUC_OZETI.md": ("Hocanın S1–S6 sonuç özeti ve danışman kararları", "Sonuç / danışman"),
+    "Hafta-11/dokumanlar/sonuclar/BILG_DURUM.md": ("BILG-MS-7B17 sunucu koşu raporu (S2-G, S2-H, S6)", "Sonuç / danışman"),
+    "Hafta-12/dokumanlar/Hafta_12_Gorevler.md": ("H12 durum analizi ve görevler", "Görev"),
+    "Hafta-12/dokumanlar/Hafta12_Deney_Envanteri.xlsx": ("Deney envanteri (H12; 41 deney)", "Sonuç tablosu"),
 }
 
 
@@ -234,7 +238,7 @@ DUZELTMELER = pd.DataFrame([
     ["Hafta 9 sunumu", "S1–S5, '~0.3–0.4 parça', 'α=0.01'de sınırlandı'", "S0–S6, 'en fazla 0.4', FPR 0.047 (α=0.05)", "Düzeltildi (H11)"],
     ["Hafta 6 sunumu", "%84.2 PUDD baseline", "Logdan ≈ %83.6", "Orijinal sunum; değiştirilmedi, not düşüldü"],
     ["TÜBİTAK nihai metin", "30 tohumda '12/12 (%100)'", "%96.7 (perm.) / %98.3 (bölge)", "Sonuç raporunda düzeltilecek"],
-    ["TÜBİTAK nihai metin", "'1800–4750 örnek önce'", "3.3–11.7 parça (7 dedektör); 9.2–9.9 (ADWIN/DDM/HDDM_A/RDDM)", "Sonuç raporunda düzeltilecek"],
+    ["TÜBİTAK nihai metin", "'1800–4750 örnek önce'", "S1 (30 tohum): 4.2–10.0 parça (7 dedektör); 8.0–9.9 (ADWIN/DDM/HDDM_A/RDDM)", "Sonuç raporunda düzeltilecek"],
     ["TÜBİTAK nihai metin", "Bozuk LaTeX kaçışları ($32 \\t imes)", "Düz metin (32×32×3, ≠)", "Sonuç raporunda düzeltilecek"],
     ["TÜBİTAK nihai metin", "AS2/hipotez: DWM toparlanmayı hızlandırır", "H9: hızlandırmıyor (≤0.4 parça)", "Olumsuz bulgu olarak yazılacak"],
     ["Hafta 8 v1 Excel / sunum", "'Ortalamada en yüksek F1 bizim'", "alibi MMD ile eşdeğer (≈0.70)", "v2'de düzeltildi (H8)"],

@@ -1,0 +1,361 @@
+total_alarms,detected,missed,mean_delay_chunks,false_alarms,far,scenario,space,decision,seed,runtime_s,alarm_chunks
+4,4,0,0.25,0,0.0,prior,resnet,permutation,0,1.2440907955169678,20 40 61 80
+4,4,0,1.25,0,0.0,prior,resnet,adwin_cluster,0,3.8181917667388916,21 41 63 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,0,4.645882844924927,
+6,3,1,6.666666666666667,3,0.03125,prior,pixel,permutation,0,19.434635877609253,22 23 24 46 72 79
+1,1,3,16.0,0,0.0,prior,pixel,adwin_cluster,0,43.103010177612305,96
+2,2,2,11.5,0,0.0,prior,pixel,adwin_similarity,0,82.04637455940247,56 87
+4,4,0,1.25,0,0.0,prior,resnet,permutation,1,12.631711959838867,20 40 60 85
+4,4,0,1.25,0,0.0,prior,resnet,adwin_cluster,1,17.147777557373047,21 41 60 83
+1,1,3,7.0,0,0.0,prior,resnet,adwin_similarity,1,16.478699922561646,67
+2,1,3,0.0,1,0.010416666666666666,prior,pixel,permutation,1,32.06136989593506,16 60
+2,2,2,4.0,0,0.0,prior,pixel,adwin_cluster,1,85.38481020927429,42 66
+1,1,3,5.0,0,0.0,prior,pixel,adwin_similarity,1,79.5547821521759,65
+4,4,0,0.0,0,0.0,prior,resnet,permutation,2,11.708904266357422,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,2,21.12561297416687,20 41 61 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,2,21.461760997772217,
+4,4,0,7.75,0,0.0,prior,pixel,permutation,2,31.298521995544434,37 44 67 83
+2,2,2,9.0,0,0.0,prior,pixel,adwin_cluster,2,71.60381126403809,52 86
+2,2,2,9.0,0,0.0,prior,pixel,adwin_similarity,2,87.30179905891418,28 70
+3,3,1,0.0,0,0.0,prior,resnet,permutation,3,10.560943841934204,20 40 60
+4,4,0,1.25,0,0.0,prior,resnet,adwin_cluster,3,16.765015840530396,21 40 60 84
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,3,16.073823928833008,
+3,3,1,3.3333333333333335,0,0.0,prior,pixel,permutation,3,28.686188220977783,28 40 62
+2,2,2,9.5,0,0.0,prior,pixel,adwin_cluster,3,83.71990442276001,31 68
+1,1,3,18.0,0,0.0,prior,pixel,adwin_similarity,3,78.58344221115112,98
+4,4,0,0.0,0,0.0,prior,resnet,permutation,4,11.18252944946289,20 40 60 80
+4,4,0,0.25,0,0.0,prior,resnet,adwin_cluster,4,22.246907472610474,20 40 60 81
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,4,21.653782844543457,
+3,3,1,8.0,0,0.0,prior,pixel,permutation,4,30.194769144058228,22 43 99
+2,2,2,3.5,0,0.0,prior,pixel,adwin_cluster,4,66.88027548789978,23 44
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,4,87.83105945587158,
+4,4,0,0.25,0,0.0,prior,resnet,permutation,5,10.771692276000977,20 40 61 80
+4,4,0,0.75,0,0.0,prior,resnet,adwin_cluster,5,16.967854976654053,20 41 62 80
+1,1,3,17.0,0,0.0,prior,resnet,adwin_similarity,5,16.319724798202515,77
+2,2,2,1.0,0,0.0,prior,pixel,permutation,5,33.24111032485962,21 41
+2,2,2,2.5,0,0.0,prior,pixel,adwin_cluster,5,85.74581146240234,21 44
+1,1,3,8.0,0,0.0,prior,pixel,adwin_similarity,5,78.53779149055481,68
+4,4,0,0.5,0,0.0,prior,resnet,permutation,6,13.973379135131836,22 40 60 80
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,6,22.11686944961548,24 40 60 80
+1,1,3,16.0,0,0.0,prior,resnet,adwin_similarity,6,19.07247018814087,36
+4,2,2,1.5,2,0.020833333333333332,prior,pixel,permutation,6,30.657639026641846,6 7 40 63
+3,3,1,7.666666666666667,0,0.0,prior,pixel,adwin_cluster,6,75.0858108997345,33 45 65
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,6,88.62786865234375,
+4,4,0,0.25,0,0.0,prior,resnet,permutation,7,12.50641393661499,21 40 60 80
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,7,16.357877731323242,24 40 60 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,7,16.41886305809021,
+5,3,1,3.3333333333333335,2,0.020833333333333332,prior,pixel,permutation,7,31.458519220352173,41 57 58 69 80
+2,2,2,9.5,0,0.0,prior,pixel,adwin_cluster,7,80.34450578689575,44 75
+1,1,3,16.0,0,0.0,prior,pixel,adwin_similarity,7,82.07981181144714,56
+4,4,0,0.5,0,0.0,prior,resnet,permutation,8,15.359562397003174,20 42 60 80
+4,4,0,2.25,0,0.0,prior,resnet,adwin_cluster,8,19.52286195755005,21 48 60 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,8,16.326610803604126,
+3,3,1,0.3333333333333333,0,0.0,prior,pixel,permutation,8,29.524990558624268,21 60 80
+3,3,1,6.666666666666667,0,0.0,prior,pixel,adwin_cluster,8,73.77188062667847,24 70 86
+2,2,2,7.0,0,0.0,prior,pixel,adwin_similarity,8,83.3777801990509,32 82
+4,4,0,0.25,0,0.0,prior,resnet,permutation,9,11.399981260299683,20 41 60 80
+4,4,0,0.75,0,0.0,prior,resnet,adwin_cluster,9,16.81000828742981,20 41 62 80
+1,1,3,4.0,0,0.0,prior,resnet,adwin_similarity,9,16.564316034317017,44
+1,1,3,0.0,0,0.0,prior,pixel,permutation,9,31.85255265235901,80
+2,2,2,12.5,0,0.0,prior,pixel,adwin_cluster,9,81.28494453430176,47 78
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,9,81.07269382476807,
+4,4,0,0.0,0,0.0,prior,resnet,permutation,10,15.60871410369873,20 40 60 80
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,10,20.449722051620483,21 43 60 80
+1,1,3,3.0,0,0.0,prior,resnet,adwin_similarity,10,16.0986168384552,83
+1,1,3,2.0,0,0.0,prior,pixel,permutation,10,29.11145520210266,62
+2,2,2,9.5,0,0.0,prior,pixel,adwin_cluster,10,77.23962640762329,65 94
+1,1,3,16.0,0,0.0,prior,pixel,adwin_similarity,10,82.82012677192688,56
+4,4,0,0.0,0,0.0,prior,resnet,permutation,11,10.013118267059326,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,11,17.99591827392578,21 40 60 81
+2,2,2,7.0,0,0.0,prior,resnet,adwin_similarity,11,17.36471652984619,25 49
+3,3,1,6.333333333333333,0,0.0,prior,pixel,permutation,11,39.90185809135437,37 40 62
+3,3,1,5.0,0,0.0,prior,pixel,adwin_cluster,11,75.28497862815857,27 44 64
+1,1,3,14.0,0,0.0,prior,pixel,adwin_similarity,11,84.98368382453918,94
+4,4,0,0.0,0,0.0,prior,resnet,permutation,12,12.435713529586792,20 40 60 80
+4,4,0,0.25,0,0.0,prior,resnet,adwin_cluster,12,16.82480812072754,21 40 60 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,12,16.516640663146973,
+6,2,2,1.5,4,0.041666666666666664,prior,pixel,permutation,12,28.841283321380615,21 22 23 27 42 45
+2,2,2,14.5,0,0.0,prior,pixel,adwin_cluster,12,41.833972454071045,58 91
+1,1,3,5.0,0,0.0,prior,pixel,adwin_similarity,12,84.27682995796204,85
+4,4,0,0.0,0,0.0,prior,resnet,permutation,13,12.163043022155762,20 40 60 80
+4,4,0,0.75,0,0.0,prior,resnet,adwin_cluster,13,17.035990715026855,21 40 62 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,13,16.08550524711609,
+2,2,2,1.0,0,0.0,prior,pixel,permutation,13,35.2778103351593,42 80
+3,3,1,7.666666666666667,0,0.0,prior,pixel,adwin_cluster,13,78.15965247154236,28 47 88
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,13,84.74598693847656,
+4,4,0,1.5,0,0.0,prior,resnet,permutation,14,14.898006677627563,20 40 62 84
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,14,16.261875867843628,20 40 63 81
+1,1,3,7.0,0,0.0,prior,resnet,adwin_similarity,14,15.480293989181519,47
+3,1,3,9.0,2,0.020833333333333332,prior,pixel,permutation,14,31.7139732837677,89 96 98
+1,1,3,3.0,0,0.0,prior,pixel,adwin_cluster,14,69.67294788360596,63
+1,1,3,10.0,0,0.0,prior,pixel,adwin_similarity,14,83.86968612670898,90
+4,4,0,0.0,0,0.0,prior,resnet,permutation,15,10.914217710494995,20 40 60 80
+4,4,0,0.75,0,0.0,prior,resnet,adwin_cluster,15,16.07282257080078,20 40 62 81
+1,1,3,5.0,0,0.0,prior,resnet,adwin_similarity,15,16.853835821151733,45
+4,3,1,0.6666666666666666,1,0.010416666666666666,prior,pixel,permutation,15,28.864399433135986,40 62 64 80
+2,2,2,4.0,0,0.0,prior,pixel,adwin_cluster,15,79.75896406173706,46 82
+2,2,2,9.0,0,0.0,prior,pixel,adwin_similarity,15,82.37643361091614,27 51
+4,4,0,0.0,0,0.0,prior,resnet,permutation,16,16.15950894355774,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,16,19.80782413482666,20 41 60 81
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,16,16.404549837112427,
+3,3,1,2.3333333333333335,0,0.0,prior,pixel,permutation,16,29.915283679962158,22 45 80
+2,2,2,17.0,0,0.0,prior,pixel,adwin_cluster,16,69.50894904136658,35 79
+1,1,3,12.0,0,0.0,prior,pixel,adwin_similarity,16,85.68776321411133,92
+4,4,0,0.0,0,0.0,prior,resnet,permutation,17,11.33837604522705,20 40 60 80
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,17,17.316675424575806,20 40 64 80
+1,1,3,6.0,0,0.0,prior,resnet,adwin_similarity,17,16.200669050216675,46
+4,3,1,0.6666666666666666,1,0.010416666666666666,prior,pixel,permutation,17,32.764981746673584,21 41 50 80
+2,2,2,7.5,0,0.0,prior,pixel,adwin_cluster,17,81.38284111022949,33 82
+1,1,3,14.0,0,0.0,prior,pixel,adwin_similarity,17,79.37679362297058,54
+4,4,0,0.0,0,0.0,prior,resnet,permutation,18,17.10871982574463,20 40 60 80
+4,4,0,0.0,0,0.0,prior,resnet,adwin_cluster,18,21.086538553237915,20 40 60 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,18,16.408161163330078,
+3,3,1,5.666666666666667,0,0.0,prior,pixel,permutation,18,32.4209349155426,36 40 81
+3,3,1,5.666666666666667,0,0.0,prior,pixel,adwin_cluster,18,69.60183429718018,24 45 68
+1,1,3,12.0,0,0.0,prior,pixel,adwin_similarity,18,89.91278052330017,52
+4,4,0,0.0,0,0.0,prior,resnet,permutation,19,11.083446264266968,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,19,16.74385929107666,21 41 60 80
+1,1,3,4.0,0,0.0,prior,resnet,adwin_similarity,19,16.481377601623535,84
+3,2,2,0.5,1,0.010416666666666666,prior,pixel,permutation,19,35.927263498306274,21 37 80
+2,2,2,4.5,0,0.0,prior,pixel,adwin_cluster,19,80.18490362167358,23 66
+1,1,3,1.0,0,0.0,prior,pixel,adwin_similarity,19,89.66376566886902,81
+3,3,1,0.0,0,0.0,prior,resnet,permutation,20,13.199338674545288,40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,20,16.35495376586914,22 40 60 80
+2,2,2,5.5,0,0.0,prior,resnet,adwin_similarity,20,16.47970223426819,43 68
+1,1,3,12.0,0,0.0,prior,pixel,permutation,20,30.059123516082764,92
+2,2,2,2.5,0,0.0,prior,pixel,adwin_cluster,20,80.4248833656311,63 82
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,20,82.5779390335083,
+4,4,0,0.0,0,0.0,prior,resnet,permutation,21,10.912060260772705,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,21,16.969070196151733,21 40 61 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,21,15.894837856292725,
+3,3,1,4.0,0,0.0,prior,pixel,permutation,21,36.39115238189697,40 60 92
+2,2,2,7.5,0,0.0,prior,pixel,adwin_cluster,21,78.07570457458496,30 65
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,21,83.85264611244202,
+4,4,0,0.0,0,0.0,prior,resnet,permutation,22,13.36038589477539,20 40 60 80
+4,4,0,1.25,0,0.0,prior,resnet,adwin_cluster,22,17.172943592071533,21 40 61 83
+1,1,3,9.0,0,0.0,prior,resnet,adwin_similarity,22,17.294757843017578,49
+3,3,1,3.3333333333333335,0,0.0,prior,pixel,permutation,22,30.01895785331726,21 40 69
+3,3,1,7.666666666666667,0,0.0,prior,pixel,adwin_cluster,22,89.52900457382202,23 44 76
+1,1,3,11.0,0,0.0,prior,pixel,adwin_similarity,22,78.99273920059204,71
+3,3,1,0.0,0,0.0,prior,resnet,permutation,23,12.011739730834961,40 60 80
+4,4,0,2.75,0,0.0,prior,resnet,adwin_cluster,23,16.899344444274902,29 40 62 80
+1,1,3,8.0,0,0.0,prior,resnet,adwin_similarity,23,20.127317667007446,88
+2,2,2,1.0,0,0.0,prior,pixel,permutation,23,37.84049987792969,42 80
+2,2,2,5.0,0,0.0,prior,pixel,adwin_cluster,23,73.77460432052612,47 83
+1,1,3,0.0,0,0.0,prior,pixel,adwin_similarity,23,91.36717867851257,60
+4,4,0,0.0,0,0.0,prior,resnet,permutation,24,10.3674795627594,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,24,16.721818208694458,20 40 62 80
+2,2,2,17.5,0,0.0,prior,resnet,adwin_similarity,24,17.339304208755493,58 97
+2,2,2,7.5,0,0.0,prior,pixel,permutation,24,21.401811122894287,41 94
+2,2,2,6.5,0,0.0,prior,pixel,adwin_cluster,24,69.16761803627014,44 89
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,24,79.97707772254944,
+4,4,0,0.0,0,0.0,prior,resnet,permutation,25,12.410686016082764,20 40 60 80
+4,4,0,0.5,0,0.0,prior,resnet,adwin_cluster,25,16.30397939682007,20 42 60 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,25,19.221429109573364,
+5,3,1,3.0,2,0.020833333333333332,prior,pixel,permutation,25,38.011889696121216,40 60 89 96 99
+3,3,1,6.666666666666667,0,0.0,prior,pixel,adwin_cluster,25,81.27559995651245,49 68 83
+1,1,3,6.0,0,0.0,prior,pixel,adwin_similarity,25,90.49387860298157,26
+4,4,0,0.5,0,0.0,prior,resnet,permutation,26,10.176063060760498,20 41 61 80
+4,4,0,1.5,0,0.0,prior,resnet,adwin_cluster,26,17.84091854095459,22 43 61 80
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,26,16.626789331436157,
+3,2,2,7.0,1,0.010416666666666666,prior,pixel,permutation,26,30.142027616500854,74 75 80
+2,2,2,10.5,0,0.0,prior,pixel,adwin_cluster,26,87.3046145439148,55 86
+1,1,3,9.0,0,0.0,prior,pixel,adwin_similarity,26,80.44178247451782,69
+4,4,0,0.25,0,0.0,prior,resnet,permutation,27,13.86775827407837,21 40 60 80
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,27,24.784892559051514,22 40 62 80
+1,1,3,10.0,0,0.0,prior,resnet,adwin_similarity,27,18.669774770736694,90
+3,3,1,5.0,0,0.0,prior,pixel,permutation,27,28.549465894699097,49 66 80
+1,1,3,3.0,0,0.0,prior,pixel,adwin_cluster,27,70.25152635574341,83
+2,2,2,9.0,0,0.0,prior,pixel,adwin_similarity,27,92.12473702430725,69 89
+4,4,0,0.25,0,0.0,prior,resnet,permutation,28,11.3368821144104,20 41 60 80
+4,4,0,1.25,0,0.0,prior,resnet,adwin_cluster,28,16.4499249458313,20 41 62 82
+1,1,3,17.0,0,0.0,prior,resnet,adwin_similarity,28,16.707664489746094,97
+2,2,2,8.0,0,0.0,prior,pixel,permutation,28,32.07106971740723,60 96
+2,2,2,11.5,0,0.0,prior,pixel,adwin_cluster,28,86.71384191513062,28 75
+0,0,4,,0,0.0,prior,pixel,adwin_similarity,28,80.20960736274719,
+4,4,0,0.0,0,0.0,prior,resnet,permutation,29,14.203836917877197,20 40 60 80
+4,4,0,1.0,0,0.0,prior,resnet,adwin_cluster,29,21.32287907600403,20 40 61 83
+0,0,4,,0,0.0,prior,resnet,adwin_similarity,29,17.043190956115723,
+2,2,2,0.5,0,0.0,prior,pixel,permutation,29,33.00409913063049,41 60
+2,2,2,10.0,0,0.0,prior,pixel,adwin_cluster,29,78.19776368141174,25 95
+1,1,3,12.0,0,0.0,prior,pixel,adwin_similarity,29,86.19781494140625,92
+0,0,4,,0,0.0,concept,resnet,permutation,0,11.054548740386963,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,0,14.79788613319397,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,0,17.509694576263428,
+0,0,4,,0,0.0,concept,pixel,permutation,0,30.092726945877075,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,0,64.05390071868896,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,0,88.71029257774353,
+0,0,4,,0,0.0,concept,resnet,permutation,1,11.187037229537964,
+1,1,3,2.0,0,0.0,concept,resnet,adwin_cluster,1,15.839896202087402,62
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,1,17.201328992843628,
+0,0,4,,0,0.0,concept,pixel,permutation,1,28.630059242248535,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,1,77.07693672180176,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,1,80.17188119888306,
+0,0,4,,0,0.0,concept,resnet,permutation,2,10.722351312637329,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,2,19.02599573135376,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,2,22.537670850753784,
+0,0,4,,0,0.0,concept,pixel,permutation,2,30.462896823883057,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,2,66.55801033973694,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,2,87.23162531852722,
+0,0,4,,0,0.0,concept,resnet,permutation,3,11.200891971588135,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,3,15.48967170715332,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,3,17.414652347564697,
+0,0,4,,0,0.0,concept,pixel,permutation,3,30.246477365493774,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,3,76.41395378112793,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,3,79.62475204467773,
+0,0,4,,0,0.0,concept,resnet,permutation,4,10.791867017745972,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,4,17.762980699539185,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,4,21.48269248008728,
+0,0,4,,0,0.0,concept,pixel,permutation,4,32.2884635925293,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,4,68.2118866443634,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,4,90.36879467964172,
+0,0,4,,0,0.0,concept,resnet,permutation,5,12.632569313049316,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,5,14.318608283996582,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,5,16.927770853042603,
+0,0,4,,0,0.0,concept,pixel,permutation,5,30.495455026626587,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,5,73.53888416290283,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,5,70.03767156600952,
+0,0,4,,0,0.0,concept,resnet,permutation,6,6.8103790283203125,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,6,9.423678159713745,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,6,18.389742851257324,
+0,0,4,,0,0.0,concept,pixel,permutation,6,39.114378452301025,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,6,64.91565871238708,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,6,90.89709281921387,
+0,0,4,,0,0.0,concept,resnet,permutation,7,10.058006763458252,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,7,15.044959306716919,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,7,17.14400339126587,
+0,0,4,,0,0.0,concept,pixel,permutation,7,31.594762086868286,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,7,77.37788796424866,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,7,77.76448678970337,
+0,0,4,,0,0.0,concept,resnet,permutation,8,10.800501346588135,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,8,15.720816850662231,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,8,19.070945978164673,
+0,0,4,,0,0.0,concept,pixel,permutation,8,39.21868848800659,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,8,66.34688234329224,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,8,89.30367541313171,
+0,0,4,,0,0.0,concept,resnet,permutation,9,11.87064528465271,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,9,14.452702045440674,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,9,16.246907711029053,
+0,0,4,,0,0.0,concept,pixel,permutation,9,31.079397916793823,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,9,63.340678215026855,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,9,80.5334050655365,
+0,0,4,,0,0.0,concept,resnet,permutation,10,11.183849811553955,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,10,12.909913063049316,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,10,16.833704233169556,
+0,0,4,,0,0.0,concept,pixel,permutation,10,31.09402823448181,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,10,65.73466324806213,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,10,80.71501898765564,
+0,0,4,,0,0.0,concept,resnet,permutation,11,10.852491617202759,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,11,14.39571237564087,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,11,16.217913389205933,
+0,0,4,,0,0.0,concept,pixel,permutation,11,29.088128805160522,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,11,69.82566785812378,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,11,81.35609364509583,
+0,0,4,,0,0.0,concept,resnet,permutation,12,11.656855583190918,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,12,15.029036283493042,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,12,15.062586545944214,
+0,0,4,,0,0.0,concept,pixel,permutation,12,34.40092206001282,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,12,66.3039710521698,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,12,78.97173857688904,
+0,0,4,,0,0.0,concept,resnet,permutation,13,12.342019319534302,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,13,14.479888439178467,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,13,15.218151330947876,
+0,0,4,,0,0.0,concept,pixel,permutation,13,31.580119848251343,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,13,65.39970183372498,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,13,78.53064322471619,
+0,0,4,,0,0.0,concept,resnet,permutation,14,10.468237161636353,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,14,13.428931713104248,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,14,15.315622568130493,
+0,0,4,,0,0.0,concept,pixel,permutation,14,31.503995180130005,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,14,69.07992482185364,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,14,79.66896152496338,
+0,0,4,,0,0.0,concept,resnet,permutation,15,9.441035509109497,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,15,13.963830947875977,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,15,17.055987119674683,
+0,0,4,,0,0.0,concept,pixel,permutation,15,28.81925082206726,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,15,68.67165350914001,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,15,78.68502855300903,
+0,0,4,,0,0.0,concept,resnet,permutation,16,11.068243265151978,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,16,13.883525848388672,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,16,17.521669387817383,
+0,0,4,,0,0.0,concept,pixel,permutation,16,28.235055208206177,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,16,64.5139970779419,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,16,80.26845264434814,
+0,0,4,,0,0.0,concept,resnet,permutation,17,12.55459475517273,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,17,16.00567102432251,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,17,16.534621953964233,
+0,0,4,,0,0.0,concept,pixel,permutation,17,33.66513633728027,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,17,64.89398956298828,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,17,79.35900092124939,
+0,0,4,,0,0.0,concept,resnet,permutation,18,10.289095640182495,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,18,15.735013008117676,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,18,16.480597257614136,
+0,0,4,,0,0.0,concept,pixel,permutation,18,30.36610722541809,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,18,61.060672760009766,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,18,59.04404807090759,
+0,0,4,,0,0.0,concept,resnet,permutation,19,10.790675401687622,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,19,14.822971105575562,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,19,15.831699132919312,
+0,0,4,,0,0.0,concept,pixel,permutation,19,31.53300642967224,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,19,63.5719211101532,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,19,80.16179919242859,
+0,0,4,,0,0.0,concept,resnet,permutation,20,11.692734479904175,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,20,14.132952690124512,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,20,16.024516582489014,
+0,0,4,,0,0.0,concept,pixel,permutation,20,30.688494443893433,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,20,65.19568586349487,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,20,81.12699890136719,
+0,0,4,,0,0.0,concept,resnet,permutation,21,11.271677494049072,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,21,15.317942142486572,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,21,15.541682958602905,
+0,0,4,,0,0.0,concept,pixel,permutation,21,32.09327530860901,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,21,66.36902475357056,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,21,78.37737107276917,
+0,0,4,,0,0.0,concept,resnet,permutation,22,10.79433822631836,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,22,14.53386926651001,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,22,15.679698705673218,
+0,0,4,,0,0.0,concept,pixel,permutation,22,31.79888892173767,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,22,64.47139048576355,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,22,77.31330585479736,
+0,0,4,,0,0.0,concept,resnet,permutation,23,11.388426780700684,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,23,15.03697681427002,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,23,15.93073058128357,
+0,0,4,,0,0.0,concept,pixel,permutation,23,31.63696575164795,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,23,64.71365213394165,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,23,80.51106905937195,
+0,0,4,,0,0.0,concept,resnet,permutation,24,11.14257025718689,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,24,14.675199747085571,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,24,16.637515544891357,
+0,0,4,,0,0.0,concept,pixel,permutation,24,32.36152100563049,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,24,61.985931396484375,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,24,75.76978397369385,
+0,0,4,,0,0.0,concept,resnet,permutation,25,11.327187538146973,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,25,14.222957134246826,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,25,16.24029564857483,
+0,0,4,,0,0.0,concept,pixel,permutation,25,31.792057514190674,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,25,65.5759687423706,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,25,78.24775576591492,
+0,0,4,,0,0.0,concept,resnet,permutation,26,10.9589204788208,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,26,15.09166932106018,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,26,16.226622104644775,
+0,0,4,,0,0.0,concept,pixel,permutation,26,31.60623049736023,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,26,64.46767115592957,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,26,75.17302131652832,
+0,0,4,,0,0.0,concept,resnet,permutation,27,10.726603746414185,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,27,14.684088468551636,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,27,15.676694393157959,
+0,0,4,,0,0.0,concept,pixel,permutation,27,32.19651412963867,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,27,72.10791993141174,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,27,80.52873921394348,
+0,0,4,,0,0.0,concept,resnet,permutation,28,11.292165040969849,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,28,14.793943881988525,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,28,15.845701456069946,
+0,0,4,,0,0.0,concept,pixel,permutation,28,30.01293683052063,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,28,67.84793591499329,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,28,81.35675811767578,
+0,0,4,,0,0.0,concept,resnet,permutation,29,11.033987045288086,
+0,0,4,,0,0.0,concept,resnet,adwin_cluster,29,16.123021841049194,
+0,0,4,,0,0.0,concept,resnet,adwin_similarity,29,16.228250741958618,
+0,0,4,,0,0.0,concept,pixel,permutation,29,30.491580724716187,
+0,0,4,,0,0.0,concept,pixel,adwin_cluster,29,64.92574381828308,
+0,0,4,,0,0.0,concept,pixel,adwin_similarity,29,70.96768832206726,
