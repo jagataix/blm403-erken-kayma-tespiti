@@ -250,6 +250,7 @@ def envanter(dyn):
          "[−0.04, +0.13], yumuşak −0.02. Varsayılan değişmedi", "results/week11/t4_ozet.*"],
     ]
     s += hoca_satirlari(D, K)
+    s += week11_satirlari(D, K)
     return pd.DataFrame(s, columns=["No", "Hafta", "Deney", "Amaç / soru", "Kod / komut", "Ortam", "Tohum / tekrar",
                                     "Durum", "Tıkanma noktası", "Çözüm / yapılan", "Ana sonuç", "Çıktı"])
 
@@ -397,6 +398,41 @@ def hoca_satirlari(D, K):
     ]
 
 
+def week11_satirlari(D, K):
+    """T3 (ELEC2 eşik) ve T7 (PUDD gecikmeli): sayılar sonuç dosyalarından."""
+    out = []
+    e = oku(os.path.join(R, "week11", "elec2_esik_ozet.csv"))
+    if e is not None:
+        r3 = e[(e.W == 2000) & (e.k == 3)].iloc[0]
+        r5 = e[(e.W == 500) & (e.k == 3)].iloc[0]
+        out.append(["42", "H11", "T3 — ELEC2 etki büyüklüğü eşiği", "Kalibre edilmiş MMD² eşiği alarmları azaltıp olayı ayırır mı?",
+                    "scripts/run_week11_elec2_esik.py", "Yerel .venv (CPU)", "deterministik (W ∈ {500, 2000}, k ∈ {3, 5, 7})", K,
+                    "Anlamlılık testi 89 parçanın 88–89'unda alarm (H10)",
+                    "Eşik = ilk 10.000 örnekten medyan + k·MAD (önceden sabitlendi); pencereler örtüştüğü için alarmdan sonra 2W bekleme",
+                    f"Alarm 88 → {int(r3.alarm)} (k=3; k=5 ve 7'de 0). W=500: olay ayrışmıyor (sıra {r5.olay_istatistik_sirasi}). "
+                    f"W=2000: olay penceresi en büyük değişim (sıra {r3.olay_istatistik_sirasi}) ama ikinciden kıl payı "
+                    f"(0.064 / 0.062); ilk alarm olaydan {r3.olaydan_sonraki_ilk_alarm_parca} parça sonra → 2500 örnek "
+                    "toleransın 75 örnek dışında. Sonuç: eşik alarm yağmurunu çözüyor, olayı net ayırmıyor (sınır korunur)",
+                    "results/week11/elec2_esik_*"])
+    t = oku(os.path.join(R, "week11", "pudd_gecikmeli_ozet.csv"))
+    if t is not None:
+        t = t.set_index("L")
+        f = lambda L, c: f"{t.loc[L, c]:.2f}" if L in t.index else "—"
+        out.append(["43", "H11", "T7 — PUDD'ye etiket gecikmesi (L = 0 / 500 / 5000)", "Etiketli yöntem gecikmeye ne kadar duyarlı?",
+                    "scripts/run_week11_pudd_gecikmeli.py --bolum 30", "Yerel .venv + GPU", f"{int(t.bolum.min())} bölüm × 3 L", D,
+                    "PUDD torch tohumunu sabitlemiyor: aynı akışta koşudan koşuya farklı alarm (sunucu ↔ yerel de farklı)",
+                    "main.py bellekte: RealEnv.step yerine gecikmeli step (p-değeri ve eğitim t−D parçasıyla; canlı doğruluk X[t]); "
+                    "karşılaştırma istatistiksel (30 bölüm)",
+                    "Tepki tam D parça gecikiyor: alarmların kaymaya göre tepe noktası L=0'da 0, L=500'de 1, L=5000'de 10 parça. "
+                    f"Canlı doğruluk {f(0, 'ort_dogruluk')} / {f(500, 'ort_dogruluk')} / {f(5000, 'ort_dogruluk')} "
+                    "(L=5000'de −5.7 puan [−6.5, −4.8], eşleştirilmiş). Standart recall (0.59 / 0.70 / 0.48) YANILTICI: kaymalar sık "
+                    "(medyan 6 parça) ve L=0 alarmlarını yapay olarak +1 / +10 parça kaydırmak da 0.67 / 0.44 veriyor → değişim "
+                    "değerlendirme yapaylığı. Sonuç: etiketli yöntem L=5000'de kaymayı ~10 parça geç görüyor, çoğu zaman bir sonraki "
+                    "kayma gelmiş oluyor; bizim yöntem bu akışta kör (P(X) sabit) — iki yöntem tamamlayıcı",
+                    "results/week11/pudd_gecikmeli_*"])
+    return out
+
+
 def neredeyiz():
     """Hoca testlerinden sonra: her iddia / soru için önce–sonra ve durum."""
     s = [
@@ -426,9 +462,12 @@ def neredeyiz():
          "✅ Sınır olarak kesin", "Tartışma bölümü"],
         ["Sınır 2: küçük oranlı yeni sınıf", "F1 0.40 (3 tohum)", "0.54 (30 tohum); K=5 ve γ×4 reddedildi (T4); danışman: varsayılan kalsın",
          "✅ Karar verildi", "Sınır / ablasyon notu"],
-        ["Sınır 3: ELEC2 (gerçek tablo verisi)", "Her parçada alarm", "Değişmedi; danışman: tartışmada sınır olarak kalsın",
-         "⏳ T3 bekliyor", "T3 etki büyüklüğü eşiği (C1)"],
-        ["PUDD etiket gecikmeli (adil karşılaştırma)", "—", "—", "⏳ T7 bekliyor", "C2"],
+        ["Sınır 3: ELEC2 (gerçek tablo verisi)", "Her parçada alarm (88/89)", "T3: kalibre eşik (k=3) alarmı 88 → 2'ye "
+         "indiriyor; W=2000'de olay en büyük değişim ama ikinciden kıl payı, ilk alarm 5.15 parça sonra (toleransın 75 örnek dışında)",
+         "⚠️ Sınır olarak kalır", "Bildiride sınır cümlesine 'kalibre eşik alarmı azaltıyor, olayı net ayırmıyor' eklenebilir"],
+        ["PUDD etiket gecikmeli (adil karşılaştırma)", "Yalnız anında etiket (S5)", "T7: tepki tam L/500 parça gecikiyor "
+         "(L=5000'de ~10 parça); canlı doğruluk 0.78 → 0.72", "✅ Kanıtlandı",
+         "Bildiride PUDD paragrafına bir cümle: etiketli yöntemin avantajı gecikmeyle kayboluyor"],
         ["SİU bildirisi", "3 tohumlu sayılar, kırmızı notlar", "Sunucu sonuçları hazır; metin güncellenmedi", "⏳ Yazım",
          "B1–B9; Overleaf derlemesi (öğrenci)"],
         ["Hafta 12 mühendislik hedefi (öneri taahhüdü)", "Canlı demo betiği (H8)", "—", "⏳ Başlanmadı",

@@ -1,0 +1,4 @@
+L,bolum,ort_dogruluk,toplam_alarm,episode_recall_std,f1_std,mdt_parca_std,far_std,episode_recall_kaydirilmis,f1_kaydirilmis,mdt_parca_kaydirilmis
+0,30,0.777,16.033,0.587,0.608,1.845,0.125,0.587,0.608,1.845
+500,30,0.772,16.6,0.702,0.656,2.305,0.128,0.673,0.68,2.522
+5000,30,0.72,15.733,0.479,0.469,2.892,0.169,0.679,0.838,9.051

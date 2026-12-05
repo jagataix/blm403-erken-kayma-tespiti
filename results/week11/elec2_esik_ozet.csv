@@ -1,0 +1,7 @@
+W,k,kalibrasyon_n,esik,alarm,test_suresi_parca,olay_yakalandi,olay_gecikme_parca,olaydan_sonraki_ilk_alarm_parca,olay_istatistik_sirasi,ddm_ile_uyum,alarm_parcalari
+500,3,19,0.07569,2,70,False,,23.15,7/70,0.9,22 57
+500,5,19,0.10095,0,70,False,,,7/70,,
+500,7,19,0.12621,0,70,False,,,7/70,,
+2000,3,13,0.05712,2,70,False,,5.15,1/70,0.9,39 77
+2000,5,13,0.08446,0,70,False,,,1/70,,
+2000,7,13,0.1118,0,70,False,,,1/70,,
