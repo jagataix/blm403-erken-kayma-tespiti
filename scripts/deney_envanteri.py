@@ -251,6 +251,7 @@ def envanter(dyn):
     ]
     s += hoca_satirlari(D, K)
     s += week11_satirlari(D, K)
+    s += week13_satirlari(D)
     return pd.DataFrame(s, columns=["No", "Hafta", "Deney", "Amaç / soru", "Kod / komut", "Ortam", "Tohum / tekrar",
                                     "Durum", "Tıkanma noktası", "Çözüm / yapılan", "Ana sonuç", "Çıktı"])
 
@@ -396,6 +397,25 @@ def hoca_satirlari(D, K):
          "Permütasyon testi 150/150 birebir aynı; bölge-ADWIN 131/150 (F1 0.537 → 0.533, önemsiz)",
          "results/week09/tekrar_kosular.csv ↔ " + y + "hoca_30tohum/_bizim_onbellek.json"],
     ]
+
+
+def week13_satirlari(D):
+    """E2 — C2ST karşılaştırması (Hafta 13): sayılar results/week13/c2st_kosular.csv'den."""
+    c = oku(os.path.join(R, "week13", "c2st_kosular.csv"))
+    if c is None:
+        return []
+    c["oran"] = c.detected / 4
+    g = c.groupby(["senaryo", "dedektor"]).agg(oran=("oran", "mean"), gec=("mean_delay_chunks", "mean"),
+                                             top=("total_alarms", "mean"), n=("tohum", "nunique"))
+    def t(d):
+        p, k = g.loc[("prior", d)], g.loc[("concept", d)]
+        return f"{d}: prior %{p.oran * 100:.1f} tespit, gecikme {p.gec:.2f} parça; concept {k.top:.2f} alarm/koşu"
+    return [["45", "H13", "E2 — Sınıflandırıcı iki örneklem testi (C2ST) ile karşılaştırma",
+             "Literatürdeki güçlü etiketsiz test MMD-permütasyondan iyi mi?",
+             "scripts/run_week13_c2st.py --seeds 30", "Yerel .venv (CPU)", f"{int(g.n.min())} tohum × 2 akış × 3 dedektör", D,
+             "—", "Aynı gömmeler, α = 0.01, alarmdan sonra referans yenileme; C2ST: %50 eğitim / %50 test, binom testi",
+             " · ".join(t(d) for d in ["MMD-permütasyon", "C2ST (lojistik)", "C2ST (MLP)"]),
+             "results/week13/c2st_*"]]
 
 
 def week11_satirlari(D, K):

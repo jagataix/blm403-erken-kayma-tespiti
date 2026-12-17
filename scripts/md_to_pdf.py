@@ -16,7 +16,7 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import ImageReader
-from reportlab.platypus import Image, Paragraph, Preformatted, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import Image, PageBreak, Paragraph, Preformatted, SimpleDocTemplate, Spacer, Table, TableStyle
 
 F = r"C:\Windows\Fonts"
 for ad, dosya in [("A", "arial.ttf"), ("AB", "arialbd.ttf"), ("AI", "ariali.ttf"), ("ABI", "arialbi.ttf")]:
@@ -110,6 +110,9 @@ def donustur(md, pdf, altbilgi):
         if not s.strip() or s.strip() == "---":
             continue
         if s.startswith("# "):
+            # MD_PDF_BOLUM_SAYFA=1: ilk başlık dışındaki ana bölümler (# ...) yeni sayfadan başlar
+            if os.environ.get("MD_PDF_BOLUM_SAYFA") == "1" and any(isinstance(x, Paragraph) for x in akis):
+                akis.append(PageBreak())
             akis.append(Paragraph(satir_ici(s[2:]), S["h0"]))
         elif s.startswith("## "):
             akis.append(Paragraph(satir_ici(s[3:]), S["h1"]))

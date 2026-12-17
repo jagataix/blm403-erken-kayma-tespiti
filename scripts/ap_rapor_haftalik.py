@@ -14,9 +14,10 @@ import sys
 TARIH = {1: "23–30 Eylül 2026", 2: "30 Eylül–7 Ekim 2026", 3: "7–14 Ekim 2026", 4: "14–21 Ekim 2026",
          5: "21–28 Ekim 2026", 6: "28 Ekim–4 Kasım 2026", 7: "4–11 Kasım 2026", 8: "11–18 Kasım 2026",
          9: "18–25 Kasım 2026", 10: "25 Kasım–2 Aralık 2026", 11: "2–9 Aralık 2026 (2 Aralık durumu)",
-         12: "9–16 Aralık 2026 (5 Aralık durumu)"}
+         12: "9–16 Aralık 2026 (5 Aralık durumu)",
+         13: "16–23 Aralık 2026 (17 Aralık durumu)"}
 SURUM = {1: "v0 (taslak)", 2: "v1", 3: "v1.1", 4: "v2", 5: "v2.1", 6: "v2.2", 7: "v2.3", 8: "v2.4", 9: "v3",
-         10: "v3.1", 11: "v3.2", 12: "v3.3"}
+         10: "v3.1", 11: "v3.2", 12: "v3.3", 13: "v3.4"}
 
 BASLIK = {
     0: ("Gecikmeli Veri Akışlarında Gözetimsiz Kavram Kayması Tespiti (çalışma başlığı)",
@@ -91,6 +92,10 @@ CALISMA = {
          "Lead time 30 tohum + Şekil 2; T3 (ELEC2 eşiği), T7 (gecikmeli PUDD), T9 (platform farkı) koşuldu; SİU bildirisi güncellendi.",
          "Streamlit izleme paneli (canlı izleme + kıyaslama + açıklama), Docker paketi ve adım adım kullanım kılavuzu.",
          "Hafta 11 belgeleri 30 tohumluk sayılarla güncellendi."],
+    13: ["E2: sınıflandırıcı iki örneklem testi (C2ST, lojistik ve MLP) ile 30 tohumluk karşılaştırma (45. deney).",
+         "Gerçek sonuç dosyalarından 11 akademik figür (yöntem akışı, ResNet-18 iç yapısı, gecikme zaman çizelgesi, 3B/2B grafikler).",
+         "AP dönem raporu v1.0 taslağı (8 bölüm + 7 ek) ve SİU bildirisinin son tutarlılık okuması (hata bulunmadı).",
+         "Teslim paketi (bitirme/ klasörleri) betikle üretildi; final jüri sunumu iskeleti ve savunma soruları hazırlandı."],
 }
 
 # --------------------------------------------------------------------------------------------- #
@@ -137,6 +142,9 @@ DEGISIM = {
          ["Tablo verisi sınırı kesinleşti", "T3: kalibre eşik alarmları 88 → 2'ye indiriyor ama bilinen olay tolerans dışında"],
          ["Tekrarlanabilirlik için sürümler sabitlendi (requirements-lock.txt)",
           "T9: permütasyon testi platformdan bağımsız; bölge-ADWIN girdi farkına duyarlı (±1 parça)"]],
+    13: [["Öneride değişiklik yok; MMD-permütasyon seçimi C2ST karşısında da korundu",
+          "E2: prior'da MMD-permütasyon %97.5 tespit / 0.19 parça; C2ST (MLP) %97.5 / 3.98 parça, C2ST (lojistik) %84.2 / 5.88 parça; concept'te C2ST boş alarm veriyor, MMD vermiyor"],
+         ["Sonuçlar dönem raporuna ve teslim paketine dönüştürüldü", "Yeni deney yok (C2ST hariç)"]],
 }
 
 # --------------------------------------------------------------------------------------------- #
@@ -254,7 +262,8 @@ def teslim(h):
         ["GitHub kaynak kod deposu", "✅" if h >= 8 else "Planlandı"],
         ["8. hafta dönem ara raporu", "✅" if h >= 8 else "Planlandı"],
         ["1. Ara Teslim (problem tanımı, literatür)", "✅ 88.3" if h >= 5 else "Planlandı"],
-        ["15. hafta bitirme tezi", "Planlandı" if h < 9 else "⏳ Sonuçların çoğu hazır"],
+        ["15. hafta bitirme tezi", "Planlandı" if h < 9 else "⏳ Sonuçların çoğu hazır" if h < 13 else
+         "⚠️ AP dönem raporu v1.0 taslağı (MD + PDF + DOCX); danışman onayı bekleniyor"],
         ["Kullanım kılavuzu ve demo videosu", "⚠️ Panel kullanım kılavuzu (MD + PDF); video öğrencide" if h >= 12 else
          "⚠️ README + demo betiği; video öğrencide" if h >= 8 else "Planlandı"],
         ["(Ek) IEEE SİU 2027 bildirisi", "—" if h < 6 else "Planlandı" if h < 10 else "⚠️ Çift kör taslak, resmi şablon"
@@ -286,6 +295,9 @@ BULGU = {
          ["Görüntü kaymaları (S4, 100 tekrar, n = 1000)", "Gürültü 0.81, dönüşüm 0.81, sınıf çıkarma 0.39, CIFAR-10.1 1.00; ham pikselden 2.1–6.3 kat"],
          ["PUDD (S5 100 bölüm; T7 gecikmeli)", "F1 0.63; etiket D parça gecikince tepki tam D parça kayıyor"],
          ["Çevrimiçi MMD (S6) ve ELEC2 eşiği (T3)", "Çevrimiçi F1 0.55; ELEC2 alarmları 88 → 2, olay yine kaçıyor"]],
+    13: [["C2ST karşılaştırması (E2, prior, 30 tohum)",
+          "Tespit / gecikme / yanlış alarm: MMD-perm. %97.5 / 0.19 / 0; C2ST-MLP %97.5 / 3.98 / 0.27; C2ST-lojistik %84.2 / 5.88 / 0.57"],
+         ["C2ST karşılaştırması (E2, concept)", "P(X) sabitken alarm / koşu: MMD-perm. 0; C2ST-MLP 0.70; C2ST-lojistik 0.77 (hepsi boş alarm)"]],
 }
 
 DURUM = {
@@ -309,6 +321,9 @@ DURUM = {
     12: "Danışmanın sunucusunda 30 tohum / 100 tekrarla koşulan testler bütün ana sonuçları doğruladı; öneride değişiklik "
         "gerekmedi. Çalışan prototip Streamlit izleme paneline ve Docker paketine dönüştü. Kalan işler: SİU bildirisinin "
         "derlenmesi, demo videosu ve dönem raporu.",
+    13: "Deneyler tamamlandı; literatürdeki son karşılaştırma eksiği (C2ST) kapatıldı ve MMD-permütasyon daha hızlı ve daha "
+        "az yanlış alarmlı çıktı. Sonuçlar dönem raporu taslağına, akademik figürlere ve teslim paketine dönüştürüldü. Kalan "
+        "işler: raporun ve bildirinin danışman onayı, intihal taraması, jüri sunumu provası.",
 }
 
 SONRAKI = {
@@ -326,6 +341,8 @@ SONRAKI = {
          "Hafta 13: SİU v1.0, AP dönem raporu"],
     12: ["SİU bildirisi: Overleaf derlemesi, 4 sayfa kontrolü, anonim depo bağlantısı", "Docker imajının derlenmesi ve demo videosu",
          "Hafta 13: SİU v1.0, AP dönem raporu taslağı", "Danışmana: sunucu ortamının pip freeze çıktısı (T9)"],
+    13: ["Dönem raporu ve SİU bildirisi v1.0'ın danışmana gönderilmesi", "Hafta 14: intihal taraması (Turnitin)",
+         "Hafta 14: jüri sunumu ve prova videosu", "Hafta 15: final savunması (30 Aralık–6 Ocak)"],
 }
 
 REF_V2 = [
@@ -471,10 +488,10 @@ def md(icerik):
 
 
 if __name__ == "__main__":
-    veri = {str(h): form(h) for h in range(1, 13)}
+    veri = {str(h): form(h) for h in range(1, 14)}
     json.dump(veri, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if len(sys.argv) > 2:   # md klasörü
         import os
-        for h in range(1, 13):
+        for h in range(1, 14):
             open(os.path.join(sys.argv[2], f"AP_Oneri_Formu_Hafta{h:02d}.md"), "w", encoding="utf-8").write(md(veri[str(h)]))
     print("haftalık içerik yazıldı")

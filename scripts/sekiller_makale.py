@@ -73,7 +73,7 @@ def sekil1():
     ax.text(1.7, 4.05, "ETİKETSİZ YOL (bizim yöntem)", fontsize=7.5, color=MAVI, fontweight="bold")
     kutu(ax, 1.7, 2.75, 1.75, 0.95, "ResNet-18\n(ImageNet,\ndonuk)", boyut=B)
     kutu(ax, 3.8, 2.75, 1.55, 0.95, "512 boyutlu\ngömme\nvektörleri", boyut=B)
-    kutu(ax, 5.75, 3.25, 2.95, 0.75, "MMD² + permütasyon testi\n(RBF çekirdek, α = 0.05)",
+    kutu(ax, 5.75, 3.25, 2.95, 0.75, "MMD² + permütasyon testi\n(RBF çekirdek, α = 0.01)",
          renk="#D6E9F8", kenar=MAVI, boyut=B)
     kutu(ax, 5.75, 2.4, 2.95, 0.75, "Bölge-ADWIN\n(K-Means, K = 10)",
          renk="#D6F0E8", kenar=YESIL, boyut=B)
@@ -414,7 +414,38 @@ def sekil10():
     kaydet(fig, "sekil10_rakipler_f1")
 
 
-SEKILLER = {1: sekil1, 2: sekil2, 3: sekil3, 4: sekil4, 5: sekil5, 6: sekil6, 7: sekil7, 8: sekil8, 9: sekil9, 10: sekil10}
+# ----------------------------------------------------------------------------------------------- #
+# Şekil 11 — E2: C2ST ile MMD-permütasyon (prior tespit oranı, gecikme, concept'te alarm)
+# ----------------------------------------------------------------------------------------------- #
+def sekil11():
+    d = pd.read_csv(os.path.join(KOD, "results", "week13", "c2st_kosular.csv"))
+    d["oran"] = d.detected / 4
+    sira = [("MMD-permütasyon", MAVI), ("C2ST (lojistik)", GRI), ("C2ST (MLP)", MOR)]
+    olc = [("prior", "oran", "Tespit oranı (prior)", "yakalanan kayma oranı"),
+           ("prior", "mean_delay_chunks", "Gecikme (prior)", "parça"),
+           ("concept", "total_alarms", "Alarm / koşu (concept)", "alarm sayısı (hepsi yanlış)")]
+    fig, axs = plt.subplots(1, 3, figsize=(CIFT, 2.0))
+    for a, (sen, kol, baslik, yl) in zip(axs, olc):
+        for i, (ad, renk) in enumerate(sira):
+            x = d[(d.senaryo == sen) & (d.dedektor == ad)][kol].dropna()
+            m = x.mean()
+            h = 1.96 * x.std(ddof=1) / np.sqrt(len(x)) if len(x) > 1 else 0
+            a.bar(i, m, 0.62, color=renk)
+            a.errorbar(i, m, h, color=KOYU, lw=0.7, capsize=2)
+            a.text(i, m + h, (f"%{m * 100:.1f}" if kol == "oran" else f"{m:.2f}"), ha="center", va="bottom",
+                   fontsize=6.3, bbox=dict(boxstyle="square,pad=0.15", fc="white", ec="none"))
+        a.set_xticks(range(3)); a.set_xticklabels([s[0].replace("MMD-permütasyon", "MMD-perm.") for s in sira], fontsize=6.5)
+        a.set_title(baslik, fontsize=8); a.set_ylabel(yl, fontsize=7); a.grid(axis="y")
+    axs[0].set_ylim(0, 1.15)
+    for a in axs[1:]:
+        a.set_ylim(0, a.get_ylim()[1] * 1.18)
+    fig.text(0.5, -0.06, f"{d.tohum.nunique()} tohum; hata çubukları %95 GA. Aynı gömmeler, α = 0.01, alarmdan sonra referans "
+             "yenileme. Gecikme: kayma parçasından ilk alarma.", ha="center", fontsize=6.6, color="#555555")
+    fig.tight_layout()
+    kaydet(fig, "sekil11_c2st_karsilastirma")
+
+
+SEKILLER = {1: sekil1, 2: sekil2, 3: sekil3, 4: sekil4, 5: sekil5, 6: sekil6, 7: sekil7, 8: sekil8, 9: sekil9, 10: sekil10, 11: sekil11}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()

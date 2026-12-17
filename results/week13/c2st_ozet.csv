@@ -1,0 +1,9 @@
+,,tespit_orani,tespit_orani,mean_delay_chunks,mean_delay_chunks,false_alarms,false_alarms,far,far,total_alarms,total_alarms,sure_s,sure_s
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+senaryo,dedektor,,,,,,,,,,,,
+concept,C2ST (MLP),0.133,0.157,7.536,5.101,0.167,0.379,0.002,0.004,0.7,0.75,10.272,0.335
+concept,C2ST (lojistik),0.142,0.204,8.389,5.634,0.2,0.551,0.002,0.006,0.767,1.04,1.454,0.041
+concept,MMD-permütasyon,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0,0.0,2.781,0.159
+prior,C2ST (MLP),0.975,0.076,3.978,1.806,0.267,0.583,0.003,0.006,4.167,0.699,10.347,0.573
+prior,C2ST (lojistik),0.842,0.18,5.875,3.442,0.567,0.728,0.006,0.008,3.933,1.112,1.49,0.076
+prior,MMD-permütasyon,0.975,0.076,0.192,0.364,0.0,0.0,0.0,0.0,3.9,0.305,2.898,0.178
