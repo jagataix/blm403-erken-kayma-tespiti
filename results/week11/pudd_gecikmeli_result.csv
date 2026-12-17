@@ -1,0 +1,5 @@
+dataset_name,classifier,optimizer,RL_model,acc,episode_num,continual,threshold,timecost
+cifar10,resnet18,Adam,None,0.797969696969697,2,True,-3.0,57.07825064659119
+cifar10,resnet18,Adam,None,0.7769824915824916,30,True,-3.0,911.1588001251221
+cifar10,resnet18,Adam,None,0.7722855218855219,30,True,-3.0,909.1014194488525
+cifar10,resnet18,Adam,None,0.7200626262626263,30,True,-3.0,837.0767681598663
