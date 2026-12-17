@@ -2,7 +2,7 @@
 Hafta 11 / T2 — Şekil 2: etiketsiz MMD-permütasyonun etiketli MOA dedektörlerine göre öne geçme süresi
 =======================================================================================================
 Girdi : results/hoca_sunucu/hoca_30tohum/C_lead_time_ham.csv (S1, 30 tohum, prior)
-Çıktı : raporlar/siu2027/anonim/sekil_leadtime.{png,pdf} + results/week11/leadtime_ozet.csv
+Çıktı : results/week11/sekil_leadtime_h11.{png,pdf} (arşiv) + results/week11/leadtime_ozet.csv
 Öne geçme = (t_MOA − t_bizim) / 500 parça; her iki dedektörün de yakaladığı kaymalar; %95 GA kayma olayı başına (t).
 """
 import os
@@ -16,7 +16,8 @@ from scipy import stats
 
 KOD = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 GIRDI = os.path.join(KOD, "results", "hoca_sunucu", "hoca_30tohum", "C_lead_time_ham.csv")
-SEKIL = os.path.join(os.path.dirname(KOD), "raporlar", "siu2027", "anonim", "sekil_leadtime")
+# Hafta 14: bildiri figürü artık scripts/sekiller_bildiri.py ile (IEEE ölçüsü) üretiliyor; bu betiğin figürü yalnız arşiv.
+SEKIL = os.path.join(KOD, "results", "week11", "sekil_leadtime_h11")
 OZET = os.path.join(KOD, "results", "week11", "leadtime_ozet.csv")
 
 RENK = {"ADWIN": "#257de0", "DDM": "#f47230", "EDDM": "#00b894", "HDDM_A": "#f2a600",

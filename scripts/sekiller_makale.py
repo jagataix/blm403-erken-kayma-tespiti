@@ -445,7 +445,151 @@ def sekil11():
     kaydet(fig, "sekil11_c2st_karsilastirma")
 
 
-SEKILLER = {1: sekil1, 2: sekil2, 3: sekil3, 4: sekil4, 5: sekil5, 6: sekil6, 7: sekil7, 8: sekil8, 9: sekil9, 10: sekil10, 11: sekil11}
+# ----------------------------------------------------------------------------------------------- #
+# Şekil 12 — Kavramsal hikâye: gerçek akış (prior, tohum 0, L = 5000), gerçek CIFAR-10 görüntüleri
+# (raporlar/siu2027/gorseller/sekil7_kavramsal_hikaye'nin veriye bağlı sürümü — Hafta 14 / A4)
+# ----------------------------------------------------------------------------------------------- #
+TR_SINIF = {"airplane": "uçak", "automobile": "otomobil", "bird": "kuş", "cat": "kedi", "deer": "geyik",
+            "dog": "köpek", "frog": "kurbağa", "horse": "at", "ship": "gemi", "truck": "kamyon"}
+
+
+def _cifar_ornek(sinif_no, adet, tohum=0):
+    import pickle
+    yol = os.path.join(KOD, "data", "raw", "cifar-10-batches-py", "data_batch_1")
+    with open(yol, "rb") as f:
+        b = pickle.load(f, encoding="bytes")
+    X = b[b"data"].reshape(-1, 3, 32, 32).transpose(0, 2, 3, 1)
+    y = np.array(b[b"labels"])
+    aday = np.where(y == sinif_no)[0]
+    # okunaklı örnek: parlaklığı orta, kontrastı yüksek olanlardan sırayla (tohum = sıra)
+    parlak, kontrast = X[aday].mean(axis=(1, 2, 3)), X[aday].std(axis=(1, 2, 3))
+    uygun = aday[(parlak > 80) & (parlak < 170)]
+    uygun = uygun[np.argsort(-X[uygun].std(axis=(1, 2, 3)))]
+    return X[uygun[tohum:tohum + adet]]
+
+
+def sekil12():
+    iz = akis_kos()
+    _, _, _, siniflar = _AKIS["veri"]
+    kayma = 20
+    once = sorted(iz.parcalar[kayma - 1]["positive_classes"]); sonra = sorted(iz.parcalar[kayma]["positive_classes"])
+    cikan, giren = sorted(set(once) - set(sonra))[0], sorted(set(sonra) - set(once))[0]
+    d = pd.DataFrame([{k: r[k] for k in ("parca", "perm_alarm", "ddm_alarm")} for r in iz.kayit])
+    t_biz = int(d[(d.parca >= kayma) & d.perm_alarm].parca.min())
+    t_ddm = int(d[(d.parca >= kayma) & d.ddm_alarm].parca.min())
+    ad = lambda c: TR_SINIF[siniflar[c]]
+
+    fig = plt.figure(figsize=(CIFT, 2.9))
+    # üst: görüntü şeridi (ilgi sınıflarından gerçek örnekler)
+    gorsel = [(c, False) for c in once] + [(c, True) for c in sonra]
+    for i, (c, sonrasi) in enumerate(gorsel):
+        ax = fig.add_axes([0.06 + i * 0.075 + (0.08 if sonrasi else 0), 0.70, 0.065, 0.22])
+        ax.imshow(_cifar_ornek(c, 1, tohum=i)[0], interpolation="nearest")
+        ax.set_xticks([]); ax.set_yticks([])
+        renk = TURUNCU if (sonrasi and c == giren) else (GRI if (not sonrasi and c == cikan) else MAVI)
+        for sp in ax.spines.values():
+            sp.set_visible(True); sp.set_color(renk); sp.set_linewidth(1.6)
+        ax.set_title(ad(c), fontsize=7, pad=2, color=renk if renk != MAVI else KOYU)
+    fig.text(0.06 + 1.5 * 0.075 + 0.03, 0.955, f"Parça 0–{kayma - 1}: ilgi sınıfları (%60)", ha="center", fontsize=7.5)
+    fig.text(0.06 + 4.5 * 0.075 + 0.11, 0.955, f"Parça {kayma}'den sonra", ha="center", fontsize=7.5)
+    fig.add_artist(Line2D([0.33, 0.33], [0.66, 0.98], color=TURUNCU, lw=1.0, ls="--", transform=fig.transFigure))
+    fig.text(0.62, 0.81, f"Kayma (parça {kayma}): {ad(cikan)} → {ad(giren)}\nİlgi kümesi değişti, girdi dağılımı P(X) de değişti",
+             fontsize=7.5, va="center", color=KOYU)
+
+    # alt: iki şerit (zaman ekseni parça cinsinden)
+    a = fig.add_axes([0.06, 0.10, 0.92, 0.48])
+    x0, x1 = kayma - 10, t_ddm + 6
+    a.set_xlim(x0, x1); a.set_ylim(0, 2.2); a.set_yticks([])
+    for sp in ("left", "top", "right"):
+        a.spines[sp].set_visible(False)
+    a.set_xlabel("Parça (500 görsel)")
+    a.axvline(kayma, color=TURUNCU, lw=1.0, ls="--")
+    # etiketli şerit
+    y1 = 1.35
+    a.add_patch(FancyBboxPatch((x0 + 0.2, y1), kayma - x0 - 0.4, 0.55, boxstyle="round,pad=0,rounding_size=0.15",
+                               fc=ACIK, ec="#5A6B7B", lw=0.7))
+    a.text((x0 + kayma) / 2, y1 + 0.27, "Normal çalışma", ha="center", va="center", fontsize=7)
+    a.add_patch(FancyBboxPatch((kayma + 0.2, y1), t_ddm - kayma - 0.4, 0.55, boxstyle="round,pad=0,rounding_size=0.15",
+                               fc="#FBE3D6", ec=TURUNCU, lw=0.7, hatch="////"))
+    a.text((kayma + t_ddm) / 2, y1 + 0.27, "Sessiz bozulma (etiketler gecikmeli)",
+           ha="center", va="center", fontsize=7, bbox=dict(fc="white", ec="none", pad=1))
+    a.plot([t_ddm], [y1 + 0.27], marker="X", ms=9, color=TURUNCU, mec="white", mew=0.6)
+    a.text(t_ddm + 0.6, y1 + 0.27, f"DDM alarmı\n(parça {t_ddm})", fontsize=7, va="center", color=TURUNCU, fontweight="bold")
+    a.text(x0 + 0.2, y1 + 0.68, "Etiketli izleme (DDM, L = 5000)", fontsize=7.5, color=TURUNCU, fontweight="bold")
+    # etiketsiz şerit
+    y2 = 0.35
+    a.add_patch(FancyBboxPatch((x0 + 0.2, y2), kayma - x0 - 0.4, 0.55, boxstyle="round,pad=0,rounding_size=0.15",
+                               fc=ACIK, ec="#5A6B7B", lw=0.7))
+    a.text((x0 + kayma) / 2, y2 + 0.27, "Referans pencere izleniyor", ha="center", va="center", fontsize=7)
+    a.plot([t_biz + 0.5], [y2 + 0.27], marker="*", ms=12, color=MAVI, mec="white", mew=0.6)
+    a.text(t_biz + 1.1, y2 + 0.27, f"Etiketsiz uyarı (parça {t_biz}): etiket beklemeden", fontsize=7, va="center",
+           color=MAVI, fontweight="bold")
+    a.text(x0 + 0.2, y2 + 0.68, "Önerilen: ResNet-18 + MMD²", fontsize=7.5, color=MAVI, fontweight="bold")
+    # kazanılan süre
+    a.add_patch(FancyArrowPatch((t_biz + 0.5, 1.12), (t_ddm, 1.12), arrowstyle="<|-|>", mutation_scale=8, color=KOYU, lw=0.9))
+    a.text((t_biz + t_ddm) / 2 + 0.25, 1.17, f"kazanılan süre: {t_ddm - t_biz} parça ≈ {(t_ddm - t_biz) * 500} örnek",
+           ha="center", va="bottom", fontsize=7, color=KOYU, bbox=dict(fc="white", ec="none", pad=0.5))
+    fig.text(0.5, -0.07, "Gerçek akış: prior, tohum 0, L = 5000. 30 tohum ortalamasında öne geçme L = 5000'de 4.2–10.0 parça "
+             "(dedektöre göre). Görüntüler CIFAR-10'dan ilgili sınıfların örnekleridir.", ha="center", fontsize=6.6,
+             color="#555555")
+    kaydet(fig, "sekil12_kavramsal_hikaye")
+
+
+# ----------------------------------------------------------------------------------------------- #
+# Şekil 13 — Dış kütüphanelerle kıyas: başarı–süre dengesi ve akış bazında F1 (S2, 30 tohum)
+# (raporlar/siu2027/gorseller/sekil5_dis_kiyaslama_tradeoff'un veriye bağlı sürümü — Hafta 14 / A4)
+# ----------------------------------------------------------------------------------------------- #
+def sekil13():
+    r = []
+    for f in ("E_alibi_ozet.csv", "F_frouros_ozet.csv", "G_menelaus_ozet.csv", "H_d3_ozet.csv"):
+        d = pd.read_csv(os.path.join(H30, f), header=[0, 1], index_col=[0, 1])
+        x = d[[("f1", "mean"), ("sure_s", "mean")]].copy(); x.columns = ["f1", "sure"]
+        x = x.reset_index(); x.columns = ["akis", "ded", "f1", "sure"]
+        if f != "E_alibi_ozet.csv":
+            x = x[~x.ded.str.startswith("BİZİM")]
+        r.append(x)
+    d = pd.concat(r)
+    d["ded"] = (d.ded.str.replace("BİZİM MMD-permutasyon", "Bizim: MMD-permütasyon")
+                .str.replace("BİZİM MMD-ADWIN-bolge", "Bizim: bölge-ADWIN"))
+    akislar = ["prior", "owdsg_ani", "owdsg_yumusak", "owdsg_yeni_sinif", "concept"]
+    etiket = ["prior", "ani", "yumuşak", "yeni\nsınıf", "concept\n(neg.\nkontrol)"]
+    P = d.pivot(index="ded", columns="akis", values="f1")[akislar]
+    ort = P[akislar].mean(axis=1).sort_values(ascending=False)
+    sure = d.groupby("ded").sure.mean()
+    fig, (a, b) = plt.subplots(1, 2, figsize=(CIFT, 3.0), gridspec_kw=dict(width_ratios=[1, 1.15]))
+    for k in ort.index:
+        biz = k.startswith("Bizim")
+        a.scatter(sure[k], ort[k], s=34 if biz else 18, color=MAVI if biz else GRI, marker="*" if biz else "o",
+                  zorder=3, ec="white", lw=0.4)
+    yer = {"alibi MMDDrift": (-4, 5, "right"), "alibi LSDDDrift": (2, -11, "center"), "alibi KSDrift": (0, -11, "center"),
+           "Bizim: MMD-permütasyon": (5, 2, "left"), "Bizim: bölge-ADWIN": (5, -2, "left"),
+           "D3 (repo örneği w=100)": (5, -1, "left")}
+    for k, (dx, dy, ha) in yer.items():
+        if k in ort.index:
+            a.annotate(k.replace("Bizim: ", ""), (sure[k], ort[k]), xytext=(dx, dy), textcoords="offset points",
+                       fontsize=6.3, ha=ha, color=MAVI if k.startswith("Bizim") else KOYU)
+    a.set_xscale("log"); a.set_xlabel("Ortalama süre / koşu (sn, log)"); a.set_ylabel("5 akış ortalama F1")
+    a.set_title("(a) Başarı ve süre", fontsize=8); a.grid()
+    sira = list(ort.index)
+    im = b.imshow(P.loc[sira].values, cmap="Blues", vmin=0, vmax=1, aspect="auto")
+    for i in range(len(sira)):
+        for j in range(len(akislar)):
+            v = P.loc[sira[i], akislar[j]]
+            b.text(j, i, f"{v:.2f}", ha="center", va="center", fontsize=5.8, color="white" if v > 0.6 else KOYU)
+    b.set_yticks(range(len(sira)), [s_.replace("Bizim: ", "★ ") for s_ in sira], fontsize=6.3)
+    b.set_xticks(range(len(akislar)), etiket, fontsize=6.5)
+    b.set_title("(b) Akış bazında F1", fontsize=8)
+    for sp in b.spines.values():
+        sp.set_visible(False)
+    fig.colorbar(im, ax=b, fraction=0.04, pad=0.02).ax.tick_params(labelsize=6)
+    fig.text(0.5, -0.03, "30 tohum (S2). Süreler sunucu koşularından; donanım ve kütüphane farkları nedeniyle yalnız "
+             "büyüklük sırası karşılaştırılabilir. concept'te P(X) sabit: beklenen F1 = 0.", ha="center",
+             fontsize=6.6, color="#555555")
+    fig.tight_layout()
+    kaydet(fig, "sekil13_dis_kiyaslama_denge")
+
+
+SEKILLER = {1: sekil1, 2: sekil2, 3: sekil3, 4: sekil4, 5: sekil5, 6: sekil6, 7: sekil7, 8: sekil8, 9: sekil9, 10: sekil10, 11: sekil11, 12: sekil12, 13: sekil13}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
